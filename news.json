@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04T16:59:09.713941+00:00",
+  "generated_at": "2026-12-04T23:54:34.565836+00:00",
   "stats": {
-    "total_signals": 427,
+    "total_signals": 431,
     "verified_signals": 8,
-    "countries_covered": 24,
+    "countries_covered": 25,
     "sources_active": 40,
     "per_country": {
-      "MLI": 12,
-      "NGA": 52,
-      "SEN": 58,
+      "SEN": 60,
+      "GHA": 36,
       "UGA": 32,
+      "MLI": 12,
+      "NGA": 50,
       "KEN": 48,
-      "MOZ": 40,
-      "GHA": 35,
-      "CIV": 28,
-      "MDG": 2,
+      "MOZ": 41,
+      "CIV": 29,
+      "MDG": 5,
       "GIN": 3,
-      "ETH": 43,
+      "ETH": 41,
       "TZA": 30,
       "GNB": 4,
       "MUS": 2,
@@ -24,14 +24,15 @@
       "SOM": 4,
       "NER": 3,
       "RWA": 6,
-      "BFA": 7,
+      "BFA": 8,
       "DJI": 2,
-      "SSD": 4,
+      "SSD": 2,
+      "SLE": 1,
       "BDI": 1,
       "TGO": 1,
       "MWI": 3
     },
-    "west_signals": 210,
+    "west_signals": 214,
     "east_signals": 217
   },
   "sources": [
@@ -278,6 +279,166 @@
   ],
   "signals": [
     {
+      "id": "e0b2ee119d",
+      "title": "Over 100 Dead in Migrant Boat Capsize Off Mauritania",
+      "summary": "[Ghanaian Times] More than 100 people have died after a boat carrying migrants capsized off the coast of Mauritania, marking the latest deadly incident in a series of attempted Atlantic crossings from West Africa to Europe.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T23:24:43+00:00",
+      "lead_source": {
+        "id": "aa-sen",
+        "name": "AllAfrica · Sénégal",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040609.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-sen",
+          "name": "AllAfrica · Sénégal",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040609.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f37efdddb6",
+      "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA",
+      "summary": "Le Sénégal a mobilisé, vendredi 4 décembre 2026, 80 milliards de FCFA (136 millions de dollars) sur le marché régional des titres publics de l’Union monétaire ouest-africaine (UMOA). Si Dakar est parvenu à lever l’intégralité du montant recherché, les conditions financières de l’opération témoignent d’un coût de refinancement toujours élevé, avec des rendements moyens pondérés…",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T22:01:50+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/04/le-senegal-leve-80-milliards-de-fcfa-sur-le-marche-de-lumoa/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/04/le-senegal-leve-80-milliards-de-fcfa-sur-le-marche-de-lumoa/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7b1e0fcced",
+      "title": "Whatsapp Referrals Cut Maternal Deaths in Tano South for Nearly Three Years",
+      "summary": "[Ghanaian Times] The Tano South Municipality has recorded nearly three consecutive years without a maternal death following the introduction of a WhatsApp-based referral system to improve the management of pregnancy and childbirth complications.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:40+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040590.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040590.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a7d313ce17",
+      "title": "Former GIIF Boss to Testify in $2m Skytrain Trial",
+      "summary": "[Ghanaian Times] Mr Solomon R. Asamoah, the former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), is expected to mount the witness box on Tuesday, December 8.",
+      "country": "GHA",
+      "category": "FINANCING",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:36+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040581.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040581.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "92501a680f",
+      "title": "Police Warn Parents Against Settling Child Sexual Abuse Cases Out of Court",
+      "summary": "[Nile Post] Police in Wakiso District have warned parents and guardians against settling cases of child sexual abuse outside court, saying the practice undermines investigations and denies victims justice.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:52+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040546.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040546.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "1a16d5c6bc",
       "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
       "summary": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre. Les jihadistes ont miné les abords de la ville pour en empêcher l'accès. Jeudi, un véhicule civil a explosé et tous ses passagers ont été tués. Pour contrer le blocus jihadiste, l'armée malienne et ses partenaires russes de l'Africa Corps multiplient les opérations. Mais certaines, menées en début de semaine, sont entachées d'exactions.",
@@ -438,38 +599,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "31330b824e",
-      "title": "Nigeria : la Bourse perd 24,5 millions de dollars, les valeurs d’assurance plombent la séance",
-      "summary": "La Bourse nigériane (NGX) a clôturé en territoire négatif le jeudi 3 décembre 2026. La pression vendeuse, particulièrement marquée sur les valeurs du secteur des assurances, a entraîné une contraction de la capitalisation boursière de 34,04 milliards de nairas, soit environ 24,5 millions de dollars. Selon les données officielles de la NGX, la capitalisation globale…",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T09:43:46+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/nigeria-la-bourse-perd-245-millions-de-dollars-les-valeurs-dassurance-plombent-la-seance/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/nigeria-la-bourse-perd-245-millions-de-dollars-les-valeurs-dassurance-plombent-la-seance/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "ed453a3af2",
       "title": "Ugandan Athletes Help Locker Room Reward Programme Cross Shs7.4bn Mark",
       "summary": "[Nile Post] The Locker Room Bonus (LRB), an athlete reward programme founded by Kresten Buch, Chief Executive Officer of Pawatech, has surpassed US$2 million (about Shs7.4 billion) in payments to players and coaches across Africa.",
@@ -561,6 +690,38 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040159.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f24c658de3",
+      "title": "Researcher Seeks Billions for Clinical Trials of Proposed Disease Theory",
+      "summary": "[Leadership] A Nigerian pharmacist and researcher, Dr Chris Orazulike, has appealed for private investment and institutional support to fund clinical trials of his proposed Redox Theory of Diseases, acknowledging that the research requires independent scientific validation before its potential medical applications can be established.",
+      "country": "NGA",
+      "category": "FINANCING",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T07:23:24+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040160.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040160.html"
         }
       ],
       "confirmation_count": 1
@@ -689,38 +850,6 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040025.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "81b96ea156",
-      "title": "CPs Urges Enforcement of 1 Percent Tax On Small-Scale Miners",
-      "summary": "[Ghanaian Times] The Centre for Policy Scrutiny (CPS) has urged the government to enforce the existing one per cent tax on small-scale miners as part of efforts to boost revenue mobilisation and secure funding for its GH¢30 billion New Economy investment programme.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:41+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030545.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030545.html"
         }
       ],
       "confirmation_count": 1
@@ -1046,38 +1175,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "a9e2b7977c",
-      "title": "Jinja Officials Grilled Over Shs1bn Road Project As Contractor Abandons Works",
-      "summary": "[Nile Post] Jinja City Engineer Charles Mugweri and other city officials have come under scrutiny after failing to satisfactorily account for Shs1 billion spent on the construction of Bridge Street and part of Cliff Road, a project that remains incomplete despite the contractor reportedly receiving full payment.",
-      "country": "UGA",
-      "category": "FINANCING",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T09:19:39+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030097.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030097.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "92aa20e91a",
       "title": "Énergies renouvelables : le pari stratégique à 2 milliards de dollars du groupe Axian",
       "summary": "Alors que les géants des énergies renouvelables ciblent les grands marchés africains, le groupe malgache mise sur des pays moins matures. Un choix qui doit lui permettre de porter sa capacité à 2 GW d’ici à 2030.",
@@ -1336,38 +1433,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "e52a13f7a7",
-      "title": "Ukraine Says 85 Ghanaians Killed Fighting for Russia As Accra Counts 62",
-      "summary": "[RFI] Accra, Ghana - Emmanuel Boateng was a driver in Ghana when an agent offered him something better: a job in Russia's aviation industry. He packed his bags and flew to Moscow. When he got there, the agent had new information. \"All the vacancies had been filled,\" Boateng recalls. \"The only option left was to join the Russian army.\"",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T05:15:54+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020015.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020015.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "445cee0cd8",
       "title": "Chowdeck Raises $21M Series B to Expand Food Delivery Across Africa",
       "summary": "Chowdeck Raises $21M to Accelerate African Expansion Chowdeck, a Nigerian startup providing on-demand delivery, announced the close of a $21 million Series B equity round. The fresh capital raised will\nThe post Chowdeck Raises $21M Series B to Expand Food Delivery Across Africa appeared first on Ventureburn.",
@@ -1467,38 +1532,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-nig%C3%A9ria-la-raffinerie-dangote-fait-une-entr%C3%A9e-historique-en-bourse"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "fecb77a064",
-      "title": "Ghana Needs $53.3bn for Climate Action - Dr Agyeman-Rawlings",
-      "summary": "[Ghanaian Times] Ghana will require an estimated US$53.3 billion to implement its national climate action plan over the next 10 years.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-01T09:53:16+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612010192.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612010192.html"
         }
       ],
       "confirmation_count": 1
@@ -1952,6 +1985,264 @@
       "confirmation_count": 1
     },
     {
+      "id": "1ad35bc772",
+      "title": "Ghana Launches $18.8 Million Reward Programme to Boost Domestic Rice Production, Food Security and Jobs",
+      "summary": "[African Development Bank (AfDB)] The Government of Ghana, in partnership with the African Development Bank Group, has officially launched the Ghana component of the Regional West Africa Resilient Rice Value Chains Development (REWARD) project, targeting increased domestic rice production, robust food security, job creation and a more competitive national rice value chain.",
+      "country": "GHA",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": true,
+      "sectors": [
+        "DFI"
+      ],
+      "lang": "en",
+      "published": "2026-12-04T23:45:21+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040629.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040629.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "93e50797fc",
+      "title": "Kaiptc Launches Book On Maritime Security in Gulf of Guinea",
+      "summary": "[Ghanaian Times] The Kofi Annan International Peacekeeping Training Centre (KAIPTC) has launched a book examining maritime security challenges in the Gulf of Guinea, including piracy, illegal fishing and cyberattacks.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040588.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040588.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8b6bd75219",
+      "title": "Govt Launches 'Operation Unified Shield' to Combat Cyberattacks",
+      "summary": "[Ghanaian Times] The government has launched 'Operation Unified Shield' to strengthen the country's banking and financial infrastructure following recent cyberattacks, the Minister of Communications, Digital Technology and Innovation, Mr Samuel Nartey George, has announced.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:36+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040580.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040580.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f8c0a22983",
+      "title": "Farmers' Day - Beyond Celebration, the Need to Invest in Those Who Feed the Nation",
+      "summary": "[Ghanaian Times] Every morning, long before many people wake up to begin their daily activities, thousands of farmers across the country are already at work. In the fields, on fishing waters, at poultry farms and livestock pens, they undertake the demanding task of producing the food that sustains households, supports industries and keeps the national economy moving.",
+      "country": "GHA",
+      "category": "MACRO",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:33+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040574.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040574.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "355e4f1306",
+      "title": "US Hands Over CDC Administration Building to Uganda Virus Research Institute",
+      "summary": "[Nile Post] The United States has formally handed over the final US Centers for Disease Control and Prevention (CDC) Administration Building, popularly known as the Atlanta Building, to the Uganda Virus Research Institute (UVRI), marking another milestone in efforts to strengthen Uganda's capacity to independently detect and respond to disease outbreaks.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:52+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040545.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040545.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "362e2024f1",
+      "title": "Man Beaten to Death in Kamuli Over Mosque Carpet Theft",
+      "summary": "[Nile Post] Police in Kamuli District are investigating a suspected mob killing in which an unidentified man was beaten to death by residents who accused him of selling a carpet allegedly stolen from a local mosque.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:51+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040544.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040544.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6c40eaec74",
+      "title": "Ghana : la BIDC aux prises avec Fidelity Bank à la veille de son introduction en Bourse",
+      "summary": "À quelques jours de son introduction à la Bourse du Ghana (Ghana Stock Exchange), Fidelity Bank Ghana PLC reste engagée dans un contentieux judiciaire avec la Banque d’investissement et de développement de la CEDEAO (BIDC), portant sur l’exécution d’une garantie bancaire. L’affaire, relayée le 2 décembre 2026 par le média spécialisé Takyon Law, figure parmi…",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T17:33:17+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/04/ghana-la-bidc-aux-prises-avec-fidelity-bank-a-la-veille-de-son-introduction-en-bourse/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/04/ghana-la-bidc-aux-prises-avec-fidelity-bank-a-la-veille-de-son-introduction-en-bourse/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e0edcb033f",
+      "title": "Mozambique and UK deepen investment partnership through Chamber launch and Business Forum",
+      "summary": "Mozambique and the United Kingdom today marked a new phase in their economic partnership at the 4th edition of the Mozambique – UK Business Forum and the official launch of the Mozambique – UK Chamber of Commerce. Held under the theme “Unlocking Trade, Investment and Shared Prosperity”, the Forum brought together senior representatives from government,…\nSource",
+      "country": "MOZ",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T17:16:56+00:00",
+      "lead_source": {
+        "id": "club-moz",
+        "name": "Club of Mozambique",
+        "tier": 2,
+        "url": "https://clubofmozambique.com/news/mozambique-and-uk-deepen-investment-partnership-through-chamber-launch-and-business-forum/"
+      },
+      "confirming_sources": [
+        {
+          "id": "club-moz",
+          "name": "Club of Mozambique",
+          "tier": 2,
+          "url": "https://clubofmozambique.com/news/mozambique-and-uk-deepen-investment-partnership-through-chamber-launch-and-business-forum/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "8acda5ffcc",
       "title": "Kaloum, « Dream City », Koloma… Conakry a lancé sa métamorphose mais part de loin",
       "summary": "Portée par l’afflux d’investissements généré par Simandou et l’essor du secteur minier, la capitale guinéenne multiplie les projets : ville nouvelle à Sonfonia, rénovation de la commune de Kaloum, transfert de l’administration à Koloma. Comment mener tous ces chantiers de front ?",
@@ -2235,38 +2526,6 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/mozambique-investment-in-approved-tourism-projects-rises-31-to-e19-7-million-by-september/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "db06bb29c0",
-      "title": "Présidentielle en Gambie : le bilan mitigé d’Adama Barrow",
-      "summary": "Plus de 1,1 millions d’électeurs gambiens iront samedi aux urnes. L’enjeu ? Décider s'ils de réélire ou non le président sortant Adama Barrow pour un troisième mandat controversé. Un test clé alors que le pays oscille entre recul démocratique et consolidation des acquis de l'ère post-dictature. Quel est le bilan des dix ans de pouvoir de celui qui a succédé au régime très autoritaire de Yahya Jammeh.",
-      "country": "GMB",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T11:33:16+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-pr%C3%A9sidentielle-en-gambie-le-bilan-mitig%C3%A9-d-adama-barrow"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-pr%C3%A9sidentielle-en-gambie-le-bilan-mitig%C3%A9-d-adama-barrow"
         }
       ],
       "confirmation_count": 1
@@ -2560,70 +2819,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "e7b4a487ff",
-      "title": "Mozambique: Chapo reopens Judicial Court destroyed during post-election protests",
-      "summary": "Mozambican President Daniel Chapo on Thursday officially reopened the Judicial Court of KaMaxakeni Municipal District, in Maputo, which had been destroyed during 2024 post-election protests. The project required an additional investment of approximately 22 million meticais (US$334.500 at the current exchange rate) due to the damage caused by the protests, bringing the total cost of…\nSource",
-      "country": "MOZ",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T09:07:54+00:00",
-      "lead_source": {
-        "id": "club-moz",
-        "name": "Club of Mozambique",
-        "tier": 2,
-        "url": "https://clubofmozambique.com/news/mozambique-chapo-reopens-judicial-court-destroyed-during-post-election-protests/"
-      },
-      "confirming_sources": [
-        {
-          "id": "club-moz",
-          "name": "Club of Mozambique",
-          "tier": 2,
-          "url": "https://clubofmozambique.com/news/mozambique-chapo-reopens-judicial-court-destroyed-during-post-election-protests/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "65b9a15f46",
-      "title": "Mozambique: Over 5,600 flee Cabo Delgado violence in three days as Montepuez records second-largest monthly influx of displaced people this year — IOM",
-      "summary": "At least 5,680 people have fled and are seeking refuge in the regions of Montepuez and Namuno, in the Mozambican province of Cabo Delgado, on 26 and 28 November, due to attacks and fears of further incursions by armed groups, the IOM reported on Thursday. According to the latest report from the International Organisation for…\nSource",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T08:50:03+00:00",
-      "lead_source": {
-        "id": "club-moz",
-        "name": "Club of Mozambique",
-        "tier": 2,
-        "url": "https://clubofmozambique.com/news/mozambique-over-5600-flee-cabo-delgado-violence-in-three-days-as-montepuez-records-second-largest-monthly-influx-of-displaced-people-this-year-iom/"
-      },
-      "confirming_sources": [
-        {
-          "id": "club-moz",
-          "name": "Club of Mozambique",
-          "tier": 2,
-          "url": "https://clubofmozambique.com/news/mozambique-over-5600-flee-cabo-delgado-violence-in-three-days-as-montepuez-records-second-largest-monthly-influx-of-displaced-people-this-year-iom/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "9e43e6fc94",
       "title": "Women MPs Cite Family Responsibilities, High Campaign Cost Among Barriers to Political Participation",
       "summary": "[Capital FM] Nairobi -- Women legislators have raised concerns over the multiple challenges facing female political aspirants, citing expensive campaigns, family responsibilities, patriarchal attitudes and cultural barriers.",
@@ -2715,38 +2910,6 @@
           "name": "The Africa Report",
           "tier": 2,
           "url": "https://www.theafricareport.com/438503/nairobi-harare-kinshasa-which-african-cities-are-seen-as-the-most-corrupt-in-2026/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b00cd165f1",
-      "title": "Like Chidimma Adetshina, Kay Ayobami Faces Miss Universe SA Citizenship Probe",
-      "summary": "[Premium Times] The pageant's organisers have opened an investigation after questions about the 23-year-old semi-finalist's parentage and eligibility revived memories of the controversy that befell Chidimma Adetshina in 2024.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T06:17:00+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040089.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040089.html"
         }
       ],
       "confirmation_count": 1
@@ -2880,38 +3043,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "2928c54b86",
-      "title": "Ruto to Begin 10-Day Mount Kenya Development Tour, Roll Out Projects Across Nine Counties",
-      "summary": "[Capital FM] Nairobi -- President William Ruto is set to begin a 10-day development tour of the Mount Kenya region on Saturday, December 5, during which he will launch, inspect and commission infrastructure and social development projects across nine counties.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T05:24:12+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040026.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040026.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "2a064857e2",
       "title": "CWPPF Condemns Arrest, Remand of FIJ Founder, and Prolonged Detention of Journalist",
       "summary": "[CJID] Abuja, Nigeria, December 2, 2026 - The Coalition for Whistleblowers Protection and Press Freedom (CWPPF) condemned the continued prosecution and remand of Foundation for Investigative Journalism (FIJ) journalist Daniel Ojukwu and its founder Fisayo Soyombo at the Kuje Correctional Centre, Abuja, following their arraignment at the Federal High Court in Abuja on an amended 5-count charge for Daniel Ojukwu and 1-count charge for Fisayo Soyombo bordering on alleged…",
@@ -2971,38 +3102,6 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612030578.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2abbdf6b73",
-      "title": "2.7m Youth Have Tried Alcohol, Drugs &#xB7; Minister Steps Up Anti-Substance Abuse Campaign",
-      "summary": "[Ghanaian Times] Approximately 2.7 million young Ghanaians, representing 24 per cent of the youth population covered by a government assessment, have used alcohol, drugs or other substances at least once in their lifetime, findings presented by the Ministry of Youth Development and Empowerment have revealed.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:42+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030546.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030546.html"
         }
       ],
       "confirmation_count": 1
@@ -3300,70 +3399,6 @@
         }
       ],
       "confirmation_count": 2
-    },
-    {
-      "id": "b3bd4ecb99",
-      "title": "Tumukunde Tells Africa Jobs, Not Just Economic Growth, Will Deliver Social Justice",
-      "summary": "[Nile Post] Uganda has told Africa's top labour forum that economic growth alone cannot deliver social justice without decent jobs, stronger social protection and deliberate efforts to move millions of workers from subsistence activities into the formal economy.",
-      "country": "UGA",
-      "category": "MACRO",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T09:19:05+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030096.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030096.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "484206382a",
-      "title": "Cédéao: suite à des contributions impayées, l’organisation ouest-africaine face à un mur financier",
-      "summary": "Les finances de la Communauté économique des États de l'Afrique de l'Ouest (Cédéao) sont dans le rouge, avec 873 millions de dollars d'arriérés de prélèvements communautaires. C’est la réalité à laquelle doit faire face le nouveau président de sa Commission, Birame Diop, qui se dit préoccupé. À 10 jours d’un sommet à Abuja, le général sénégalais et ses équipes peaufinent des solutions à présenter aux chefs d’État et de gouvernement de la Cédéao.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-03T09:11:38+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261203-c%C3%A9d%C3%A9ao-suite-%C3%A0-des-contributions-impay%C3%A9es-l-organisation-ouest-africaine-face-%C3%A0-un-mur-financier"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261203-c%C3%A9d%C3%A9ao-suite-%C3%A0-des-contributions-impay%C3%A9es-l-organisation-ouest-africaine-face-%C3%A0-un-mur-financier"
-        }
-      ],
-      "confirmation_count": 1
     },
     {
       "id": "9f30750f0a",
@@ -3754,70 +3789,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "a2fe8c0f7f",
-      "title": "No Outright Ban On Raw Cashew Exports - TCDA",
-      "summary": "[Ghanaian Times] The Chief Executive Officer of the Tree Crops Development Authority (TCDA), Andrews Osei Okrah, has assured actors in the cashew industry that there is no outright ban on raw cashew exports, contrary to concerns raised by some industry players.",
-      "country": "GHA",
-      "category": "MACRO",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "FINANCING",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:28:05+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020101.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020101.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ba3c90d68c",
-      "title": "Beyond the Bank - Ghana's Growing Cybersecurity Threat",
-      "summary": "[Ghanaian Times] AS Ghana's banking sector accelerates its digital transformation, millions of customers now enjoy the convenience of transferring funds, paying bills, and accessing financial services from the comfort of their homes. Behind every successful transaction lies a significant investment by banks in advanced security systems, fraud detection tools, and cybersecurity infrastructure designed to protect customer assets and maintain trust.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:23:48+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020100.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020100.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "f295e1ffd6",
       "title": "Mozambique - India's Gas Ambitions Meet Cabo Delgado's Security Test",
       "summary": "[African Arguments] India's energy partnership with Mozambique is often discussed in terms of natural gas, investment and supply diversification. The Rovuma Basin offers Indian companies a stake in one of Africa's major gas developments and gives New Delhi a strategic presence in the western Indian Ocean. But the insurgency in Cabo Delgado, Mozambique's northernmost province, exposes a weakness in this approach: energy infrastructure cannot be secured in isolation from…",
@@ -3909,38 +3880,6 @@
           "name": "AllAfrica · Tanzanie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612010308.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "aa03b6ff72",
-      "title": "Prez Orders Probe Into Cyber-Attacks On Banks &#xB7; Task Force to Submit Preliminary Report in 7 Days",
-      "summary": "[Ghanaian Times] President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations to immediately establish a task force to investigate recent cyber-attacks on financial institutions.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-01T09:52:18+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612010190.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612010190.html"
         }
       ],
       "confirmation_count": 1
@@ -4330,38 +4269,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "dc6f5283c4",
-      "title": "As Senegal Sets Youth Games Medal Record, Olympic Hero Calls for More Investment",
-      "summary": "[RFI] With wins in taekwondo, beach wrestling, judo and three-a-side basketball, hosts Senegal have clocked up a record nine medals at the 2026 Youth Olympic Games in Dakar - starting from a previous tally of zero. But if the country wants to replicate this success in the future, investment and infrastructure are key, according to its sole adult Olympic medal winner.",
-      "country": "SEN",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-11-12T05:02:03+00:00",
-      "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611120004.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611120004.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "def72b771f",
       "title": "Ivory Coast Rubber Production Hits 2m Tons As Farmers Shift From Cocoa",
       "summary": "[Daba Finance] Ivory Coast's natural rubber production rose to approximately 2 million metric tons in 2025 from 1.8 million tons in 2024, an increase of 11.1%, as more farmers shifted from cocoa cultivation to rubber. The Association of Natural Rubber Professionals of Côte d'Ivoire (APROMAC) announced the figures during an industry event in Abidjan. The country has become Africa's largest rubber producer and ranks second worldwide behind Thailand, according to the…",
@@ -4389,6 +4296,172 @@
           "name": "AllAfrica · Côte d'Ivoire",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611110117.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "9ef425eae1",
+      "title": "Ethiopia's Abiy Ahmed to Become President After Constitutional Changes",
+      "summary": "[Daba Finance] Ethiopian Prime Minister Abiy Ahmed is set to become president on April 9, 2027, after lawmakers approved constitutional changes that will combine the country's 2 highest executive offices.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 4,
+      "verified": true,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:38:03+00:00",
+      "lead_source": {
+        "id": "aa-eth",
+        "name": "AllAfrica · Éthiopie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040621.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-eth",
+          "name": "AllAfrica · Éthiopie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040621.html"
+        },
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/"
+        }
+      ],
+      "confirmation_count": 2
+    },
+    {
+      "id": "7c372297e4",
+      "title": "Mozambique : après la Chine, Maputo négocie un réaménagement de sa dette avec le Club de Paris",
+      "summary": "Le Mozambique franchit une nouvelle étape dans le traitement de sa dette souveraine. La ministre des Finances, Carla Loveira, a annoncé, vendredi 4 décembre 2026, la conclusion des négociations avec la Chine sur le rééchelonnement de la dette bilatérale et l’avancement des discussions avec les créanciers du Club de Paris. Cette annonce intervient alors qu’une…",
+      "country": "MOZ",
+      "category": "MACRO",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T18:03:27+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/04/mozambique-apres-la-chine-maputo-negocie-un-reamenagement-de-sa-dette-avec-le-club-de-paris/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/04/mozambique-apres-la-chine-maputo-negocie-un-reamenagement-de-sa-dette-avec-le-club-de-paris/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4755ea9e77",
+      "title": "Vista Foundation Urges Government to Increase Support for Refugee Women in Uganda",
+      "summary": "[Nile Post] VISTA Foundation Uganda has called on the government to increase support for refugee women through community-based organisations, warning that many continue to face language barriers, discrimination and economic exploitation as they rebuild their lives in Uganda.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:53+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040547.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040547.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "3a5add74d5",
+      "title": "Mozambique: Police dismantle suspected muggers’ hideouts in the ‘barreiras do Museu’, Maputo city",
+      "summary": "The Police of the Republic of Mozambique (PRM) in Maputo city dismantled several makeshift shelters hidden in the vegetation on the Museum embankments (barreiras do Museu) earlier this month, the Comando da PRM in Cidade de Maputo announced today. The shelters were allegedly being used as hideouts by individuals suspected of mugging pedestrians in the…\nSource",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T17:51:38+00:00",
+      "lead_source": {
+        "id": "club-moz",
+        "name": "Club of Mozambique",
+        "tier": 2,
+        "url": "https://clubofmozambique.com/news/mozambique-police-dismantle-suspected-muggers-hideouts-in-the-barreiras-do-museu-maputo-city/"
+      },
+      "confirming_sources": [
+        {
+          "id": "club-moz",
+          "name": "Club of Mozambique",
+          "tier": 2,
+          "url": "https://clubofmozambique.com/news/mozambique-police-dismantle-suspected-muggers-hideouts-in-the-barreiras-do-museu-maputo-city/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "eb67f196ea",
+      "title": "Mozambique: CIM withdraws legal action against rice and wheat import mechanism",
+      "summary": "Companhia Industrial da Matola (CIM) today announced that it has agreed to end its legal actions against the legislation giving the Mozambique Grain Institute (Instituto de Cereais de Moçambique – ICM) responsibility for coordinating rice and wheat imports, following an agreement with the Government. “Under the understanding reached between CIM and the Government, the company…\nSource",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T17:35:04+00:00",
+      "lead_source": {
+        "id": "club-moz",
+        "name": "Club of Mozambique",
+        "tier": 2,
+        "url": "https://clubofmozambique.com/news/mozambique-cim-withdraws-legal-action-against-rice-and-wheat-import-mechanism/"
+      },
+      "confirming_sources": [
+        {
+          "id": "club-moz",
+          "name": "Club of Mozambique",
+          "tier": 2,
+          "url": "https://clubofmozambique.com/news/mozambique-cim-withdraws-legal-action-against-rice-and-wheat-import-mechanism/"
         }
       ],
       "confirmation_count": 1
@@ -4682,44 +4755,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "92caacf76c",
-      "title": "Government Views Citizen-Centred Digitalization Crucial for Social Transformation",
-      "summary": "[AIM] Maputo -- The Mozambican government believes that digital transformation should put citizens at the centre of public policies, promoting inclusion, access to information and active participation in development and democratic processes.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:21:17+00:00",
-      "lead_source": {
-        "id": "aa-moz",
-        "name": "AllAfrica · Mozambique",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040244.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-moz",
-          "name": "AllAfrica · Mozambique",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040244.html"
-        },
-        {
-          "id": "club-moz",
-          "name": "Club of Mozambique",
-          "tier": 2,
-          "url": "https://clubofmozambique.com/news/mozambique-government-views-citizen-centred-digitalisation-crucial-for-social-transformation/"
-        }
-      ],
-      "confirmation_count": 2
-    },
-    {
       "id": "965f227827",
       "title": "Nkwocha - Opposition Must Explain How It Hopes to Fix Challenges Facing Nigeria",
       "summary": "[This Day] Senior Special Assistant to the President on Media &amp; Communications, Stanley Nkwocha, in this interview, speaks on the All Progressives Congress presidential campaign ahead of the 2027 general election, grassroots mobilisation, political realignments and the economic reforms of President Bola Tinubu. He also addresses concerns over economic hardship, opposition politics and the administration's long-term development agenda. Deji Elumoye brings excepts.",
@@ -4747,38 +4782,6 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040226.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "cd088ece9e",
-      "title": "Éthiopie : la réforme constitutionnelle et le retour du pouvoir présidentiel, entre rééquilibrage institutionnel et bataille pour le contrôle de l’exécutif",
-      "summary": "Le Parlement éthiopien a approuvé une révision constitutionnelle instaurant un régime présidentiel en lieu et place du système parlementaire incarné par un Premier ministre très fort constitutionnellement. Pour rappel, il y a une trentaine d’années, Meles Zenawi, alors président de l’Éthiopie (1991-1995), a entrepris une révision constitutionnelle s’inspirant du modèle parlementaire, attribuant le pouvoir exécutif…",
-      "country": "ETH",
-      "category": "MACRO",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T09:39:27+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/ethiopie-la-reforme-constitutionnelle-et-le-retour-du-pouvoir-presidentiel-entre-reequilibrage-institutionnel-et-bataille-pour-le-controle-de-lexecutif/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/ethiopie-la-reforme-constitutionnelle-et-le-retour-du-pouvoir-presidentiel-entre-reequilibrage-institutionnel-et-bataille-pour-le-controle-de-lexecutif/"
         }
       ],
       "confirmation_count": 1
@@ -5097,70 +5100,6 @@
           "name": "AllAfrica · Éthiopie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612020181.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4c86f12c70",
-      "title": "Govt Has No Clear Private Sector Policy - Minority Leader",
-      "summary": "[Ghanaian Times] The Minority Leader in Parliament, Mr Afenyo-Markin, has accused the government of failing to introduce policies and incentives to promote private sector participation in economic growth, following the cancellation of the One District One Factory (1D1F) initiative.",
-      "country": "GHA",
-      "category": "MACRO",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:32:59+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020104.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020104.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "96e6e90abb",
-      "title": "Ugandan Music Legend Jose Chameleone Dies At 47, Family Appeals for Privacy",
-      "summary": "[Capital FM] Kampala, Uganda -- Ugandan music star Dr Joseph Mayanja, popularly known as Jose Chameleone, has died aged 47, his management has announced.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "ANNOUNCED",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T05:39:15+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020041.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020041.html"
         }
       ],
       "confirmation_count": 1
@@ -5580,6 +5519,1158 @@
       "confirmation_count": 1
     },
     {
+      "id": "2106aa7e25",
+      "title": "Personal Hope and Trust",
+      "summary": "[Ghanaian Times] Dr Wayne Dyer believes that when you lose sight of hope for yourself and begin to see yourself as trapped by your circumstances, you soon become confused and spiritually weakened.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:45+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040612.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040612.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1b060a411c",
+      "title": "Lower Inflation Must Translate Into Real Relief",
+      "summary": "[Ghanaian Times] GHANA'S inflation rate has declined again, offering some encouragement to households and businesses struggling with the cost of living.",
+      "country": "GHA",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:45+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040613.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040613.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ac1629fafd",
+      "title": "Beyond Mineral Wealth - Farmers Are the Backbone of Our Economy",
+      "summary": "[Ghanaian Times] Agriculture remains one of the most important pillars of Ghana's economy, sustaining livelihoods, supporting industries and contributing significantly to food security and national development. Behind every meal on our tables are farmers whose hard work, resilience and dedication keep the nation fed, often despite unpredictable weather conditions and other production challenges.",
+      "country": "GHA",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:44+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040610.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040610.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7b0e4e46dd",
+      "title": "Why Fiber, Not Just Faster Data, Is Ghana's Next Digital Priority",
+      "summary": "[Ghanaian Times] Walk into most Ghanaian homes today and you will find several phones, at least one smart TV, and a Wi-Fi router working overtime to hold it all together. That router is usually running on mobile data repackaged for home use, never quite built for the job it is now being asked to do.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:44+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040611.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040611.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "25f28e1728",
+      "title": "Technical Institutions Urged to Partner Emoto to Train Ev Technicians",
+      "summary": "[Ghanaian Times] Technical institutions across the country have been urged to partner with eMOTO, an electric mobility company, to train technicians and instructors to support the growing electric vehicle (EV) industry in Ghana.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:43+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040608.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040608.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6f4817cc6a",
+      "title": "Polas Headquarters Chapter Marks First Anniversary With Health Walk",
+      "summary": "[Ghanaian Times] The Police Ladies Association (POLAS), Headquarters Chapter, has commenced activities to mark its first anniversary with a health walk in Accra to celebrate the contributions of women to policing and promote unity among female police officers.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:42+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040606.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040606.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7b8332716c",
+      "title": "UNFPA Sensitises Okada Riders On Gender-Based Violence, Women and Gender Equality",
+      "summary": "[Ghanaian Times] The United Nations Population Fund (UNFPA) has engaged about 85 commercial motorcycle riders, popularly known as okada riders, at Ofoase in the Akyemansa District and Nkawkaw in the Kwahu West Municipality to educate them on teenage pregnancy, violence against women and girls, and gender equality.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:41+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040605.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040605.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "825980c0f6",
+      "title": "DAFCON 2026 - Flying Start for Ghana's Black Wonders &#xB7; Mosr Sends Goodwill Message to Team",
+      "summary": "[Ghanaian Times] Ghana's national deaf football team, the Black Wonders, kicked off their 2026 DAFCON campaign on a winning note, registering a 2-1 victory over Kenya's Deaf Harambee Stars yesterday at the Abebe Bikila Stadium in Ethiopia.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:40+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040603.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040603.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5382f719fa",
+      "title": "Medeama-Rospak Controversy Puts GFA's Multi-Club Ownership Rules Under the Spotlight",
+      "summary": "[Ghanaian Times] The MTN FA Cup is a competition built on surprises, giant-killing ambitions and the beautiful uncertainty of knockout football.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:40+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040604.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040604.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "0b4a48d115",
+      "title": "Boakye Optimistic As Black Queens Close in On Final Phase",
+      "summary": "[Ghanaian Times] Black Queens captain, Portia Boakye, is optimistic of the team making it to the final stage of the FIFA Women's World Cup play-off tournament.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040601.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040601.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e3594ed2bf",
+      "title": "Ghana Hit Three Past Uzbekistan to Secure Second Victory",
+      "summary": "[Ghanaian Times] Ghana hit three past Uzbekistan to secure their second victory in the FIFA Women's World Cup play-off tournament.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T23:24:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040602.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040602.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f0234a049c",
+      "title": "Madagáscar emite mandados de captura contra antigos líderes",
+      "summary": "Andry Rajoelina e Christian Ntsay foram acusados de transferir para o Irão aeronaves que foram usadas para contornar sanções norte-americanas e da UE. Fugiram ambos de Madagáscar, em 2025.",
+      "country": "MDG",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-04T23:09:41+00:00",
+      "lead_source": {
+        "id": "observador",
+        "name": "Observador",
+        "tier": 2,
+        "url": "https://observador.pt/2026/12/04/madagascar-emite-mandados-de-captura-contra-ex-presidente-e-ex-primeiro-ministro/"
+      },
+      "confirming_sources": [
+        {
+          "id": "observador",
+          "name": "Observador",
+          "tier": 2,
+          "url": "https://observador.pt/2026/12/04/madagascar-emite-mandados-de-captura-contra-ex-presidente-e-ex-primeiro-ministro/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ff8b69c62e",
+      "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
+      "summary": "Au Sénégal, des rescapés des pirogues parties vers les îles Canaries sont rentrés au pays vendredi 4 décembre, après les nombreux drames sur la route atlantique. C'est le cas à Bargny, près de Dakar, d'où une pirogue de près de 400 personnes était partie le 19 novembre dernier. Sur place, les 171 rescapés sont pris en charge, tandis que des familles cherchent encore leurs proches disparus.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T22:00:28+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261204-s%C3%A9n%C3%A9gal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-%C3%A0-bargny"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261204-s%C3%A9n%C3%A9gal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-%C3%A0-bargny"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c9ac62ea1b",
+      "title": "Soudan du Sud : la sécheresse créé des tensions entre humains et animaux",
+      "summary": "À l’extrême nord de l’État de Warrap, la pénurie d’eau engendrée par une sécheresse prolongée a déclenché une lutte pour la survie opposant les animaux aux humains.",
+      "country": "SSD",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T21:32:05+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/04/soudan-du-sud-la-secheresse-engendre-une-penurie-deau-dans-letat-de-warrap/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/04/soudan-du-sud-la-secheresse-engendre-une-penurie-deau-dans-letat-de-warrap/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5d07d8cd04",
+      "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
+      "summary": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T21:08:13+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "32566933c2",
+      "title": "Marbles, bells and metal drums: How The Gambia votes",
+      "summary": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
+      "country": "GMB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T21:00:04+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e6c2672487",
+      "title": "Keep Your Cholesterol Levels in Check This Christmas",
+      "summary": "[Ghanaian Times] December is here, and the festive season is upon us. Christmas is usually a time for family gatherings, parties and good food, but the excitement of the season can also come with habits that may put people's health at risk.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:41+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040591.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040591.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "9c57ab0c49",
+      "title": "Tennis - Interplast Open Championship Goes International",
+      "summary": "[Ghanaian Times] The seventh edition of the Interplast Open Tennis Championship has been slated for the Accra Lawn Tennis Club (ALTC) from December 7 to 12.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:41+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040592.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040592.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "17c6bcf4f3",
+      "title": "Freedomhouse Holds Maiden Multitudes Sunday to Promote Spiritual Transformation",
+      "summary": "[Ghanaian Times] FreedomHouse International Christian Centre has held the maiden edition of its Multitudes Sunday Service across its branches, aimed at promoting the Gospel of Jesus Christ and providing an avenue for spiritual transformation.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:40+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040589.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040589.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b8d8cc90eb",
+      "title": "Stratcomm Africa Ranks 38th in Ghana Club 100",
+      "summary": "[Ghanaian Times] Strategic Communications Africa Limited (Stratcomm Africa) has ranked 38th among Ghana's 100 leading companies, making its fourth appearance on the prestigious Ghana Club 100 list.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040586.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040586.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "496063cc3a",
+      "title": "Wangara Chiefs Demand Accelerated Development of Kintampo",
+      "summary": "[Ghanaian Times] The President of the National Council of Wangara Chiefs, Masaba Yusif Coulibally Fanyinama, has appealed to the government to accelerate development in Kintampo, particularly in road infrastructure, drainage, education, healthcare and tourism.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040587.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040587.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6e3b7df51c",
+      "title": "Sandvik Ghana Wins Top Mining Industry Award",
+      "summary": "[Ghanaian Times] Sandvik Mining and Construction Ghana Ltd has strengthened its position in Ghana's mining industry after being named the Best Performer in Mine Supplies and Support Services at the 12th Ghana Mining Industry Awards (GMIA).",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:38+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040584.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040584.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "68a9595da9",
+      "title": "NHIA Urges Private Health Insurers to Prioritise Claims Payment",
+      "summary": "[Ghanaian Times] The National Health Insurance Authority (NHIA) has called on private health insurance schemes in Ghana to prioritise the prompt payment of claims, protect the interests of members and improve service delivery to strengthen public confidence in the industry.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:38+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040585.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040585.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4cf1400351",
+      "title": "Shoe Fabriek Donates to Two Institutions to Mark International Day of Persons With Disabilities",
+      "summary": "[Ghanaian Times] Ghanaian footwear manufacturer, Shoe Fabriek, has donated 600 pairs of shoes and sandals valued at more than GH¢100,000 to the Mampong Demonstration School for the Deaf and the Akropong School for the Blind.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:37+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040582.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040582.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4b3068f5cc",
+      "title": "NDC Targets All 18 Seats in Northern Region",
+      "summary": "[Ghanaian Times] The newly elected Northern Regional Chairman of the National Democratic Congress (NDC), Mr Godfred Apasinaba Sulemana Wumbei, has targeted winning all 18 parliamentary seats for the party in the region in the 2028 general elections.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:37+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040583.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040583.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f58c8705b6",
+      "title": "Govt Plans New Technology to Secure Borders",
+      "summary": "[Ghanaian Times] The government is to modernise border security infrastructure and strengthen surveillance systems to address operational challenges affecting the country's migration management and territorial protection.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "OPERATIONAL",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:35+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040578.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040578.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "46364dd9d2",
+      "title": "Ghana Secures &#x20AC;8m for Managing Migration Better Project",
+      "summary": "[Ghanaian Times] The Minister for the Interior, Mr Muntaka Mohammed-Mubarak, has reaffirmed the government's commitment to promoting internal security, strengthening migration governance and protecting the rights and safety of persons in Ghana.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T20:46:32+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040573.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040573.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "255e2e4090",
+      "title": "Madagascar : Rajoelina visé par un mandat d’arrêt international",
+      "summary": "La justice a émis des mandats d'arrêt internationaux à l'encontre de l'ancien président Andry Rajoelina et de son ancien Premier ministre dans le cadre d'une affaire trouble concernant le transfert de cinq Boeing 777 vers l'Iran.",
+      "country": "MDG",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T20:15:55+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/04/madagascar-rajoelina-vise-par-un-mandat-darret-international/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/04/madagascar-rajoelina-vise-par-un-mandat-darret-international/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8f90fcebac",
+      "title": "Rajoelina faces international warrant over planes sent to Iran",
+      "summary": "Madagascar has issued international arrest warrants for ex-president Andry Rajoelina and his former prime minister over a murky deal involving five Boeing 777s transferred to Iran, the justice ministry said.",
+      "country": "MDG",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T19:01:59+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/04/rajoelina-faces-international-warrant-over-planes-sent-to-iran/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/04/rajoelina-faces-international-warrant-over-planes-sent-to-iran/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "badf881f55",
+      "title": "Burkina Faso withdraws from global extractive transparency initiative",
+      "summary": "Burkina Faso is withdrawing from the international Extractive Industries Transparency Initiative, known as EITI, as the government establishes a new national body to oversee the mining sector.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:29:00+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/04/burkina-faso-withdraws-from-global-extractive-transparency-initiative/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/04/burkina-faso-withdraws-from-global-extractive-transparency-initiative/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "cd9f0d884b",
+      "title": "Sierra Leone VP Jalloh: Drug trafficker Bolle Jos is a transnational issue",
+      "summary": "From a Dutch extradition demand to US deportees, maritime security and rapprochement with the Sahel states, Sierra Leone Vice President Mohamed Jalloh faces a tricky slate of problems on which to apply his veteran diplomatic skills.",
+      "country": "SLE",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:08:22+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438616/sierra-leone-vp-jalloh-drug-trafficker-bolle-jos-is-a-transnational-issue/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438616/sierra-leone-vp-jalloh-drug-trafficker-bolle-jos-is-a-transnational-issue/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "9d50071235",
+      "title": "Patricia Akiror - From Masaka School Football to Uganda's National Teams and US University Soccer",
+      "summary": "[Nile Post] Patricia Akiror's football career has taken her from school football in Masaka to Uganda's national teams, domestic league success and a university football opportunity in the United States.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:54+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040548.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040548.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1ba04095b9",
+      "title": "Nakasongola Police Oc Arrested Over Assaulting Junior Officer",
+      "summary": "[Nile Post] The Officer in Charge of Nakitoma Sub-county Police Station in Nakasongola District has been arrested after a viral TikTok video showed him assaulting and humiliating a junior officer during a confrontation at the station.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:51+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040543.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040543.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "57592f8b4e",
+      "title": "Chameleone Was 'Like a Brother' - PM Nabbanja",
+      "summary": "[Nile Post] Prime Minister Robinah Nabbanja has joined Ugandans in mourning musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as more than a music icon but also a brother and personal friend.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:50+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040541.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040541.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2cc1ed0a42",
+      "title": "Parliament Pays Tribute to Chameleone, Recalls Singer's Last Visit to MPs",
+      "summary": "[Nile Post] Parliament has paid tribute to musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as a generational artist whose music transcended Uganda's borders and helped elevate the country's music industry.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:50+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040542.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040542.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e1ba82e406",
+      "title": "Gambie : quel bilan pour les 10 ans de pouvoir d'Adama Barrow ?",
+      "summary": "🇬🇲 Les Gambiens votent dimanche pour élire leur président. Candidat à un troisième mandat, Adama Barrow joue son bilan après dix ans au pouvoir. Le scrutin dira si le pays consolide ses acquis démocratiques ou poursuit son recul.",
+      "country": "GMB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-04T16:59:20+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-gambie-quel-bilan-pour-les-10-ans-de-pouvoir-d-adama-barrow"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-gambie-quel-bilan-pour-les-10-ans-de-pouvoir-d-adama-barrow"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "ccd7559850",
       "title": "Souverainisme minier : le Burkina Faso quitte l’Itie et crée sa propre organisation",
       "summary": "Le gouvernement burkinabè reproche à l’Initiative pour la transparence dans les industries extractives des « allégations non fondées » sur des sujets qui « ne couvrent pas sa mission ».",
@@ -5740,38 +6831,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "c3227b434a",
-      "title": "Governo português aprova 9.5 milhões para Maputo",
-      "summary": "Conselho de Ministros autorizou a despesa para a 4.ª fase do \"Cluster da Cooperação Portuguesa na Ilha de Moçambique\", que abrange áreas como património, ordenamento territorial e ensino pré-escolar.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-04T16:06:14+00:00",
-      "lead_source": {
-        "id": "observador",
-        "name": "Observador",
-        "tier": 2,
-        "url": "https://observador.pt/2026/12/04/governo-portugues-aprova-95-milhoes-de-euros-em-apoio-para-desenvolvimento-na-ilha-de-mocambique/"
-      },
-      "confirming_sources": [
-        {
-          "id": "observador",
-          "name": "Observador",
-          "tier": 2,
-          "url": "https://observador.pt/2026/12/04/governo-portugues-aprova-95-milhoes-de-euros-em-apoio-para-desenvolvimento-na-ilha-de-mocambique/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e41152d358",
       "title": "Bienal da Guiné-Bissau lançou “crowdfunding” para apoiar 2ª edição de Maio de 2027",
       "summary": "A 2ª edição da Bienal de Arte e Cultura da Guiné-Bissau  (Bienal MoAC Biss) vai decorrer de 1 a 31 de Maio de 2027, em Bissau, mas também em Cacheu, Bafatá e Bolama. A organização lançou uma campanha de angariação de fundos online para ajudar ao financiamento porque “a bienal é de todo o mundo: de todos os guineenses e de todos os amantes da Guiné”, conta o secretário da Fundação MoAC Biss, Mamadu Alimo Djaló. Objectivo dos fundos é garantir “o espaço, os materiais de som…",
@@ -5927,38 +6986,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/04/senegal-tiktok-supprime-des-contenus-faisant-la-promotion-de-lemigration-irreguliere/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c9ac62ea1b",
-      "title": "Soudan du Sud : la sécheresse créé des tensions entre humains et animaux",
-      "summary": "À l’extrême nord de l’État de Warrap, la pénurie d’eau engendrée par une sécheresse prolongée a déclenché une lutte pour la survie opposant les animaux aux humains.",
-      "country": "SSD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T15:04:53+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/04/soudan-du-sud-la-secheresse-engendre-une-penurie-deau-dans-letat-de-warrap/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/04/soudan-du-sud-la-secheresse-engendre-une-penurie-deau-dans-letat-de-warrap/"
         }
       ],
       "confirmation_count": 1
@@ -6407,38 +7434,6 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/making-trade-happen-uk-mozambique-partnership-takes-fresh-lychees-from-manica-to-uk-customers/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "646e418d3f",
-      "title": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
-      "summary": "Colour-coded drums are also used in the voting process in a tradition dating back to the 1960s.",
-      "country": "GMB",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T11:07:12+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss"
         }
       ],
       "confirmation_count": 1
@@ -6919,6 +7914,38 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040256.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "92caacf76c",
+      "title": "Government Views Citizen-Centred Digitalization Crucial for Social Transformation",
+      "summary": "[AIM] Maputo -- The Mozambican government believes that digital transformation should put citizens at the centre of public policies, promoting inclusion, access to information and active participation in development and democratic processes.",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T10:21:17+00:00",
+      "lead_source": {
+        "id": "aa-moz",
+        "name": "AllAfrica · Mozambique",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040244.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-moz",
+          "name": "AllAfrica · Mozambique",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040244.html"
         }
       ],
       "confirmation_count": 1
@@ -8720,454 +9747,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "8f77e0b3ab",
-      "title": "MTN Ghana Foundation Supports 160 Entrepreneurs",
-      "summary": "[Ghanaian Times] The MTN Ghana Foundation, in partnership with Innohub Foundation, has enrolled 160 entrepreneurs from the Bono, Bono East and Ahafo Regions in its Enterprise Support Programme to strengthen small and medium-sized businesses and create employment opportunities.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:49+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030557.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030557.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "beb8be04ec",
-      "title": "Black Challenge Appeal for Disability Sports Stadium After World Cup Triumph",
-      "summary": "[Ghanaian Times] Members of Ghana's national amputee football team, the Black Challenge, have called for the construction of a 3,000-capacity stadium dedicated to disability sports following their historic triumph at the 2026 Amputee Football World Cup.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:48+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030555.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030555.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "862da42198",
-      "title": "Police Arrest 22 Suspects in Drug Crackdown in Upper East",
-      "summary": "[Ghanaian Times] The Upper East Regional Police Command has arrested 22 suspects in a series of operations targeting drug peddling and use in parts of the region.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:48+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030556.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030556.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b838ab4721",
-      "title": "OFCA to Mark First Anniversary With '5km Active Walk'",
-      "summary": "[Ghanaian Times] The Orbis Family Connect Association (OFCA), a non-governmental organisation, will celebrate its first anniversary with a five-kilometre health walk on Friday, from Ayi Mensah to Peduase.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:47+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030554.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030554.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "5451ae879d",
-      "title": "Substance Abuse Demands Urgent National Action",
-      "summary": "[Ghanaian Times] The growing use of alcohol, drugs and other substances among young Ghanaians is a national concern that demands urgent and sustained attention.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:46+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030552.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030552.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "5677a10343",
-      "title": "Rahman Lawson Grabs New WBA Gold Title",
-      "summary": "[Ghanaian Times] Ghana's Musah Rahman Lawson, popularly known as 'Awoodade' has handed Baltazar Noria of Argentina a first career defeat by a split decision to win the new World Boxing Association Gold title.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:46+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030553.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030553.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "09e5abd8fb",
-      "title": "Sunyani Gears Up for 42nd National Farmers' Day",
-      "summary": "[Ghanaian Times] The 42nd National Farmers' Day Celebrations, currently underway in Sunyani, Bono Region, is heralding the Grand Durbar and National Awards ceremony on Friday, December 4, 2026.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:45+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030551.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030551.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "d32fd6a918",
-      "title": "Driver Remanded in Custody for Causing Harm to Police Officers",
-      "summary": "[Ghanaian Times] A 32-year-old driver, whose carelessness caused harm to police officers and who failed to attend to them at Toase, in the Atwima Nwabiagya South Municipality of the Ashanti Region, has been remanded into police custody by the Toase District Court.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:44+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030549.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030549.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "448639c106",
-      "title": "'6 Improved Tomato, Maize Varieties Yet to Reach Farmers'",
-      "summary": "[Ghanaian Times] The inability to commercialise six improved tomato and maize varieties developed by researchers due to inadequate public-private partnership has limited smallholder farmers' access to the seeds, a Research Fellow at the West Africa Centre for Crop Improvement (WACCI), Dr Mawulawoe Awity, has stated.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:44+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030550.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030550.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c58ac7faa4",
-      "title": "OSP Splits SML Case, Re-Arrests Six Accused",
-      "summary": "[Ghanaian Times] The Office of the Special Prosecutor (OSP) has dropped the alleged criminal charges against six persons in the Strategic Mobilisation Limited (SML) case to enable the Office to prosecute them separately from former Minister of Finance, Ken Ofori-Atta, and Mr Ernest Darko Akore, who are currently in the United States of America.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:43+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030548.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030548.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2e390872e9",
-      "title": "Reject NPA Bill - ICU Urges Parliament's Committee On Energy",
-      "summary": "[Ghanaian Times] The Industrial and Commercial Workers' Union (ICU-Ghana) has urged Parliament's Select Committee on Energy to reject the National Petroleum Authority (NPA) Bill, 2026, until relevant stakeholders are adequately consulted.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:42+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030547.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030547.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "0767a0dedb",
-      "title": "NHIA Warns Private Insurers Against Illegal Charges &#xB7; 27 Entities Receive Operating Licences",
-      "summary": "[Ghanaian Times] The Chief Executive Officer of the National Health Insurance Authority (NHIA), Dr Victor Asare Bampoe, has cautioned private health insurance operators against imposing illegal charges on policyholders.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:40+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030543.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030543.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "afb7953d14",
-      "title": "Barbados Honours President Mahama With 'Order of Freedom' Award",
-      "summary": "[Ghanaian Times] The Caribbean country, Barbados, has honoured President John Dramani Mahama with the prestigious Order of Freedom award.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:58:40+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030544.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030544.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "5a2cf83e84",
-      "title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
-      "summary": "Ethiopia approved on Thursday constitutional changes that will pave the way for current prime minister Abiy Ahmed to become president.",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T20:30:37+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "284de9b327",
       "title": "Nigeria’s cost crisis pushes former banker to street trading",
       "summary": "The 40-year-old's antics have put a spotlight on the economic hardship in Nigeria, Africa's most populous country, whose vast oil wealth has not benefited many of its citizens.",
@@ -9325,38 +9904,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-les-pressions-sociales-derri%C3%A8re-la-migration-clandestine-%C3%A0-bargny"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "696a354b2a",
-      "title": "DPP Details Separate Roles of Three Accused in Dorita Macharia Murder",
-      "summary": "[Capital FM] Nairobi -- The Director of Public Prosecutions (DPP) has outlined the separate roles attributed to three accused persons in the murder of Dorita Macharia, following the consolidation of charges against her granddaughter, Tandi Malaika, her mother, actress Regina Wambui Gitau, and Alton Jimmy Macharia.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T17:43:19+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030533.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030533.html"
         }
       ],
       "confirmation_count": 1
@@ -9906,6 +10453,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "a0b75791a1",
+      "title": "Matiang'i Says Kenya At Difficult Moment As He Accepts 2027 Presidential Nomination",
+      "summary": "[Capital FM] Nairobi -- Former Interior Cabinet Secretary Fred Matiang'i has formally accepted Jubilee Party's nomination as its presidential candidate for the August 2027 General Election, saying he is aware of the responsibility and expectations that come with the position.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T12:50:00+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612030258.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612030258.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "653dfc4635",
       "title": "Le Sénégal presse TikTok de supprimer des vidéos vantant la périlleuse traversée vers l'Europe",
       "summary": "Au Sénégal, la police met la pression sur TikTok. Alors que le pays vit une recrudescence des départs de pirogues clandestines vers l’Espagne, la police nationale confirme à RFI avoir saisi le réseau social par courrier le 30 novembre 2026 pour exiger le retrait de contenus vidéo qui encouragent et glorifient ces traversées en mer.",
@@ -10125,38 +10704,6 @@
           "name": "The Africa Report",
           "tier": 2,
           "url": "https://www.theafricareport.com/438455/are-african-banks-under-a-fresh-wave-of-cyberattacks/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "1de3d7ae19",
-      "title": "Ghana: From Wall Street to the oil board, 10 things about Solomon Quaynor",
-      "summary": "With oil output nearly halved since 2019, Ghana President John Mahama is betting on a Wall Street veteran and international financier to revive the country’s petroleum ambitions.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T11:30:00+00:00",
-      "lead_source": {
-        "id": "africa-rep",
-        "name": "The Africa Report",
-        "tier": 2,
-        "url": "https://www.theafricareport.com/438453/ghana-from-wall-street-to-the-oil-board-10-things-about-solomon-quaynor/"
-      },
-      "confirming_sources": [
-        {
-          "id": "africa-rep",
-          "name": "The Africa Report",
-          "tier": 2,
-          "url": "https://www.theafricareport.com/438453/ghana-from-wall-street-to-the-oil-board-10-things-about-solomon-quaynor/"
         }
       ],
       "confirmation_count": 1
@@ -10452,38 +10999,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "29d8ef1b90",
-      "title": "Banyana Close in On Second-Round Qualification",
-      "summary": "[Ghanaian Times] Thembi Kgatlana's second-half strike handed Banyana Banyana a crucial 1-0 victory over Ecuador, in Rabat-Salé, Morocco, leaving South Africa just one point away from securing their place in the second round of the FIFA Women's World Cup Intercontinental Playoffs.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T09:46:21+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030159.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030159.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "a91786b3e0",
       "title": "Morocco's Hakimi named men's African Player of Year for second time",
       "summary": "Morocco captain Achraf Hakimi was named men’s African Player of the Year for the second year in a row. Malawian forward, Temwa Chawinga, won the top women's prize at CAF's gala ceremony in Lagos, Nigeria, on Wednesday evening.",
@@ -10516,70 +11031,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "65722541ae",
-      "title": "Uhuru in Ghana for High-Level African Leaders' Dialogue",
-      "summary": "[Capital FM] Nairobi -- Former President Uhuru Kenyatta has arrived in Accra, Ghana, ahead of a high-level dialogue bringing together former African Heads of State and leaders of continental institutions to discuss the continent's position in a changing global order.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T09:13:06+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030081.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030081.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "1fddd70d75",
-      "title": "South Sudanese opposition parties condemn high election nomination fees",
-      "summary": "Five opposition parties in South Sudan have urged the election commission to substantially reduce the charges, warning they could be forced to boycott the polls.",
-      "country": "SSD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T08:43:10+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "ef2b1d477d",
       "title": "CAF Awards : le Marocain Achraf Hakimi décroche son 2e Ballon d’or africain",
       "summary": "Achraf Hakimi conserve son Ballon d’or africain. À 28 ans, le défenseur marocain réalise un doublé en remportant, pour la deuxième année consécutive, le trophée décerné par la Confédération africaine de football (CAF), lors d’une cérémonie organisée à Lagos, au Nigeria.",
@@ -10607,6 +11058,38 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/03/caf-awards-achraf-hakimi-decroche-son-deuxieme-ballon-dor-africain/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "58e3649002",
+      "title": "Transport Authority Barred From Suspending Driving Licences Over Unpaid Instant Fines",
+      "summary": "[Capital FM] Nairobi -- The Transport Licensing Appeals Board Tribunal has temporarily barred the National Transport and Safety Authority (NTSA) from suspending or revoking driving licences over unpaid instant fines pending a hearing on December 9, 2026.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T06:51:39+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612030021.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612030021.html"
         }
       ],
       "confirmation_count": 1
@@ -10868,38 +11351,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "730bc8c9a8",
-      "title": "Eacop Pipeline Nears Operational Stage",
-      "summary": "[Independent (Kampala)] Kampala -- The East African Crude Pipeline (EACOP) has entered its final commissioning stages, with the pipeline system placed under nitrogen preservation and commissioning teams deployed, as Uganda moves closer to starting commercial oil production.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "OPERATIONAL",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T14:32:14+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020382.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020382.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "30fb317e60",
       "title": "Ethiopia's National Dialogue Lays Foundation to Heal Historical Rifts - Renowned Historian",
       "summary": "[ENA] Addis Ababa -- Ethiopia's National Dialogue has laid an important foundation for addressing longstanding historical grievances, bridging deep-rooted divisions and building national consensus through collective engagement, renowned historian Professor Ahmed Zekaria said.",
@@ -10959,70 +11410,6 @@
           "name": "RFI Português",
           "tier": 1,
           "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261202-mo%C3%A7ambique-30-mil-pessoas-fogem-em-15-dias-da-viol%C3%AAncia-em-cabo-delgado"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "bdcedc71c8",
-      "title": "President Ruto Mourns Jose Chameleone, Says Ugandan Music Legend's Legacy Will Endure",
-      "summary": "[Capital FM] Nairobi -- President William Ruto has joined leaders and music fans across East Africa in mourning Ugandan music icon Joseph Mayanja, popularly known as Jose Chameleone, following his death aged 47.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T12:20:28+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020213.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020213.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "8fd6671fdd",
-      "title": "The Songs That Made Chameleone",
-      "summary": "[Nile Post] Kipe Kipe Kipe! If anyone could not sing along to Jose Chameleone's Kipepeo in 2005, they were probably not alive in Uganda.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T10:46:04+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020195.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020195.html"
         }
       ],
       "confirmation_count": 1
@@ -11092,102 +11479,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "c72c417c0f",
-      "title": "Details of Jose Chameleone's Final Hours Emerge",
-      "summary": "[Independent (Kampala)] Kampala -- As Uganda continues to come to terms with the death of legendary musician Joseph Mayanja, popularly known as Jose Chameleone, details of his final hours have emerged, revealing that the singer had spent much of his last day attending to professional engagements, including rehearsals for his forthcoming concert.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:58:11+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020157.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020157.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "9cac39ee35",
-      "title": "Ghana Gradually Making Progress in Fight Against Illegal Mining - CeSIS",
-      "summary": "[Ghanaian Times] The Centre for Social Impact Studies (CeSIS) has commended the government for what it describes as significant progress in the fight against illegal mining, popularly known as galamsey, citing a holistic approach that appears to be yielding positive results.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:28:18+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020102.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020102.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "acdd344280",
-      "title": "Why Ghana Must Choose Rail Over National Airline",
-      "summary": "[Ghanaian Times] ACCRA is suffocating. Every morning and evening, thousands of Ghanaians lose hours of their lives sitting in traffic that crawls below 20 kilometres per hour on major corridors.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-02T09:23:30+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612020099.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612020099.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e3e0c7d299",
       "title": "Airtel Money Kenya Appoints Kenneth Gitonga As MD",
       "summary": "Airtel Money Kenya has appointed Kenneth Gitonga as its Managing Director, bringing in an executive with more than 20 years...\nSource",
@@ -11247,38 +11538,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1860417/economie-entreprises/kinshasa-addis-abeba-luanda-comment-les-villes-africaines-avalent-tout-sur-leur-passage/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "5ad411eb29",
-      "title": "L’Ouganda joue-t-il un double jeu dans l’est de la RDC ?",
-      "summary": "Les menaces proférées par le chef d’état-major ougandais Muhoozi Kainerugaba et l’offensive menée vers Bunia par le groupe rebelle de Thomas Lubanga ont renforcé la méfiance de Kinshasa à l’égard de Kampala.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-02T07:56:31+00:00",
-      "lead_source": {
-        "id": "ja",
-        "name": "Jeune Afrique",
-        "tier": 2,
-        "url": "https://www.jeuneafrique.com/1867079/politique/louganda-joue-t-il-un-double-jeu-dans-lest-de-la-rdc/"
-      },
-      "confirming_sources": [
-        {
-          "id": "ja",
-          "name": "Jeune Afrique",
-          "tier": 2,
-          "url": "https://www.jeuneafrique.com/1867079/politique/louganda-joue-t-il-un-double-jeu-dans-lest-de-la-rdc/"
         }
       ],
       "confirmation_count": 1
@@ -11476,38 +11735,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "3650749dee",
-      "title": "Soudan du Sud : fin du recensement pour les premières élections du pays",
-      "summary": "🇸🇸 Au Soudan du Sud, le recensement électoral est terminé en vue des premières élections présidentielles et législatives depuis l’indépendance du pays. Le scrutin est prévu le 11 février, mais des observateurs doutent que les conditions soient réunies pour garantir une élection crédible.",
-      "country": "SSD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-01T14:29:05+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "93a7aa50d3",
       "title": "Ethiopia's Global Climate Leadership, Development Drive and Regional Diplomacy Take Center Stage in November",
       "summary": "[ENA] Ethiopia's growing international engagement, ambitious development agenda, and regional peace initiatives featured prominently in November 2026, as the country advanced preparations to host COP32, convened Africa's flagship public health conference, and stepped-up diplomatic efforts to promote peace and stability in the Horn of Africa.",
@@ -11604,38 +11831,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "4a5568b520",
-      "title": "Kefi Resets Ethiopia's Tulu Kapi Development Timeline, Proposes 2 Percent Profit Share for Local Community",
-      "summary": "[Addis Standard] Addis Abeba -- KEFI Gold and Copper has revised the development timeline for its Tulu Kapi gold project in Ethiopia's western Oromia, targeting first gold production by the end of 2028 and proposing a 2% share of project profits for the local community, following a security-related disruption that halted development earlier this year.",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-01T12:42:24+00:00",
-      "lead_source": {
-        "id": "aa-eth",
-        "name": "AllAfrica · Éthiopie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612010278.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-eth",
-          "name": "AllAfrica · Éthiopie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612010278.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "b4a947e05e",
       "title": "Pgr Reports Alleged Threats Against Its Witnesses and Assistant",
       "summary": "[AIM] Maputo -- The Attorney General's Office (PGR) has reported alleged threats against its witnesses and assistant during the trial of Venâncio Mondlane, a former presidential candidate, who's accused of committing five crimes related to 2024 post-election mass demonstrations.",
@@ -11695,38 +11890,6 @@
           "name": "CIO Africa",
           "tier": 2,
           "url": "https://cioafrica.co/3-in-4-kenyan-businesses-lack-ai-policy/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "124d63d449",
-      "title": "Child Labour Declines By 2,020 in 777 Communities",
-      "summary": "[Ghanaian Times] THE number of children identified as being at risk of child labour in Ghana declined by 2,020 in 2024, from 16,225 in 2023 to 14,205, the 2024 Annual National Child Labour Report has revealed.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-01T09:53:47+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612010193.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612010193.html"
         }
       ],
       "confirmation_count": 1
@@ -11951,38 +12114,6 @@
           "name": "AllAfrica · Côte d'Ivoire",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612010101.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4f0d8be3f9",
-      "title": "The Levy That Cleans Nothing - Why Accra Pays for Sanitation It Does Not Receive",
-      "summary": "[African Arguments] Efua Mensah sells tomatoes at Makola Market in central Accra. She arrives before 5am, arranges her tomatoes in neat piles, and pays her daily sanitation levy before she sells her first crate.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-01T07:04:58+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612010093.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612010093.html"
         }
       ],
       "confirmation_count": 1
