@@ -1,38 +1,39 @@
 {
-  "generated_at": "2026-12-06T21:51:57.112883+00:00",
+  "generated_at": "2026-12-07T03:27:33.001063+00:00",
   "stats": {
-    "total_signals": 413,
+    "total_signals": 420,
     "verified_signals": 11,
-    "countries_covered": 25,
+    "countries_covered": 26,
     "sources_active": 40,
     "per_country": {
-      "SOM": 5,
-      "SEN": 54,
-      "NGA": 50,
-      "GHA": 36,
+      "NGA": 51,
+      "SEN": 56,
+      "GHA": 35,
       "UGA": 29,
-      "KEN": 48,
-      "MOZ": 36,
-      "CIV": 29,
+      "KEN": 49,
+      "MOZ": 37,
+      "CIV": 31,
       "ETH": 34,
       "TZA": 30,
+      "SOM": 3,
       "BFA": 7,
-      "GMB": 22,
+      "GMB": 24,
       "MDG": 2,
       "GIN": 1,
       "MUS": 1,
-      "MLI": 8,
+      "MLI": 7,
       "DJI": 3,
       "NER": 1,
+      "CPV": 1,
       "GNB": 4,
-      "BEN": 2,
+      "BEN": 3,
       "RWA": 5,
       "SLE": 2,
       "SSD": 2,
       "TGO": 1,
       "MWI": 1
     },
-    "west_signals": 217,
+    "west_signals": 224,
     "east_signals": 196
   },
   "sources": [
@@ -279,11 +280,11 @@
   ],
   "signals": [
     {
-      "id": "3ab940b539",
-      "title": "One killed, 28 wounded in Somalia clashes",
-      "summary": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-      "country": "SOM",
-      "category": "AUTRE",
+      "id": "c4a1903483",
+      "title": "FG - Exxonmobil, Others' $1bn Usan Project Signals Renewed Investor Confidence in Nigeria's Oil Sector",
+      "summary": "[This Day] Abuja -- The federal government said over the weekend that the $1 billion Usan Infill Project, expected to deliver an additional 40,000 barrels of crude oil per day within 18 months, demonstrated renewed investor confidence in Nigeria's oil and gas industry.",
+      "country": "NGA",
+      "category": "FINANCING",
       "severity": 4,
       "credibility": 2,
       "verified": false,
@@ -293,19 +294,51 @@
       "fdi": false,
       "sectors": [],
       "lang": "en",
-      "published": "2026-12-06T16:31:45+00:00",
+      "published": "2026-12-07T03:06:34+00:00",
       "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070004.html"
       },
       "confirming_sources": [
         {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070004.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a09d38d7e0",
+      "title": "Des attaques dans le centre du Nigeria font au moins 80 morts",
+      "summary": "Des attaques survenues jeudi et vendredi dans l'État de Plateau, dans le centre du Nigeria, ont fait au moins 80 morts, selon un bilan officiel qui pourrait s'aggraver. L'insécurité est un enjeu majeur des élections du 16 janvier, alors que le pays et confronté à des attaques jihadistes et à des raids de bandes armées.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T22:42:42+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
           "tier": 1,
-          "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+          "url": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts"
         }
       ],
       "confirmation_count": 1
@@ -338,6 +371,38 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ae068cc314",
+      "title": "Emigration clandestine : la bataille se gagne sur le terrain économique",
+      "summary": "Pourquoi notre jeunesse prend la mer, et pourquoi la réponse est d’abord industrielle Par Lansana Gagny Sakho, Secrétaire Général du CAVIE | Expert en gouvernance publique & Intelligence économique ; auteur de « Gouverner est un Métier » — L’Harmattan-Sénégal, 2026 Une course vers la dignité, pas vers la mort Novembre 2026 restera un mois…",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T13:54:15+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/06/emigration-clandestine-la-bataille-se-gagne-sur-le-terrain-economique/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/06/emigration-clandestine-la-bataille-se-gagne-sur-le-terrain-economique/"
         }
       ],
       "confirmation_count": 1
@@ -600,38 +665,6 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040546.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f9af19aae7",
-      "title": "How Ex-NBA Chair Was Killed in Oyo",
-      "summary": "[Daily Trust] A former chairman of the Nigerian Bar Association Oyo Town Branch, Chief Rasaki Ayodele Olawuwo, has died following an alleged stabbing incident involving his wife, Adejoke.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:34:06+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040263.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040263.html"
         }
       ],
       "confirmation_count": 1
@@ -1479,38 +1512,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "fb4ea994e6",
-      "title": "Experts Call for Stronger Emergency Care Services",
-      "summary": "[Daily News] Kilimanjaro -- HEALTH experts have called for stronger emergency and critical care services in health facilities to improve the management of life-threatening conditions and prevent avoidable deaths.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-11-26T11:08:41+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611260306.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611260306.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "66acbb2a8e",
       "title": "Sirexe 2026 Closes With Nearly 5,000 Billion CFA Francs in Investments",
       "summary": "[Daba Finance] The International Exhibition on Extractive Resources and Energy (SIREXE) concluded its second edition in Abidjan on Sunday, November 22, signaling significant investment opportunities. The event, presided over by Prime Minister Robert Beugré Mambé, attracted 4,913 billion CFA francs in investment commitments. General Commissioner Mireille Aka presented a preliminary report detailing 27 signed financing agreements. This success confirms SIREXE's ambition to…",
@@ -1863,6 +1864,134 @@
       "confirmation_count": 1
     },
     {
+      "id": "72741de41b",
+      "title": "Why Igboho's Security Operations Should Be Checked",
+      "summary": "[This Day] The concerns raised last week by Amnesty International over claims by a Yoruba Nation activist, Sunday Adeyemo, popularly known as Sunday Igboho, that President Bola Tinubu directed him to sustain security operations across the South-west, has raised fresh debate on the role of private armies in the 2027 elections.",
+      "country": "NGA",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "FINANCING",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:41+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070017.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070017.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "fb875246cc",
+      "title": "As Violence Threatens 2027 Elections",
+      "summary": "[This Day] The concerns raised by the Inter-Party Advisory Council (IPAC) last week over growing security threats ahead of the 2027 general election should be taken seriously by the Nigeria Police Force and other security agencies.",
+      "country": "NGA",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "FINANCING",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:41+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070018.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070018.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "338bad2393",
+      "title": "In Delta, Shettima Attacks Atiku, Says Nigerians Won't Elect Divisive Character in 2027",
+      "summary": "[This Day] *Insists Tinubu's economic reforms have strengthened Nigeria's fiscal federalism",
+      "country": "NGA",
+      "category": "MACRO",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:33+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070002.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070002.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "857872b648",
+      "title": "Mutfwang, Makinde Suspend Campaigns, Obi Outraged As Death Toll in Plateau Attacks Hits 62",
+      "summary": "[This Day] *Plateau gov bans motorcycle movement, sale of petrol in jerrycans",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:32+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070001.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070001.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "bebbcffe72",
       "title": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
       "summary": "The more orders Chowdeck gets in a Lagos neighbourhood, the less it costs to deliver each one. Its $21 million round will test whether groceries can make those routes busier and whether Chowdeck can build the same advantage in cities where rivals already have a head start.",
@@ -1922,6 +2051,38 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/06/somalie-au-moins-huit-blesses-dans-de-nouveaux-affrontements-a-baidoa/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6cd59b686f",
+      "title": "Mozambique : 35 millions USD pour étendre les réseaux mobiles et déployer la 5G dans les capitales provinciales",
+      "summary": "L’Institut national des communications du Mozambique (INCM), l’autorité de régulation des télécommunications, prévoit d’investir 35 millions de dollars dans de nouvelles infrastructures afin d’améliorer la couverture des réseaux mobiles à travers le pays. Ce programme vise à élargir l’accès aux services numériques et à réduire les zones insuffisamment couvertes. À l’horizon 2030, l’institution entend étendre…",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T07:14:48+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/"
         }
       ],
       "confirmation_count": 1
@@ -2057,6 +2218,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "79336f049b",
+      "title": "Serge Akl : « Avec le PND 2026-2030, l’État confie au secteur privé 70 % des investissements prévus »",
+      "summary": "Présente depuis plus d’un siècle en Côte d’Ivoire, la communauté d’affaires libanaise accompagne les mutations de l’économie ivoirienne, du commerce à l’industrie. Entre diversification des investissements, transformation locale des matières premières et nouvelles ambitions industrielles à l’horizon 2030, Serge Akl, Directeur Général de la Chambre de commerce et d’industrie libanaise de Côte d’Ivoire dans cette…",
+      "country": "CIV",
+      "category": "MACRO",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-05T08:57:10+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/05/serge-akl-avec-le-pnd-2026-2030-letat-confie-au-secteur-prive-70-des-investissements-prevus/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/05/serge-akl-avec-le-pnd-2026-2030-letat-confie-au-secteur-prive-70-des-investissements-prevus/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "920b7adc0e",
       "title": "Présidentielle en Gambie : 1,1 million d'électeurs appelés aux urnes, Barrow brigue un 3e mandat",
       "summary": "Le dépouillement a commencé en Gambie après le scrutin présidentiel de samedi, auquel plus de 1,1 million d'électeurs étaient appelés à participer. Le chef de l'État sortant, Adama Barrow, 61 ans, qui affronte six autres candidats, sollicite un troisième mandat. Les résultats provisoires annoncés par la commission électorale sont attendus à partir de dimanche.",
@@ -2131,40 +2324,6 @@
         }
       ],
       "confirmation_count": 3
-    },
-    {
-      "id": "1ad35bc772",
-      "title": "Ghana Launches $18.8 Million Reward Programme to Boost Domestic Rice Production, Food Security and Jobs",
-      "summary": "[African Development Bank (AfDB)] The Government of Ghana, in partnership with the African Development Bank Group, has officially launched the Ghana component of the Regional West Africa Resilient Rice Value Chains Development (REWARD) project, targeting increased domestic rice production, robust food security, job creation and a more competitive national rice value chain.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": true,
-      "sectors": [
-        "DFI"
-      ],
-      "lang": "en",
-      "published": "2026-12-04T23:45:21+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040629.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040629.html"
-        }
-      ],
-      "confirmation_count": 1
     },
     {
       "id": "93e50797fc",
@@ -2583,70 +2742,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "1e169ac282",
-      "title": "Nigeria Records 5.3 Million New Family Planning Acceptors in Nine Months - UNFPA",
-      "summary": "[Premium Times] However, Nigeria has committed to increasing its modern contraceptive prevalence rate to at least 27 per cent by 2030.",
-      "country": "NGA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:30:59+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040255.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040255.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "99a34e1d7e",
-      "title": "Plateau Killings - Goc Urges Fulani Leaders to Shun Reprisals",
-      "summary": "[Daily Trust] The General Officer Commanding (GOC), 3 Division of the Nigerian Army and Commander of Joint Task Force Operation Enduring Peace, Major General Maxwell Dangana, has urged Fulani leaders in Plateau State to discourage reprisal attacks and embrace dialogue in resolving disputes.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:26:33+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040254.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040254.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "4302a64c68",
       "title": "Incm Announces 35 Million Dollars Plan to Improve Telecommunications Infrastructure",
       "summary": "[AIM] Maputo -- Mozambique's National Communications Institute (INCM), the regulatory body for telecommunications, announced a 35 million US dollars investment plan in new telecommunications infrastructure to improve coverage across the country.",
@@ -3031,38 +3126,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "2a064857e2",
-      "title": "CWPPF Condemns Arrest, Remand of FIJ Founder, and Prolonged Detention of Journalist",
-      "summary": "[CJID] Abuja, Nigeria, December 2, 2026 - The Coalition for Whistleblowers Protection and Press Freedom (CWPPF) condemned the continued prosecution and remand of Foundation for Investigative Journalism (FIJ) journalist Daniel Ojukwu and its founder Fisayo Soyombo at the Kuje Correctional Centre, Abuja, following their arraignment at the Federal High Court in Abuja on an amended 5-count charge for Daniel Ojukwu and 1-count charge for Fisayo Soyombo bordering on alleged…",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T04:52:10+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040006.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040006.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "98cf19667a",
       "title": "Uganda Inflation Hits Three-Year High As Food, Energy Prices Rise",
       "summary": "[Daba Finance] Uganda's annual inflation rate rose to 7.2% in November 2026, its highest level in more than 3 years, as increases in food and energy prices raised living costs.",
@@ -3320,38 +3383,6 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612030025.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6ccb947d00",
-      "title": "Côte d'Ivoire : la Directrice exécutive de l'ONUSIDA en visite à Abidjan",
-      "summary": "Abidjan a accueilli ce mardi la directrice exécutive de l'ONUSIDA. Au cœur des échanges, les obstacles financiers, juridiques et discriminatoires qui empêchent encore des millions de personnes d'accéder aux soins.",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-02T18:34:22+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-c%C3%B4te-d-ivoire-la-directrice-ex%C3%A9cutive-de-l-onusida-en-visite-%C3%A0-abidjan"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-c%C3%B4te-d-ivoire-la-directrice-ex%C3%A9cutive-de-l-onusida-en-visite-%C3%A0-abidjan"
         }
       ],
       "confirmation_count": 1
@@ -3836,6 +3867,38 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611260261.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "80ba30f2dc",
+      "title": "EU Military Assistance to Mozambique Extended Until 2028",
+      "summary": "[AIM] Maputo -- The Council of the European Union (EU) has decided to extend the mandate of its Military Assistance Mission in Mozambique (EUMAM-MOZ) until 31 December 2028, with a budget of 17.17 million Euros (approximately 18.82 million US dollars at the current exchange rate) to cover the mission's common costs over the two-year period.",
+      "country": "MOZ",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-11-26T05:08:39+00:00",
+      "lead_source": {
+        "id": "aa-moz",
+        "name": "AllAfrica · Mozambique",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202611260073.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-moz",
+          "name": "AllAfrica · Mozambique",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202611260073.html"
         }
       ],
       "confirmation_count": 1
@@ -4467,38 +4530,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "965f227827",
-      "title": "Nkwocha - Opposition Must Explain How It Hopes to Fix Challenges Facing Nigeria",
-      "summary": "[This Day] Senior Special Assistant to the President on Media &amp; Communications, Stanley Nkwocha, in this interview, speaks on the All Progressives Congress presidential campaign ahead of the 2027 general election, grassroots mobilisation, political realignments and the economic reforms of President Bola Tinubu. He also addresses concerns over economic hardship, opposition politics and the administration's long-term development agenda. Deji Elumoye brings excepts.",
-      "country": "NGA",
-      "category": "MACRO",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:02:11+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040226.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040226.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "dd4209ff12",
       "title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
       "summary": "Djibouti’s ports are flourishing despite the region’s geopolitical and security turmoil, says DPFZA chairman Aboubaker Omar Hadi, who has signed a $660m partnership with Ethiopia and Dangote to build a game-changer oil terminal and pipeline.",
@@ -5103,9 +5134,553 @@
       "confirmation_count": 1
     },
     {
+      "id": "d369225b64",
+      "title": "An Alliance of Convenience",
+      "summary": "[This Day] What will the political opposition do differently? asks ADEWUNMI OLUWASOGO",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:41+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070016.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070016.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2171155ca1",
+      "title": "Adebule, Akpoti-Uduaghan and Women in Politics",
+      "summary": "[This Day] There are moments when grief arrives not as a private visitation but as a public mirror. The death of Senator Idiat Adebule, who represented Lagos West until Saturday, November 28, 2026, was such a moment. S",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:40+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070015.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070015.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "331f467275",
+      "title": "Is INEC Really Ready for 2027 Elections?",
+      "summary": "[This Day] The logistical, technical and communication challenges recorded during the Independent National Electoral Commission's recent nationwide mock accreditation and voting raise concerns about its preparedness for the 2027 general election, Davidson Iriekpen writes",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:39+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070013.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070013.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "cb7bed706c",
+      "title": "Ogun 2027 - The Odds Against Yayi's Opponents",
+      "summary": "[This Day] The race to clinch the coveted seat of governor of Ogun State is gathering storm with some discernable patterns and unpredictable disruptions.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:39+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070014.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070014.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4b86582b31",
+      "title": "Obasanjo, Tinubu, Obi and Atiku - The Political Storm Behind the 2027 Presidency",
+      "summary": "[This Day] As the Nigeria Democratic Congress celebrates its endorsement by former President Olusegun Obasanjo, the African Democratic Congress accuses the former president of playing God, while the All Progressives Congress dismisses his electoral influence. Iyobosa Uwugiaren examines the political intrigues, competing ambitions and underlying questions",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:38+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070011.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070011.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "53426a5e71",
+      "title": "Is Consensus Presidential Candidate Mere Rhetoric?",
+      "summary": "[This Day] With the outcome of the recent meeting of the opposition political parties, Ejiofor Alike reports that there are no strong indications that their presidential candidates will sacrifice their personal ambitions for the emergence of a consensus candidate for the January 16, 2027 presidential poll, effectively brightening the chances of the ruling All Progressives Congress in the election",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:38+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070012.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070012.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7f3a3e1baa",
+      "title": "Credicorp and the Push to Turn Nigerian Earnings Into Assets",
+      "summary": "[This Day] With a basic-phone lending service and an identity-linked credit card pilot, Nigeria is widening access to formal borrowing. Festus Akanbi examines what the expansion could mean for working households and manufacturers of Made-in-Nigeria goods",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:37+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070010.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070010.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b0785d17d2",
+      "title": "I'll Pursue Kidnappers From States, Says Obi",
+      "summary": "[This Day] The Presidential Candidate of the Nigeria Democratic Congress, Peter Obi, has pledged to personally visit states facing security challenges and pursue kidnappers into the bush if elected president in the 2027 general elections.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:36+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070008.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070008.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d390db847c",
+      "title": "Zenith Bank, UBA, Five Others' Mandatory Reserve Deposits With CBN Rise to N19.96tn",
+      "summary": "[This Day] Seven Nigerian banks and banking groups held nearly N20 trillion in mandatory reserve deposits with the Central Bank of Nigeria (CBN) as of September 30, 2026, up from about N19.3 trillion deposited at the end of December 2025, according to their unaudited accounts for the nine months ended September 30.",
+      "country": "NGA",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:36+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070009.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070009.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c68f06e47b",
+      "title": "In Biggest-Ever Military Engagement With Foreign Country, India Trains 600 Nigerian Soldiers",
+      "summary": "[This Day]  Specialised training targets counter-insurgency, jungle warfare capabilities",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:35+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070007.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070007.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ebc5f94c8d",
+      "title": "Obasanjo On the State of the Polity",
+      "summary": "[This Day] The political landscape has literally been set ablaze by former President Olusegun Obasanjo's endorsement of the National Democratic Coalition (NDC) presidential candidate, Mr. Peter Obi for the 2027 presidential election.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:35+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070005.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070005.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "202e1a3c38",
+      "title": "Musa - We Have Spent 18 Years Battling Insurgency, It's Time to End It",
+      "summary": "[This Day] Ibadan -- The Minister of Defence, General Christopher Musa (rtd.), has stated that Nigeria has been fighting terrorism for over 18 years, stressing that it was high time the fight came to an end.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:35+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070006.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070006.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6a368e0985",
+      "title": "Nigeria's 2027 Elections Risk Credibility Crisis Over Violence, Low Public Trust, NDI Warns",
+      "summary": "[This Day] Abuja -- With 41 days to Nigeria's general election, the Washington DC-based National Democratic Institute (NDI) has warned the polls risked a credibility crisis due to insecurity, political violence and low public confidence in the electoral authority.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-07T03:06:33+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612070003.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612070003.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "3560f7ee22",
+      "title": "Gambia’s Adama Barrow wins third term as president",
+      "summary": "Election was test of West African nation’s democratic progress amid cost of living crisis, regular blackouts and high emigration",
+      "country": "GMB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-06T23:11:12+00:00",
+      "lead_source": {
+        "id": "ft-africa",
+        "name": "Financial Times · Africa",
+        "tier": 1,
+        "url": "https://www.ft.com/content/d09368a5-1c01-4be1-b142-d4a75a498126?syn-25a6b1a6=1"
+      },
+      "confirming_sources": [
+        {
+          "id": "ft-africa",
+          "name": "Financial Times · Africa",
+          "tier": 1,
+          "url": "https://www.ft.com/content/d09368a5-1c01-4be1-b142-d4a75a498126?syn-25a6b1a6=1"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "fa4ef7584f",
+      "title": "Au Kenya, SheDefense forme les femmes à se défendre face aux agressions",
+      "summary": "Au Kenya, selon le bureau des études statistiques nationales, 42 % des femmes âgées entre 15 et 49 ans ont subi des violences physiques ou sexuelles. L’agence ONU-Femmes dénonce une forme de « tolérance sociale » à ces violences. Pour donner les moyens aux femmes de lutter contre ce phénomène, l’académie du jiu-jitsu de Nairobi organise des cours d’autodéfense, baptisés « SheDefense ».",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T23:00:45+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261206-au-kenya-shedefense-forme-les-femmes-%C3%A0-se-d%C3%A9fendre-face-aux-agressions"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261206-au-kenya-shedefense-forme-les-femmes-%C3%A0-se-d%C3%A9fendre-face-aux-agressions"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b00e50fb18",
+      "title": "Estoril Praia, reduzido a 10, empata sem golos com Vitória",
+      "summary": "O Estoril Praia, que continua sem conseguir triunfar na prova, continua no último lugar da classificação, com três pontos, enquanto o Vitória de Guimarães, que somou o quarto jogo sem vitórias, é 14.º",
+      "country": "CPV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-06T22:58:50+00:00",
+      "lead_source": {
+        "id": "observador",
+        "name": "Observador",
+        "tier": 2,
+        "url": "https://observador.pt/2026/12/06/i-liga-estoril-praia-reduzido-a-10-empata-sem-golos-com-vitoria-de-guimaraes/"
+      },
+      "confirming_sources": [
+        {
+          "id": "observador",
+          "name": "Observador",
+          "tier": 2,
+          "url": "https://observador.pt/2026/12/06/i-liga-estoril-praia-reduzido-a-10-empata-sem-golos-com-vitoria-de-guimaraes/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7f326b4ad2",
+      "title": "Gambie : Adama Barrow décroche un troisième mandat avec 39 % des voix",
+      "summary": "Le président gambien Adama Barrow, 61 ans, a été réélu pour un troisième mandat de cinq ans à l’issue de l’élection présidentielle du samedi 5 décembre 2026. Les résultats proclamés dimanche 6 décembre par la Commission électorale indépendante (IEC) créditent le chef de l’État sortant de 309 774 voix, soit 39,3 % des suffrages exprimés.…",
+      "country": "GMB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T21:58:03+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/06/gambie-adama-barrow-decroche-un-troisieme-mandat-avec-39-des-voix/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/06/gambie-adama-barrow-decroche-un-troisieme-mandat-avec-39-des-voix/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "16f11498b5",
       "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "summary": "Results show Barrow won 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+      "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
       "country": "GMB",
       "category": "AUTRE",
       "severity": 1,
@@ -5226,6 +5801,38 @@
           "name": "RFI Português",
           "tier": 1,
           "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261206-polit%C3%B3logo-guineense-rui-jorge-semedo-aponta-falta-de-abertura-das-autoridades-de-transi%C3%A7%C3%A3o-no-adiamento-da-miss%C3%A3o-da-cplp"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d493218e92",
+      "title": "France, rénovation de la Maison des Afriques – Lucien Paye : le banquier Ibrahim Magassa appelle la finance africaine à mettre la main à la poche",
+      "summary": "En décidant de rebaptiser la Fondation Lucien Paye « Maison des Afriques – Lucien Paye », la Cité internationale universitaire de Paris a tourné la page de son héritage colonial pour s’imposer comme un carrefour scientifique et culturel de référence. Invité d’honneur de la soirée inaugurale, le banquier d’affaires franco-ivoirien Ibrahim Magassa, ambassadeur de bonne…",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T14:22:35+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/06/france-renovation-de-la-maison-des-afriques-lucien-paye-le-banquier-ibrahim-magassa-appelle-la-finance-africaine-a-mettre-la-main-a-la-poche/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/06/france-renovation-de-la-maison-des-afriques-lucien-paye-le-banquier-ibrahim-magassa-appelle-la-finance-africaine-a-mettre-la-main-a-la-poche/"
         }
       ],
       "confirmation_count": 1
@@ -5551,6 +6158,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "7fff37dccc",
+      "title": "Épouse, famille, ex-préfets, ambassadeurs, directeurs de cabinet : la puissante galaxie de Rodolphe Saadé à la conquête de l’Afrique (Enquête)",
+      "summary": "Maître des mers, Rodolphe Saadé veut désormais jouer dans la cour des grands patrons de médias internationaux. Après avoir constitué en France un empire audiovisuel et éditorial en moins de cinq ans, le président-directeur général de CMA CGM prépare son offensive sur l’Afrique francophone, avec Abidjan comme tête de pont. Autour de l’armateur franco-libanais gravite…",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-05T22:02:35+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/05/epouse-famille-ex-prefets-ambassadeurs-directeurs-de-cabinet-la-puissante-galaxie-de-rodolphe-saade-a-la-conquete-de-lafrique-enquete/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/05/epouse-famille-ex-prefets-ambassadeurs-directeurs-de-cabinet-la-puissante-galaxie-de-rodolphe-saade-a-la-conquete-de-lafrique-enquete/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "fe0e8bf4a5",
       "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
       "summary": "Les Gambiens étaient appelés aux urnes samedi 5 décembre pour désigner leur président pour cinq ans. Ils devaient choisir entre sept candidats, dont le président sortant Adama Barrow, qui brigue un troisième mandat, mais aussi notamment Ousainou Darboe, 78 ans, candidat pour la sixième fois, et Talib Ahmed Bensouda, 40 ans, ex-maire et plus jeune candidat. Le vote, qui a valeur de test dans ce pays ouest-africain qui n'a connu que 3 présidents depuis son indépendance en…",
@@ -5674,6 +6313,38 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612050083.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f2b7ecb85b",
+      "title": "Réassurance : Hawa Aw prend les commandes d’AVENI-RE",
+      "summary": "Le Conseil d’administration d’AVENI-RE, réuni le 3 décembre 2026 à Abidjan, a porté Hawa Aw à la direction générale de la compagnie de réassurance. Précédemment directrice générale adjointe, cette actuaire de formation, rompue aux métiers de la finance et du développement commercial, accède aux commandes du réassureur au terme de douze années d’ascension interne. Dans…",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-05T15:42:43+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/05/reassurance-hawa-aw-prend-les-commandes-daveni-re/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/05/reassurance-hawa-aw-prend-les-commandes-daveni-re/"
         }
       ],
       "confirmation_count": 1
@@ -5935,6 +6606,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "dd5c812168",
+      "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
+      "summary": "Hebdo des Bourses — samedi 5 décembre 2026 Semaine du 30 novembre au 4 décembre • À surveiller du 7 au 11 décembre Toute la finance africaine Acheter la rumeur, vendre l’information Sonatel porte le rebond de la BRVM. La Société nationale des télécommunications du Sénégal (Sonatel, SNTS) termine le 4 décembre à 4 100…",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-05T09:26:09+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "74a8c20ad8",
       "title": "Gambie : début du vote pour désigner le prochain président",
       "summary": "Les électeurs gambiens sont appelés aux urnes ce samedi 5 décembre pour désigner leur président. Le chef de l’État sortant, Adama Barrow, brigue un troisième mandat face à six adversaires.",
@@ -6058,6 +6761,38 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1866148/politique/darboe-barrow-bensouda-en-gambie-la-presidentielle-vire-a-la-querelle-de-famille/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "df7ed43320",
+      "title": "Douanes : le Bénin affirme son ambition de hub commercial régional",
+      "summary": "Cotonou a abrité, du 1er au 3 décembre 2026, la 95e session de la Commission de politique générale de l’Organisation mondiale des douanes (OMD). Une première en Afrique subsaharienne francophone qui consacre les efforts de modernisation de l’administration douanière béninoise et renforce le positionnement du pays comme plateforme commerciale régionale. La facilitation des échanges, la…",
+      "country": "BEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-05T05:48:57+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
         }
       ],
       "confirmation_count": 1
@@ -6577,38 +7312,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "5d07d8cd04",
-      "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
-      "summary": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T21:08:13+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e6c2672487",
       "title": "Keep Your Cholesterol Levels in Check This Christmas",
       "summary": "[Ghanaian Times] December is here, and the festive season is upon us. Christmas is usually a time for family gatherings, parties and good food, but the excitement of the season can also come with habits that may put people's health at risk.",
@@ -7084,6 +7787,70 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040543.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "57592f8b4e",
+      "title": "Chameleone Was 'Like a Brother' - PM Nabbanja",
+      "summary": "[Nile Post] Prime Minister Robinah Nabbanja has joined Ugandans in mourning musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as more than a music icon but also a brother and personal friend.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:50+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040541.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040541.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2cc1ed0a42",
+      "title": "Parliament Pays Tribute to Chameleone, Recalls Singer's Last Visit to MPs",
+      "summary": "[Nile Post] Parliament has paid tribute to musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as a generational artist whose music transcended Uganda's borders and helped elevate the country's music industry.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:02:50+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040542.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040542.html"
         }
       ],
       "confirmation_count": 1
@@ -7889,38 +8656,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "997315d67f",
-      "title": "How Fixture Congestion Can Affect Football Betting",
-      "summary": "[Premium Times] Fixture congestion forces football teams to play multiple matches in a short period. Learn how busy schedules affect team performance, betting markets and match outcomes",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:44:58+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040283.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040283.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "2f63372e66",
       "title": "2026 CAF Awards - How Lagos Dazzled Africa in One Night",
       "summary": "[Premium Times] From African fashion and lively musical performances to a late start and a disappointing Nigerian haul, Lagos delivered a memorable night in every sense",
@@ -7948,102 +8683,6 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040281.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6c1dd939c8",
-      "title": "2027 - Abandon Your Presidential Ambition, Obasanjo Tells Atiku",
-      "summary": "[Vanguard] Former president Olusegun Obasanjo has urged his former deputy and African Democratic Congress (ADC) presidential candidate, Atiku Abubakar, to abandon his ambition of becoming Nigeria's president and allow younger Nigerians to take over the country's leadership.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:43:33+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040280.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040280.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "be81050221",
-      "title": "Give South-East Chance to Lead Nigeria, Obasanjo Urges Politicians",
-      "summary": "[Vanguard] Former President Olusegun Obasanjo has urged Nigeria's political class to give the South-East an opportunity to produce the country's president, saying the region should no longer be made to bear the consequences of the Nigerian Civil War.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:43:16+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040279.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040279.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "7b5c9f9449",
-      "title": "Obasanjo to Tinubu - Your Second Term Will Be Worse",
-      "summary": "[Vanguard] Former President Olusegun Obasanjo has warned President Bola Tinubu against seeking re-election in 2027, saying his second term would be worse than his current administration.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:42:46+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040278.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040278.html"
         }
       ],
       "confirmation_count": 1
@@ -8113,102 +8752,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "6f872fef44",
-      "title": "Obi Alleges Intimidation As Kebbi Cancels Town Hall Venue",
-      "summary": "[Vanguard] Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has accused political opponents of intimidating his party during a town hall meeting in Kebbi State.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:37:01+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040268.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040268.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "24afd91be8",
-      "title": "FCTA Mobilises Jikwoyi Community Against GBV",
-      "summary": "[Daily Trust] The Women Affairs Secretariat of the Federal Capital Territory Administration (FCTA), in collaboration with the United Nations Population Fund (UNFPA), has taken its Gender-Based Violence (GBV) sensitisation campaign to Jikwoyi community in Abuja Municipal Area Council of FCT.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:35:11+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040265.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040265.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "22dcce9fc0",
-      "title": "More States Reject Rainbow Coalition",
-      "summary": "[Daily Trust] More All Progressives Congress (APC) controlled states have turned their backs on the idea of collaborating with other parties to share elective positions in the 2027 general elections.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:33:43+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040262.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040262.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "c3f83b0613",
       "title": "MPs Back Powers to Compel Platforms to Expose Rogue Online Traders",
       "summary": "[Capital FM] Nairobi -- Digital platforms could be required to disclose the identities of online traders who mislead consumers and remove unlawful advertisements under proposed changes to Kenya's trade description laws.",
@@ -8268,38 +8811,6 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040258.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "da7647f5ae",
-      "title": "Mbah Mourns Gospel Musician, Rosemary Chukwu Onumaegbu",
-      "summary": "[Premium Times] The governor described the Enugu-born gospel artiste as a woman whose songs strengthened faith and moved God to massive action.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:31:00+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040256.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040256.html"
         }
       ],
       "confirmation_count": 1
@@ -8369,38 +8880,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "f5186ac6e4",
-      "title": "2027 - Taraba Police Warn Political Actors Against Violence",
-      "summary": "[Premium Times] The Commissioner of Police, Edwin Ogbeghagha, gave the warning on Thursday during an inter-agency security meeting",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:13:45+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040236.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040236.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "5665d59abe",
       "title": "Présidentielle en Gambie : l'interdiction de l'excision divise la société",
       "summary": "Le 5 décembre, les Gambiens sont appelés aux urnes pour élire leur président. Parmi les candidats qui affrontent le sortant Adama Barrow, Almameh Gibba défend officiellement la pratique de l’excision, alors que le débat fait rage ces derniers mois dans le pays. Selon les Nations Unies, trois quarts des femmes gambiennes ont subi une ablation totale ou partielle du clitoris. Reportage d'Élodie Radenac et Sarah Sakho.",
@@ -8428,102 +8907,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261204-gambie-l-interdiction-de-l-excision-au-c%C5%93ur-de-la-bataille-pr%C3%A9sidentielle"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "edd1f250c6",
-      "title": "Amandla's 2026 Policy Confab and Africa's Quest for Strategic Sovereignty",
-      "summary": "[This Day] Raheem Akingbolu writes on Amandla Parapọ 2026, the flagship annual retreat and policy conference convened by the Amandla Institute for Policy and Leadership Advancement Policy and Leadership and its relevance to Africa's quest for global relevance.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:03:22+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040229.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040229.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "9888c0c81b",
-      "title": "2027 - PTF 'S Strategic Push for Police Professionalism and Electoral Security",
-      "summary": "[This Day] Nigeria Police Trust Fund under the leadership of its Executive Secretary, Alhaji Mohammed Sheidu, is pursuing a series of strategic interventions aimed at strengthening police operational capacity and preparing personnel for the security demands of the forthcoming elections. Jonathan Eze writes.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "OPERATIONAL",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:02:39+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040227.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040227.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b1decc90f1",
-      "title": "NBC Cautions Against Silencing Criticism in Public Discourse",
-      "summary": "[Premium Times] The commission maintained that national cohesion should not come at the expense of freedom of expression.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T10:00:29+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040225.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040225.html"
         }
       ],
       "confirmation_count": 1
@@ -10165,70 +10548,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "65e9576607",
-      "title": "AI helps African exporters navigate trade rules [Business Africa]",
-      "summary": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
-      "country": "SOM",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T15:36:56+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "07f13da067",
-      "title": "Nigerian Army Promotes Top Generals Including Those Leading Boko Haram War",
-      "summary": "[Premium Times] The approval, conveyed in a statement by army spokesperson Appolonia Anele on 3 December, comprises the promotion of 45 brigadier generals to major general and 53 colonels to brigadier general.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T15:15:19+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030366.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030366.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "21e79be965",
       "title": "Analysis - Govt Approves Constitutional Amendment After Council of Constitutional Inquiry Interprets Rules to Exclude Tigray",
       "summary": "[Addis Standard] Addis Abeba -- Ethiopia's House of Peoples' Representatives (HoPR) and House of Federation (HoF) on Thursday approved a proposed constitutional amendment at a special joint session, advancing a far-reaching revision process whose constitutional validity and inclusiveness have come under scrutiny over Tigray's absence from the approval process.",
@@ -10320,70 +10639,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1867971/economie-entreprises/fmi-club-de-paris-et-dette-cachee-pour-dakar-les-planetes-salignent/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6934ff7527",
-      "title": "Today in History - Muteesa II Receives Military Funeral in London",
-      "summary": "[Nile Post] Twelve days after his death in exile, former Buganda King and Uganda's first President, Ssekabaka Sir Edward Frederick William David Walugembe Mutebi Luwangula Muteesa II, was accorded a military funeral at the Guards' Chapel, also known as the Royal Military Chapel, at Wellington Barracks in Westminster, London, on December 3, 1969.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T12:52:35+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030273.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030273.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "76ddefdfc4",
-      "title": "Uganda Mourns a Year of Loss As Prominent Figures Die in 2026",
-      "summary": "[Nile Post] 2026 is not even done but it is already feels like the one year in recent memory in which Uganda lost the most of its prominent personalities. Uganda is reflecting on a year marked by the loss of prominent personalities whose contributions to music, theatre, comedy, politics, cultural leadership and public service left a lasting imprint on the country.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T12:52:21+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030272.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030272.html"
         }
       ],
       "confirmation_count": 1
@@ -12471,6 +12726,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "761cc25748",
+      "title": "Tanzania Zeroes in On Domestic Revenue to Finance Projects That Advance Its Economy",
+      "summary": "[Daily News] Paris -- THE Minister for Finance, Khamis Mussa Omar, has reaffirmed the country's commitment to prioritising domestic revenue as the primary source of financing development projects and economic transformation.",
+      "country": "TZA",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-11-27T05:11:48+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202611270067.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202611270067.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "e7a6a58621",
       "title": "Opposition Parties Question Discrepancies in 2025 Public Accounts",
       "summary": "[AIM] Maputo -- Opposition parliamentary groups have questioned discrepancies in the government's 2025 public accounts, demanding explanations for differences between reported State revenue, total resources and public expenditure.",
@@ -12562,38 +12849,6 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611260301.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "19e70cb2a3",
-      "title": "Mozambique Target Maiden Under-17 Title On Home Soil",
-      "summary": "[Cosafa] The TotalEnergies CAF Under-17 Africa Cup of Nations 2027 | COSAFA Qualifier will be staged in Maputo, Mozambique, from December 4-12, 2026, with teams competing for the regional title and places at the continental finals.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-11-26T10:54:15+00:00",
-      "lead_source": {
-        "id": "aa-moz",
-        "name": "AllAfrica · Mozambique",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611260283.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-moz",
-          "name": "AllAfrica · Mozambique",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611260283.html"
         }
       ],
       "confirmation_count": 1
@@ -13586,38 +13841,6 @@
           "name": "AllAfrica · Côte d'Ivoire",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611090188.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "149b967668",
-      "title": "Match Stats - As Far Face Usfas Bamako in Group B At CAF Women's Champions League Egypt 2026",
-      "summary": "[CAF] Defending champions AS FAR of Morocco and Mali's USFAS Bamako will both seek their first points at the CAF Women's Champions League Egypt 2026 when they meet at the Suez Canal Stadium in Ismailia on Thursday, 5 November (14h00 local time / 12h00 GMT).",
-      "country": "MLI",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-11-05T09:51:47+00:00",
-      "lead_source": {
-        "id": "aa-mli",
-        "name": "AllAfrica · Mali",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611050178.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-mli",
-          "name": "AllAfrica · Mali",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611050178.html"
         }
       ],
       "confirmation_count": 1
