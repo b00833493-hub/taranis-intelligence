@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17T19:44:45.594294+00:00",
+  "generated_at": "2026-12-17T23:37:50.659410+00:00",
   "stats": {
-    "total_signals": 395,
-    "verified_signals": 8,
+    "total_signals": 397,
+    "verified_signals": 7,
     "countries_covered": 23,
     "sources_active": 40,
     "per_country": {
-      "NGA": 65,
+      "TGO": 4,
+      "CIV": 26,
+      "NGA": 63,
       "MOZ": 42,
       "SEN": 42,
-      "KEN": 50,
-      "ETH": 30,
-      "TGO": 3,
-      "CIV": 27,
+      "KEN": 51,
+      "ETH": 32,
       "GHA": 32,
       "UGA": 34,
       "TZA": 33,
@@ -22,16 +22,16 @@
       "DJI": 1,
       "NER": 5,
       "SOM": 3,
-      "RWA": 6,
-      "BFA": 2,
+      "RWA": 7,
+      "BFA": 3,
       "ERI": 2,
       "MWI": 1,
       "GNB": 1,
-      "SSD": 2,
+      "SSD": 1,
       "GMB": 2
     },
-    "west_signals": 189,
-    "east_signals": 206
+    "west_signals": 188,
+    "east_signals": 209
   },
   "sources": [
     {
@@ -276,6 +276,82 @@
     }
   ],
   "signals": [
+    {
+      "id": "bfd35444b4",
+      "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
+      "summary": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi dénoncé comme « hyperbolique » la peine requise la veille par le parquet.",
+      "country": "TGO",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T21:35:44+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "31f6e01088",
+      "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires. Les avocats de Tidjane Thiam ont annoncé leur intention de faire appel.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 5,
+      "verified": true,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T20:41:06+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+        },
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+        },
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
+        }
+      ],
+      "confirmation_count": 3
+    },
     {
       "id": "271d5e3efd",
       "title": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines",
@@ -1375,38 +1451,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "ed3f3c78eb",
-      "title": "Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises",
-      "summary": "Nigeria’s telecom regulator plans to revisit cost-reflective tariffs to sustain investment and competition, but says any further hike must wait until the broader economy stabilises. NCC Executive Vice Chairman Aminu Maida also detailed how operators absorbed at least ₦20 billion monthly in extra diesel costs in 2026 while outlining spectrum reallocation, 5G expansion, and wholesale fibre plans.",
-      "country": "NGA",
-      "category": "MACRO",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T09:30:01+00:00",
-      "lead_source": {
-        "id": "techcabal",
-        "name": "TechCabal",
-        "tier": 2,
-        "url": "https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/"
-      },
-      "confirming_sources": [
-        {
-          "id": "techcabal",
-          "name": "TechCabal",
-          "tier": 2,
-          "url": "https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "2c1cf10cfe",
       "title": "Kenya Hosts Internet Talks While Still Taxing The Phone",
       "summary": "Kenya opened the UN’s Internet Governance Forum in Nairobi on Tuesday, eight weeks after President William Ruto promised to remove...\nSource",
@@ -2115,6 +2159,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "07e6a23bb4",
+      "title": "The year in African tech told through 12 defining moments",
+      "summary": "From collapse of Kenya's Koko Networks in January to Senegal's decision to reconsider taxes on mobile money transfers, here are 12 defining moments in African tech in 2026.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T21:28:38+00:00",
+      "lead_source": {
+        "id": "techcabal",
+        "name": "TechCabal",
+        "tier": 2,
+        "url": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/"
+      },
+      "confirming_sources": [
+        {
+          "id": "techcabal",
+          "name": "TechCabal",
+          "tier": 2,
+          "url": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "86486ac6a7",
       "title": "World Bank backs Mozambique’s push to improve health and education services",
       "summary": "New $205 million in IDA and GFF grant financing will support 4,000 more frontline health workers and teachers. The World Bank approved $205 million in grants to help Mozambique improve health and education services in selected areas of the north and center of the country, while strengthening the sustainability of the public sector wage bill.…\nSource",
@@ -2758,44 +2834,6 @@
         }
       ],
       "confirmation_count": 1
-    },
-    {
-      "id": "b2bd7fef6d",
-      "title": "Côte d’Ivoire: la justice annule l’élection de Tidjane Thiam à la tête du parti d’opposition PDCI-RDA",
-      "summary": "En Côte d’Ivoire, la justice a jugé recevable ce 17 décembre 2026 à Abidjan les demandes de deux des militants du Parti démocratique de Côte d'Ivoire-Rassemblement démocratique africain (PDCI-RDA) qui dénonçaient le non-respect des textes du PDCI-RDA, lors d’un congrès extraordinaire en 2025 ayant réélu Tidjane Thiam à la présidence de cette formation d’opposition. La justice ordonne la désignation du président par intérim. Ses avocats annoncent vouloir faire appel.",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": "ANNOUNCED",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-17T11:25:54+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
-        },
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
-        }
-      ],
-      "confirmation_count": 2
     },
     {
       "id": "601be9048d",
@@ -3637,6 +3675,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "ca0252f9bd",
+      "title": "KDF Raises Concern Over Drug Use As 2026 Military Recruitment Gains Momentum",
+      "summary": "[Capital FM] Nairobi -- The Kenya Defence Forces (KDF) has raised concern over the number of applicants disqualified after testing positive for drug-related substances during the ongoing 2026 nationwide military recruitment exercise.",
+      "country": "KEN",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "FINANCING",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T07:03:17+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160176.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160176.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "c4a5f1484b",
       "title": "Ruto, Xi Jinping Agree to Deepen Kenya-China Trade and Investment Ties",
       "summary": "[Capital FM] Miami, United States -- President William Ruto has held bilateral talks with Chinese President Xi Jinping, with the two leaders agreeing to deepen trade, investment and infrastructure cooperation between Kenya and China.",
@@ -4343,38 +4413,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "e66f9d5522",
-      "title": "Chapo Identifies Five Priority Sectors for Investment",
-      "summary": "[AIM] Maputo -- Mozambican President Daniel Chapo has identified five strategic areas for attracting investment to the country, highlighting opportunities in logistics and infrastructure, energy and natural resources, agriculture and industrialization, tourism and the blue economy, as well as the digital economy and innovation.",
-      "country": "MOZ",
-      "category": "MACRO",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-10T10:09:34+00:00",
-      "lead_source": {
-        "id": "aa-moz",
-        "name": "AllAfrica · Mozambique",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612100295.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-moz",
-          "name": "AllAfrica · Mozambique",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612100295.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "df27349582",
       "title": "Ivory Coast Cocoa Deliveries Plunge 48 Percent As El Ni&#xF1;o Drought Raises Risk",
       "summary": "[Daba Finance] Cocoa deliveries to ports in Côte d'Ivoire fell 48% in November 2026 as drought linked to El Niño reduced production, raising concerns that exporters could struggle to meet supply contracts in early 2027.",
@@ -4693,44 +4731,6 @@
         }
       ],
       "confirmation_count": 1
-    },
-    {
-      "id": "4aa3cdd606",
-      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-      "summary": "Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T12:52:44+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss"
-        },
-        {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170528.html"
-        }
-      ],
-      "confirmation_count": 2
     },
     {
       "id": "a478d3156a",
@@ -5303,6 +5303,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "2d789d6b47",
+      "title": "Mozambique Taps Ethiopian Airlines to Manage State-Owned National Carrier LAM",
+      "summary": "[Addis Standard] Addis Abeba -Mozambique has signed a management contract with Ethiopian Airlines to oversee the restructuring and modernization of its struggling national carrier, LAM Mozambique Airlines, in a move that extends the Ethiopian aviation group's operational partnerships further into southern Africa.",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "OPERATIONAL",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-10T04:58:23+00:00",
+      "lead_source": {
+        "id": "aa-moz",
+        "name": "AllAfrica · Mozambique",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612100048.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-moz",
+          "name": "AllAfrica · Mozambique",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612100048.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "c820ae0be8",
       "title": "UBA Wins Bank of the Year in Chad, DRC, Burkina Faso, C&#xF4;te d'Ivoire, Mali At 2026 Banker Awards",
       "summary": "[Premium Times] The Banker's awards are widely regarded as the most respected and rigorous in the global banking industry, celebrating institutions that demonstrate outstanding performance, innovation and strategic execution.",
@@ -5508,6 +5540,134 @@
           "name": "AllAfrica · Mali",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611200286.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "748044a0ce",
+      "title": "Rwanda: Kigali attend «d'ici la mi-2027» les premiers migrants expulsés par cinq pays européens",
+      "summary": "L'Allemagne, le Danemark, l'Autriche, la Grèce et les Pays-Bas veulent envoyer au Rwanda des demandeurs d'asile définitivement déboutés. Le gouvernement rwandais a détaillé jeudi 17 décembre le calendrier du projet, sans en préciser l'ampleur ni les contreparties financières. Les organisations de défense des droits humains le critiquent vivement.",
+      "country": "RWA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T21:52:49+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/europe/20261217-rwanda-kigali-attend-d-ici-la-mi-2027-les-premiers-migrants-expuls%C3%A9s-par-cinq-pays-europ%C3%A9ens"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/europe/20261217-rwanda-kigali-attend-d-ici-la-mi-2027-les-premiers-migrants-expuls%C3%A9s-par-cinq-pays-europ%C3%A9ens"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1609063262",
+      "title": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+      "summary": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Satan 2\". C’est en réalité une intox qui utilise des clichés générés par intelligence artificielle et joue sur la confusion avec du matériel bien réel mais chinois.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T21:44:25+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2e4e625d11",
+      "title": "Éthiopie : 22 femmes enlevées par des hommes armés",
+      "summary": "Vingt-deux femmes ont été enlevées mardi dans la zone de Kore, dans le sud de l’Éthiopie, par des hommes armés réclamant des rançons, selon un responsable local .",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T20:49:39+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/17/ethiopie-22-femmes-enlevees-par-des-hommes-armes-reclamant-des-rancons/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/17/ethiopie-22-femmes-enlevees-par-des-hommes-armes-reclamant-des-rancons/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8727906e76",
+      "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
+      "summary": "Armed gunmen abducted 22 women in southern Ethiopia this week, demanding ransoms for their release.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T20:00:34+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/"
         }
       ],
       "confirmation_count": 1
@@ -5988,6 +6148,38 @@
           "name": "AllAfrica · Éthiopie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612170558.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "9d784b084d",
+      "title": "Afcon - Cas Throws Out Morocco's Appeal Questioning Senegal Decision",
+      "summary": "[Vanguard] Morocco's attempt to overturn a ruling that Senegal were the rightful winners of the 2025 African Cup of Nations was on Thursday thrown out by a Court of Arbitration for Sport (CAS) appeals panel.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T15:45:55+00:00",
+      "lead_source": {
+        "id": "aa-sen",
+        "name": "AllAfrica · Sénégal",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170528.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-sen",
+          "name": "AllAfrica · Sénégal",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170528.html"
         }
       ],
       "confirmation_count": 1
@@ -8873,6 +9065,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "94dd7efb5e",
+      "title": "Beyond the Enabling Environment - The Constitutional Duty of the State in Job Creation",
+      "summary": "[Ghanaian Times] The question of whether the Government of Ghana has a constitutional responsibility to create employment opportunities for the youth is not merely an ideological debate between socialism and free-market economics. It is fundamentally a question of constitutional governance, public policy and the obligations imposed on the State by the 1992 Constitution.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T18:03:39+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160693.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160693.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "71161df286",
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
       "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
@@ -9769,6 +9993,70 @@
       "confirmation_count": 1
     },
     {
+      "id": "7effc32a5f",
+      "title": "UNBS Warns Manufacturers, Importers Over Pre-Packaged Goods Standards",
+      "summary": "[Nile Post] Manufacturers and importers have been warned against selling pre-packaged goods that do not comply with Uganda's prescribed quantity, labelling and quality standards.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T11:58:40+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160377.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160377.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "770bc05ad9",
+      "title": "Kin Kariisa Urges Government to Cut Smartphone Taxes, Reopen Facebook",
+      "summary": "[Nile Post] Next Media Group Chief Executive Kin Kariisa has urged the government to review taxes on smartphones and music ringback tones and lift restrictions on Facebook, arguing that the measures could unlock greater earning opportunities for Uganda's creative and digital economy.",
+      "country": "UGA",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T11:58:05+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160376.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160376.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "eb496d7772",
       "title": "Senegal: Youth Olympics staff petition to be paid wages owed for November",
       "summary": "The online petition gives the organising committee a two-day ultimatum to pay them what they are owed, including severance pay and leave compensation.",
@@ -9796,38 +10084,6 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2026/12/16/senegal-youth-olympics-staff-petition-to-be-paid-wages-owed-for-november/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "71db9b8b4b",
-      "title": "Lagos meets Paris: A new rhythm for French-Nigerian music",
-      "summary": "A chance encounter in a Lagos taxi has sparked a new musical connection between Nigeria and France.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:57:55+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/16/lagos-meets-paris-a-new-rhythm-for-french-nigerian-music/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/16/lagos-meets-paris-a-new-rhythm-for-french-nigerian-music/"
         }
       ],
       "confirmation_count": 1
@@ -10121,70 +10377,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "1642cdadc0",
-      "title": "Kamais, Muigua Set for Kagc 'Golfer of the Year' Showdown",
-      "summary": "[Capital FM] Mombasa -- The race for the 2026 Kenya Amateur Golf Championship (KAGC) overall title will go down to the wire as the NCBA Nyali Open closes the season at Nyali Golf &amp; Country Club from Friday to Sunday.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:16:31+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160308.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160308.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4faf3310ff",
-      "title": "Ssadi, Ronoo and Mr Tee Put Nairobi Dating Culture Into Song On 'Penda Bangi'",
-      "summary": "[Capital FM] Ssadi, Ronoo and Mr Tee have joined forces on 'Penda Bangi', a collaboration that draws on Nairobi dating culture, attraction and the humour people use when talking about relationships.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:16:11+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160307.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160307.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "bc043229dc",
       "title": "Club Owners Warn Ichung'wah Alcohol Bill Could Cost Jobs",
       "summary": "[Capital FM] Nairobi -- Club owners in Thika Town have opposed a proposed alcohol control Bill sponsored by National Assembly Majority Leader Kimani Ichung'wah, warning that its restrictions could force businesses to close, threaten thousands of jobs and encourage illicit alcohol trade.",
@@ -10441,102 +10633,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "f40095dfad",
-      "title": "Police Recover 202 Suspected Stolen Motorcycles in Katwe Crackdown",
-      "summary": "[Nile Post] Police in Kampala have recovered 202 motorcycles suspected to have been stolen during an intelligence-led operation targeting suspected motorcycle theft and robbery networks in Katwe, Makindye Division.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T08:59:21+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160205.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160205.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "0146cc4fd9",
-      "title": "Minister Balaam Interdicts 35 Nwoya District Officials Over Corruption",
-      "summary": "[Nile Post] At least 35 officials of Nwoya District Local Government have been interdicted following allegations of corruption, mismanagement of public funds, shoddy government projects and poor service delivery unearthed during the ongoing Expose the Corrupt campaign led by Local Government Minister Balaam Barugahara.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T08:59:20+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160204.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160204.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "a02e37521c",
-      "title": "Soudan du Sud : des personnes handicapées réclament davantage d’inclusion",
-      "summary": "À Yambio, dans l’État de l’Équatoria occidental, des personnes en situation de handicap ont défilé dans les rues pour réclamer l’égalité des droits, la dignité et une meilleure protection contre les violences et les discriminations.",
-      "country": "SSD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-16T08:55:05+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/16/soudan-du-sud-les-personnes-handicapees-reclament-davantage-dinclusion/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/16/soudan-du-sud-les-personnes-handicapees-reclament-davantage-dinclusion/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "efc817bf24",
       "title": "Short Of Skills, Africa’s Data Centres Train Their Own Engineers",
       "summary": "About 2,000 people applied for the first class of a data centre academy run by Nigerian operator Rack Centre. Just...\nSource",
@@ -10564,6 +10660,38 @@
           "name": "CIO Africa",
           "tier": 2,
           "url": "https://cioafrica.co/short-of-skills-africas-data-centres-train-their-own-engineers/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7ddeb9bc58",
+      "title": "Governors' Agriculture Caucus Elects New Leadership to Drive Food Security Agenda",
+      "summary": "[Capital FM] Nairobi -- The Council of Governors (CoG) has elected new leadership for its Agriculture, Livestock and Fisheries Caucus for the 2026/27 financial year as counties seek to strengthen agricultural productivity and food security.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T07:03:17+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160177.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160177.html"
         }
       ],
       "confirmation_count": 1
@@ -10756,6 +10884,38 @@
           "name": "AllAfrica · Éthiopie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160112.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e31a32653a",
+      "title": "PM Abiy Calls for Scaling Up Ai-Powered Farming to Accelerate Food Self-Sufficiency",
+      "summary": "[ENA] Addis Ababa -- Prime Minister Abiy Ahmed has called for expanding artificial intelligence-powered precision farming beyond strawberries into other agricultural sectors.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T04:58:41+00:00",
+      "lead_source": {
+        "id": "aa-eth",
+        "name": "AllAfrica · Éthiopie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160111.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-eth",
+          "name": "AllAfrica · Éthiopie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160111.html"
         }
       ],
       "confirmation_count": 1
@@ -11369,38 +11529,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "33a90c95d1",
-      "title": "2027 Budget - a New Economic Direction and What It Means for the Energy Sector",
-      "summary": "[Ghanaian Times] Ghana's 2027 Budget Statement, presented by Finance Minister Dr Cassiel Ato Forson under the theme \"The New Economy: New Ghana, Jobs and Prosperity,\" represents an important shift in the country's economic policy direction. Beyond the headline fiscal allocations and macroeconomic indicators, the Budget articulates a broader ambition: to transform Ghana from a predominantly commodity-dependent economy into a production-driven, industrialised and…",
-      "country": "GHA",
-      "category": "MACRO",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-15T10:44:29+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612150352.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612150352.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "0d295e3645",
       "title": "Suspect Granted Gh&#xA2;10,000 Bail Over Gh&#xA2;34,700 Fraud",
       "summary": "[Ghanaian Times] A 57-year-old man, Samuel Nsiah, has been granted GH¢10,000 bail with two sureties by the Ashaiman District Court for allegedly defrauding eight shop operators of goods worth GH¢34,700 under the pretext of making mobile money payments.",
@@ -11431,70 +11559,6 @@
           "name": "AllAfrica · Ghana",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612150349.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c3203bb315",
-      "title": "Eight Countries Warn Sudan's Blue Nile Fighting, Eastern Border Buildup Near Ethiopia Risk Regional Instability",
-      "summary": "[Addis Standard] Addis Abeba -- Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia, Qatar, and Türkiye have warned that escalating military tensions in Sudan, particularly fighting in Blue Nile State and increasing military buildups along the country's eastern borders near Ethiopia pose risks to regional security and stability.",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-15T10:17:47+00:00",
-      "lead_source": {
-        "id": "aa-eth",
-        "name": "AllAfrica · Éthiopie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612150311.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-eth",
-          "name": "AllAfrica · Éthiopie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612150311.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "7844466929",
-      "title": "Côte d’Ivoire : les \"maîtres de maison\" gagnent du terrain à Abidjan",
-      "summary": "🇨🇮 En Côte d’Ivoire, les « maîtres de maison » se multiplient à Abidjan : des enseignants qui dispensent des cours particuliers à domicile, parfois à leurs propres élèves. Ce soutien scolaire parallèle révèle aussi toute une économie. Certains étudiants s'y mettent pour subvenir à leurs besoins.",
-      "country": "CIV",
-      "category": "MACRO",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-14T17:00:54+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-c%C3%B4te-d-ivoire-les-ma%C3%AEtres-de-maison-gagnent-du-terrain-%C3%A0-abidjan"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-c%C3%B4te-d-ivoire-les-ma%C3%AEtres-de-maison-gagnent-du-terrain-%C3%A0-abidjan"
         }
       ],
       "confirmation_count": 1
