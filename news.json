@@ -1,37 +1,40 @@
 {
-  "generated_at": "2026-12-18T18:06:59.069285+00:00",
+  "generated_at": "2026-12-18T21:57:26.905947+00:00",
   "stats": {
-    "total_signals": 399,
-    "verified_signals": 8,
-    "countries_covered": 23,
+    "total_signals": 421,
+    "verified_signals": 9,
+    "countries_covered": 26,
     "sources_active": 40,
     "per_country": {
-      "NGA": 67,
+      "TZA": 37,
+      "NGA": 69,
       "MOZ": 40,
-      "TZA": 36,
-      "GHA": 35,
+      "GHA": 34,
       "UGA": 34,
       "TGO": 1,
-      "SEN": 38,
-      "KEN": 56,
+      "CIV": 28,
+      "SEN": 43,
+      "KEN": 57,
       "ETH": 36,
       "MLI": 6,
-      "CIV": 24,
       "SLE": 1,
       "GIN": 4,
-      "BFA": 1,
-      "RWA": 7,
+      "MDG": 2,
+      "SOM": 3,
+      "BFA": 2,
+      "MUS": 2,
+      "GNB": 2,
+      "RWA": 8,
+      "NER": 2,
       "CPV": 2,
-      "GNB": 1,
       "BEN": 2,
-      "MDG": 1,
+      "SSD": 1,
       "GMB": 3,
-      "SOM": 2,
-      "NER": 1,
+      "MWI": 1,
       "ERI": 1
     },
-    "west_signals": 186,
-    "east_signals": 213
+    "west_signals": 199,
+    "east_signals": 222
   },
   "sources": [
     {
@@ -276,6 +279,38 @@
     }
   ],
   "signals": [
+    {
+      "id": "76d8d08585",
+      "title": "Tanzania flood death toll rises to seven after heavy rains",
+      "summary": "Flooding in Tanzania has killed two more people, police said Friday, on top of the five children killed earlier this week in the economic capital, Dar es Salaam.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-18T18:04:09+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/18/tanzania-flood-death-toll-rises-to-seven-after-heavy-rains/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/18/tanzania-flood-death-toll-rises-to-seven-after-heavy-rains/"
+        }
+      ],
+      "confirmation_count": 1
+    },
     {
       "id": "37823e771a",
       "title": "Nigeria cuts 2026 budget by $1.9 trillion, reducing capital expenditure",
@@ -949,6 +984,50 @@
       "confirmation_count": 1
     },
     {
+      "id": "31f6e01088",
+      "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires. Les avocats de Tidjane Thiam ont annoncé leur intention de faire appel.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 5,
+      "verified": true,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T20:41:06+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+        },
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+        },
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
+        }
+      ],
+      "confirmation_count": 3
+    },
+    {
       "id": "271d5e3efd",
       "title": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines",
       "summary": "Chaque année, les inondations coûtent jusqu’à 65 milliards de dollars à l’Afrique. Décryptage en infographies du coût de l’inaction face à ce risque climatique dont les répercussions financières fragilisent les budgets et les économies des États du continent.",
@@ -1362,6 +1441,38 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612170043.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "48284012b0",
+      "title": "Sénégal : le président Bassirou Diomaye Faye adopte le budget par décret",
+      "summary": "Le président sénégalais, Bassirou Diomaye Faye, a promulgué lundi 14 décembre par décret le projet de budget 2027 du pays, étape cruciale pour l'obtention d'une aide de 2,2 milliards de dollars du Fonds monétaire international. Son cabinet a indiqué par un communiqué que le chef d'État \"a décidé de la mise en vigueur du projet de la loi de finances pour l'année 2027 par décret\". Les précisions de Elimane Ndao, correspondant France 24 au Sénégal.",
+      "country": "SEN",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T15:26:08+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-adopte-le-budget-par-d%C3%A9cret"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-adopte-le-budget-par-d%C3%A9cret"
         }
       ],
       "confirmation_count": 1
@@ -2036,6 +2147,70 @@
           "name": "BBC Africa",
           "tier": 1,
           "url": "https://www.bbc.co.uk/sounds/play/p0pjwj3t?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "088efe72bf",
+      "title": "Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
+      "summary": "[allAfrica] With economic growth reaching 6.3 percent and inflation remaining contained, the East African nation is seeking to transform its economic resilience into industrial expansion, job creation and greater financial independence.",
+      "country": "TZA",
+      "category": "MACRO",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-18T20:36:31+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612180472.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612180472.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a619c13eb6",
+      "title": "Changement climatique: les premiers financements du fonds pertes et dommages sont «une goutte d’eau»",
+      "summary": "Le Fonds international pour les pertes et dommages, créé pour aider les pays vulnérables à faire face aux conséquences du dérèglement climatique, vient d'approuver ses premiers financements : au total près de 84 millions de dollars pour cinq pays, dont la Côte d'Ivoire et la Somalie. Que représente cette annonce pour les pays du Sud et notamment pour l'Afrique ? Fanny Petitbon, responsable France de l'ONG 350.org qui lutte pour la justice climatique, est l’invitée…",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T18:00:06+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261218-changement-climatique-les-premiers-financements-du-fonds-pertes-et-dommages-sont-une-goutte-d-eau"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261218-changement-climatique-les-premiers-financements-du-fonds-pertes-et-dommages-sont-une-goutte-d-eau"
         }
       ],
       "confirmation_count": 1
@@ -3361,6 +3536,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "9ca0680c4a",
+      "title": "Coup d'État de Madagascar : Andry Rajoelina dénonce une \"ingérence étrangère\"",
+      "summary": "L'ancien président de Madagascar, Andry Rajoelina, s'adresse à France 24 pour son premier entretien depuis son exil politique en octobre 2025. Renversé sous la pression combinée des manifestants de la génération Z et de militaires, il dénonce une \"ingérence étrangère\" et assure vouloir se battre pour \"sa patrie\" et pour \"la vérité\".",
+      "country": "MDG",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T15:59:54+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261217-coup-d-%C3%A9tat-de-madagascar-andry-rajoelina-d%C3%A9nonce-une-ing%C3%A9rence-%C3%A9trang%C3%A8re"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261217-coup-d-%C3%A9tat-de-madagascar-andry-rajoelina-d%C3%A9nonce-une-ing%C3%A9rence-%C3%A9trang%C3%A8re"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "217a77f6f0",
       "title": "Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria",
       "summary": "Bokra, an Egyptian Islamic fintech startup founded in 2023 by Ayman El-Sawy, has\nThe post Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria appeared first on WeeTracker.",
@@ -3459,6 +3666,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "16579dc96c",
+      "title": "Uganda to Host Third Diaspora Convention to Mobilise Investment, Skills",
+      "summary": "[Nile Post] The Ministry of Foreign Affairs will host the Third Annual Uganda Diaspora Convention from December 18 to 20, 2026, seeking to mobilise Ugandans living abroad to invest in the country's economic transformation.",
+      "country": "UGA",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T11:52:07+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170346.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170346.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "0a25a4a379",
       "title": "35 Million Dollars Available for Procurement of 150 Essential Medical Items",
       "summary": "[AIM] Maputo -- The Mozambican Health Minister, Ussene Isse, has announced the availability of 35 million US dollars for the procurement of 150 essential medical items to cover the needs of the National Health Service (SNS) through March 2027.",
@@ -3491,42 +3730,36 @@
       "confirmation_count": 1
     },
     {
-      "id": "b2bd7fef6d",
-      "title": "Côte d’Ivoire: la justice annule l’élection de Tidjane Thiam à la tête du parti d’opposition PDCI-RDA",
-      "summary": "La justice ivoirienne a jugé recevable ce 17 décembre 2026 à Abidjan les demandes de deux des militants du Parti démocratique de Côte d'Ivoire-Rassemblement démocratique africain (PDCI-RDA) qui dénonçaient le non-respect des textes du PDCI-RDA, lors d’un congrès extraordinaire en 2025 ayant réélu Tidjane Thiam à la présidence de cette formation d’opposition. La justice ordonne la désignation du président par intérim. Ses avocats annoncent vouloir faire appel.",
-      "country": "CIV",
+      "id": "601be9048d",
+      "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+      "summary": "🇸🇳 Au Sénégal, plusieurs centaines de salariés des Jeux olympiques de la jeunesse réclament leurs indemnités impayées. Ils ont lancé une pétition en ligne qui a déjà recueilli plus de 1 600 signatures. Les signataires interpellent le président du comité d’organisation.",
+      "country": "SEN",
       "category": "AUTRE",
       "severity": 3,
-      "credibility": 4,
-      "verified": true,
+      "credibility": 2,
+      "verified": false,
       "theme": null,
-      "legal_status": "ANNOUNCED",
+      "legal_status": null,
       "regulatory": false,
       "fdi": false,
       "sectors": [],
       "lang": "fr",
-      "published": "2026-12-17T11:25:54+00:00",
+      "published": "2026-12-17T11:14:27+00:00",
       "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
         "tier": 1,
-        "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires"
       },
       "confirming_sources": [
         {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
           "tier": 1,
-          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
-        },
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires"
         }
       ],
-      "confirmation_count": 2
+      "confirmation_count": 1
     },
     {
       "id": "e7fcddfc9b",
@@ -3660,6 +3893,40 @@
       "confirmation_count": 1
     },
     {
+      "id": "7f476d4ff7",
+      "title": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+      "summary": "🇸🇴 En Somalie, une banque lance un dispositif permettant aux femmes d'obtenir un prêt en mettant leurs bijoux en or en garantie. Une initiative face aux difficultés d'accès au crédit, malgré leur poids dans l'économie du pays.",
+      "country": "SOM",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "DEBT"
+      ],
+      "lang": "fr",
+      "published": "2026-12-16T18:55:38+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "9ad2751b00",
       "title": "America's Rate Hike - Policy Choices Facing Tanzania in 2027",
       "summary": "[Daily News] ON December 9, 2026, the Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 4.00- 4.25 per cent, a move that could strengthen demand for dollar-denominated assets and increase financial pressures on emerging and developing economies.",
@@ -3687,38 +3954,6 @@
           "name": "AllAfrica · Tanzanie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160704.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "972a961639",
-      "title": "FCC Intensifies Anti-Competitive Crackdown",
-      "summary": "[Daily News] Dar es Salaam -- THE Fair Competition Commission (FCC) has pledged to intensify investigations and enforcement against businesses involved in price-fixing, market allocation and abuse of market dominance to protect consumers and promote a level playing field.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:14+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160701.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160701.html"
         }
       ],
       "confirmation_count": 1
@@ -3783,6 +4018,38 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160573.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "15b7bbe4a5",
+      "title": "Nearly 3 Million Voters Targeted As IEBC Announces Second Phase of Continuous Registration Drive",
+      "summary": "[Capital FM] Nairobi -- The Independent Electoral and Boundaries Commission (IEBC) will launch the second phase of Enhanced Continuous Voter Registration (ECVR) on January 11, giving Kenyans another opportunity to register ahead of the 2027 General Election.",
+      "country": "KEN",
+      "category": "FINANCING",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T14:49:02+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160550.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160550.html"
         }
       ],
       "confirmation_count": 1
@@ -3879,38 +4146,6 @@
           "name": "AllAfrica · Ghana",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160221.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ca0252f9bd",
-      "title": "KDF Raises Concern Over Drug Use As 2026 Military Recruitment Gains Momentum",
-      "summary": "[Capital FM] Nairobi -- The Kenya Defence Forces (KDF) has raised concern over the number of applicants disqualified after testing positive for drug-related substances during the ongoing 2026 nationwide military recruitment exercise.",
-      "country": "KEN",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "FINANCING",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T07:03:17+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160176.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160176.html"
         }
       ],
       "confirmation_count": 1
@@ -4039,6 +4274,70 @@
           "name": "Financial Times · Africa",
           "tier": 1,
           "url": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8c27e5499e",
+      "title": "Tanga Intensifies Ebola Preparedness",
+      "summary": "[Daily News] Tanga -- HEALTH authorities in Tanga Region have designated Mwakidila Health Centre in Tanga City as the regional treatment centre for potential viral haemorrhagic fever outbreaks, as they intensify epidemic preparedness across all 11 districts. S",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T14:31:17+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150533.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150533.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "806bdc9c73",
+      "title": "Businesses Risk Costly Cyber Attacks Amid Festive Season Trading Rush",
+      "summary": "[Daily News] Dar es Salaam -- The festive season brings increased spending and busy markets, alongside a surge in business activity. In Dar es Salaam, shops in Kariakoo fill with customers, Zanzibar hotels approach full occupancy, while online traders from Arusha to Mwanza work to fulfil orders. As consumers spend more, money moves through mobile money platforms, electronic banking and other digital channels.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T14:30:18+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150531.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150531.html"
         }
       ],
       "confirmation_count": 1
@@ -4558,6 +4857,44 @@
       "confirmation_count": 1
     },
     {
+      "id": "e61ccd633c",
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "country": "MUS",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 4,
+      "verified": true,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-18T18:50:52+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss"
+        },
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/"
+        }
+      ],
+      "confirmation_count": 2
+    },
+    {
       "id": "b30190bb1d",
       "title": "Mozambique: LAM announces reduced operational capacity, warns of delays and flight rescheduling",
       "summary": "State-owned Linhas Aéreas de Moçambique (LAM) has warned of flight delays and rescheduling from today until Sunday due to operational constraints. Between 18 and 20 December, “there will be a temporary reduction in the company’s operational capacity”, LAM said in a statement sent to the media. The company said its teams were working to minimise…\nSource",
@@ -4707,12 +5044,6 @@
           "url": "https://allafrica.com/stories/202612170147.html"
         },
         {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160166.html"
-        },
-        {
           "id": "aa-sen",
           "name": "AllAfrica · Sénégal",
           "tier": 2,
@@ -4725,7 +5056,7 @@
           "url": "https://allafrica.com/stories/202612080122.html"
         }
       ],
-      "confirmation_count": 7
+      "confirmation_count": 6
     },
     {
       "id": "fb7d6de6bd",
@@ -5062,10 +5393,10 @@
       "confirmation_count": 1
     },
     {
-      "id": "0dfbf78909",
-      "title": "Gachagua Ally Questions IEBC Over Voter Registration Disparities, Demands Answers Ahead of Polls",
-      "summary": "[Capital FM] Nairobi -- Kiambu Senator Karungo wa Thang'wa has demanded an explanation from the electoral commission over disparities in voter registration growth, questioning why Rift Valley counties recorded significantly higher increases than the former Central Province.",
-      "country": "KEN",
+      "id": "e02b531f3d",
+      "title": "Fertiliser Reforms Set to Boost Agricultural Growth",
+      "summary": "[Daily News] Dar es Salaam -- THE drive to accelerate agricultural growth is placing greater emphasis on improving farmers' access to affordable and reliable production inputs, particularly fertiliser, whose cost and availability directly influence farm productivity, household incomes and the performance of the wider economy.",
+      "country": "TZA",
       "category": "MACRO",
       "severity": 2,
       "credibility": 2,
@@ -5076,19 +5407,19 @@
       "fdi": false,
       "sectors": [],
       "lang": "en",
-      "published": "2026-12-16T08:59:22+00:00",
+      "published": "2026-12-15T14:29:59+00:00",
       "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
         "tier": 2,
-        "url": "https://allafrica.com/stories/202612160207.html"
+        "url": "https://allafrica.com/stories/202612150530.html"
       },
       "confirming_sources": [
         {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
           "tier": 2,
-          "url": "https://allafrica.com/stories/202612160207.html"
+          "url": "https://allafrica.com/stories/202612150530.html"
         }
       ],
       "confirmation_count": 1
@@ -5304,6 +5635,102 @@
       "confirmation_count": 1
     },
     {
+      "id": "d7dababb60",
+      "title": "Fresh talks on future of Chagos Islands set for new year",
+      "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "country": "MUS",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-18T19:50:41+00:00",
+      "lead_source": {
+        "id": "bbc-afr",
+        "name": "BBC Africa",
+        "tier": 1,
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "bbc-afr",
+          "name": "BBC Africa",
+          "tier": 1,
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8692b1ab25",
+      "title": "Trente ans de la BRVM : cap sur un marché des capitaux plus profond et inclusif",
+      "summary": "Réunis à Abidjan à l'occasion du trentième anniversaire de la Bourse Régionale des Valeurs Mobilières (BRVM), créée le 18 décembre 1996, les acteurs du marché financier de l'Union économique et monétaire ouest-africaine (UEMOA) et leurs partenaires internationaux ont dressé le bilan de trois décennies d'intégration financière. Cette célébration intervient dans un contexte de croissance économique…",
+      "country": "CIV",
+      "category": "MACRO",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T19:20:26+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/18/trente-ans-de-la-brvm-cap-sur-un-marche-des-capitaux-plus-profond-et-inclusif/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/18/trente-ans-de-la-brvm-cap-sur-un-marche-des-capitaux-plus-profond-et-inclusif/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2fe59d8084",
+      "title": "Bissau. Governo interino promete regresso da RTP, RDP e Lusa",
+      "summary": "Primeiro-ministro guineense de transição, Ilídio Vieira Té, garantiu estar a negociar regresso da comunicação social portuguesa, que havia sido expulsa do país pelo anterior governo em agosto de 2025.",
+      "country": "GNB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-18T19:12:01+00:00",
+      "lead_source": {
+        "id": "observador",
+        "name": "Observador",
+        "tier": 2,
+        "url": "https://observador.pt/2026/12/18/rtp-rdp-e-lusa-vao-regressar-a-guine-bissau-apos-acordo-bilateral-garante-primeiro-ministro-de-transicao/"
+      },
+      "confirming_sources": [
+        {
+          "id": "observador",
+          "name": "Observador",
+          "tier": 2,
+          "url": "https://observador.pt/2026/12/18/rtp-rdp-e-lusa-vao-regressar-a-guine-bissau-apos-acordo-bilateral-garante-primeiro-ministro-de-transicao/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "1192103160",
       "title": "Côte d’Ivoire : Moumouni, l’un des frères d’Adama Bictogo, écroué à Abidjan",
       "summary": "Le PDG de Lizetta Holding et frère de l’ancien président de l’Assemblée nationale a été incarcéré le 17 décembre. Son nom est cité dans une affaire d’orpaillage illégal. Voici les détails de l’affaire.",
@@ -5336,6 +5763,72 @@
       "confirmation_count": 1
     },
     {
+      "id": "4bc1b7e02f",
+      "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
+      "summary": "Kenya’s Kakuma refugee camp is one of the largest in the country. Elijah Ajang Bul lived here as a child after fleeing civil war in Sudan. His sister died of cholera and Bul vowed to become a doctor. Returning after years of training, he’s shocked by what he’s found.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "GRANT"
+      ],
+      "lang": "en",
+      "published": "2026-12-18T18:39:01+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2472e9d3c5",
+      "title": "From Dakar to the World Cup: Africa’s defining sporting moments in 2026 [Sports Review]",
+      "summary": "African sport took centre stage in 2026, with the continent making history both on and off the field. A record ten African nations reached the FIFA World Cup, while Senegal and Morocco found themselves at the heart of a fiercely debated Africa Cup of Nations final.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-18T18:14:23+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/18/from-dakar-to-the-world-cup-africa-defining-sporting-moments-in-2026-sports-review/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/18/from-dakar-to-the-world-cup-africa-defining-sporting-moments-in-2026-sports-review/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "eb586ac78d",
       "title": "Est de la RDC : à Minembwe, la crise humanitaire vire au bras de fer diplomatique",
       "summary": "La situation humanitaire sur les Hauts-Plateaux dans le Sud-Kivu fait l’objet d’une passe d’armes diplomatique entre la RDC et le Rwanda et d’une bataille de récits entre belligérants. Chacun s’accuse d’aggraver la crise dans cette zone d’affrontements.",
@@ -5363,6 +5856,38 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1872507/politique/est-de-la-rdc-a-minembwe-la-crise-humanitaire-vire-au-bras-de-fer-diplomatique/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "eccf19f0b3",
+      "title": "Niger : chassés de leur pays, des nomades arabes trouvent un accueil incertain au Nigeria",
+      "summary": "Des nomades arabes expulsés du Niger arrivent au Nigeria voisin avec pour seuls biens ou presque les vêtements qu'ils portent, leurs habitations et leurs effets personnels ayant été confisqués et détruits. Durant le mois de novembre, le régime militaire de Niamey a ordonné l'expulsion de sa minorité arabe mahamid, installée depuis des décennies dans le sud-est du Niger, l'accusant de soutenir les jihadistes, notamment Boko Haram.",
+      "country": "NER",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T16:52:04+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria"
         }
       ],
       "confirmation_count": 1
@@ -5752,38 +6277,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "02bf34a2b4",
-      "title": "Governo disponível para avaliar divisão da quota de atum",
-      "summary": "O secretário de Estado das Pescas e do Mar considera que a divisão da quota de atum entre as regiões autónomas é um tema que \"só poderá ser resolvido com muito bom senso, com moderação e com diálogo\".",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-18T15:34:39+00:00",
-      "lead_source": {
-        "id": "observador",
-        "name": "Observador",
-        "tier": 2,
-        "url": "https://observador.pt/2026/12/18/governo-disponivel-para-avaliar-divisao-da-quota-de-atum-entre-as-regioes-autonomas/"
-      },
-      "confirming_sources": [
-        {
-          "id": "observador",
-          "name": "Observador",
-          "tier": 2,
-          "url": "https://observador.pt/2026/12/18/governo-disponivel-para-avaliar-divisao-da-quota-de-atum-entre-as-regioes-autonomas/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "080ace16b2",
       "title": "Sénégal : la Biennale de Dakar clôture un mois de création africaine",
       "summary": "La 16e édition de la Biennale de Dakar s’achève ce 19 décembre après un mois consacré à la création contemporaine africaine. L’événement réunit 54 artistes dans son exposition internationale, avec la République démocratique du Congo comme invitée d’honneur.",
@@ -5811,38 +6304,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/18/senegal-la-biennale-de-dakar-cloture-un-mois-de-creation-africaine/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2472e9d3c5",
-      "title": "From Dakar to the World Cup: Africa’s defining sporting moments in 2026 [Sports Review]",
-      "summary": "African sport took centre stage in 2026, with the continent making history both on and off the field. A record ten African nations reached the FIFA World Cup, while Senegal and Morocco found themselves at the heart of a fiercely debated Africa Cup of Nations final.",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-18T15:10:37+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/18/from-dakar-to-the-world-cup-africa-defining-sporting-moments-in-2026-sports-review/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/18/from-dakar-to-the-world-cup-africa-defining-sporting-moments-in-2026-sports-review/"
         }
       ],
       "confirmation_count": 1
@@ -6003,6 +6464,38 @@
           "name": "The Africa Report",
           "tier": 2,
           "url": "https://www.theafricareport.com/440134/nigeria-2027-how-obi-beat-tinubu-in-lagos-and-can-he-do-it-again/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a01954b16b",
+      "title": "Côte d'Ivoire : l’organisation matérielle des élections confiée au ministère de l’Intérieur",
+      "summary": "🇨🇮 En Côte d’Ivoire, le ministère de l’Intérieur assurera désormais l’organisation matérielle des élections. C'est ce que prévoit le nouveau dispositif présenté en Conseil des ministres. Il fait suite à la dissolution de la Commission électorale indépendante en mai.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T14:10:18+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-l-organisation-mat%C3%A9rielle-des-%C3%A9lections-confi%C3%A9e-au-minist%C3%A8re-de-l-int%C3%A9rieur"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-l-organisation-mat%C3%A9rielle-des-%C3%A9lections-confi%C3%A9e-au-minist%C3%A8re-de-l-int%C3%A9rieur"
         }
       ],
       "confirmation_count": 1
@@ -6264,6 +6757,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "fbab1e55d1",
+      "title": "Quelles solutions face à la flambée des prix des carburants en Afrique ?",
+      "summary": "⛽ La flambée des prix des carburants frappe plusieurs pays africains, y compris des producteurs de pétrole. Pourquoi un tel paradoxe et quelles solutions ? Décryptage de Dakar à Bangui en passant par Libreville.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T12:48:34+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-quelles-solutions-face-%C3%A0-la-flamb%C3%A9e-des-prix-des-carburants-en-afrique"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-quelles-solutions-face-%C3%A0-la-flamb%C3%A9e-des-prix-des-carburants-en-afrique"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "483eadcf7a",
       "title": "Kampala-Jinja Weekend Train Service Suspended for Track Repairs",
       "summary": "[Nile Post] The Uganda Railways Corporation (URC) has temporarily suspended its weekend passenger train service between Kampala and Jinja following an incident that has necessitated repairs to the railway track.",
@@ -6419,6 +6944,38 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/mozambique-mondlane-finds-it-strange-that-authorities-have-not-been-able-to-locate-former-general-commander-of-police-aim-report-watch/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "877cba2a1d",
+      "title": "Côte d'Ivoire : un nouveau dispositif électoral présenté en Conseil des ministres",
+      "summary": "En Côte d’Ivoire, le gouvernement tourne la page de la Commission électorale indépendante, dissoute en mai dernier après 25 ans d’existence. Le nouveau dispositif vient d’être dévoilé en Conseil des ministres. Il prévoit de confier l’organisation matérielle des élections au ministère de l’Intérieur et le recensement des votes à une commission présidée par des magistrats. Les précisions de M'ma Camara, correspondante France 24 à Abidjan.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T11:19:29+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-un-nouveau-dispositif-%C3%A9lectoral-pr%C3%A9sent%C3%A9-en-conseil-des-ministres"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-un-nouveau-dispositif-%C3%A9lectoral-pr%C3%A9sent%C3%A9-en-conseil-des-ministres"
         }
       ],
       "confirmation_count": 1
@@ -7285,6 +7842,38 @@
           "name": "AllAfrica · Ghana",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612180190.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "390e77167c",
+      "title": "Manifestation à Tunis, affrontements au Soudan du Sud, rejet du recours marocain par le TAS : l'hebdo Afrique",
+      "summary": "",
+      "country": "SSD",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T09:50:45+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261218-manifestation-%C3%A0-tunis-affrontements-au-soudan-du-sud-rejet-du-recours-marocain-par-le-tas-l-hebdo-afrique"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20261218-manifestation-%C3%A0-tunis-affrontements-au-soudan-du-sud-rejet-du-recours-marocain-par-le-tas-l-hebdo-afrique"
         }
       ],
       "confirmation_count": 1
@@ -8574,6 +9163,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "1609063262",
+      "title": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+      "summary": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Satan 2\". C’est en réalité une intox qui utilise des clichés générés par intelligence artificielle et joue sur la confusion avec du matériel bien réel, mais chinois.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T21:44:25+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "2e4e625d11",
       "title": "Éthiopie : 22 femmes enlevées par des hommes armés",
       "summary": "Vingt-deux femmes ont été enlevées mardi dans la zone de Kore, dans le sud de l’Éthiopie, par des hommes armés réclamant des rançons, selon un responsable local .",
@@ -8894,6 +9515,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "728a444d7a",
+      "title": "Nigeria : les \"Mining Marshals\" déployés contre l’exploitation minière illégale",
+      "summary": "🇳🇬 Au Nigeria, plus de 1 500 mines illégales échappent au contrôle des autorités. Or, uranium et lithium comptent parmi les ressources concernées. Pour lutter contre cette exploitation, Abuja a créé un corps paramilitaire : les Mining Marshals.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T17:18:10+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-nig%C3%A9ria-les-mining-marshals-d%C3%A9ploy%C3%A9s-contre-l-exploitation-mini%C3%A8re-ill%C3%A9gale"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-nig%C3%A9ria-les-mining-marshals-d%C3%A9ploy%C3%A9s-contre-l-exploitation-mini%C3%A8re-ill%C3%A9gale"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "4db5190142",
       "title": "Rwanda set to sign migrant deal with 5 EU nations in January",
       "summary": "Rwanda will be ready to sign a deal in January with five EU nations to accept failed asylum seekers, the country's interior minister said on Thursday.",
@@ -8921,38 +9574,6 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2026/12/17/rwanda-set-to-sign-migrant-deal-with-5-eu-nations-in-january/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "dd6af4af73",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T16:38:34+00:00",
-      "lead_source": {
-        "id": "bbc-afr",
-        "name": "BBC Africa",
-        "tier": 1,
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "bbc-afr",
-          "name": "BBC Africa",
-          "tier": 1,
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "confirmation_count": 1
@@ -9145,6 +9766,38 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612170514.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "85a9194a30",
+      "title": "En Côte d'Ivoire, les femmes dans la rue contre les féminicides",
+      "summary": "À l'appel de la Ligue ivoirienne du droit des femmes, des centaines de militantes ont manifesté le 13 décembre à Yopougon, dans la banlieue ouest du district d'Abidjan, pour réclamer une loi spéciale contre les féminicides. Entretien avec Marie-Bénédicte Kouadio, membre de la Ligue.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-17T15:38:21+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261217-cote-ivoire-femmes-rue-contre-feminicides"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20261217-cote-ivoire-femmes-rue-contre-feminicides"
         }
       ],
       "confirmation_count": 1
@@ -9728,6 +10381,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "9934169f0c",
+      "title": "Uganda Veterinary Association Swears in New Leadership As Minister Pledges Govt Support for the Profession",
+      "summary": "[Independent (Kampala)] Kampala -- The Uganda Veterinary Association (UVA) has sworn in Dr. David Nelson Okello as its new president, with the State Minister for Animal Industry, Lt. Col. (Rtd) Bright Kanyontore Rwamirama presiding over the ceremony and signalling the government's continued engagement with the veterinary profession.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T11:10:44+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170287.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170287.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "f433bdb602",
       "title": "Thousands of Arab nomads expelled by Niger flee to Nigeria",
       "summary": "Niger last month ordered members of its Mahamid Arab minority to leave by the end of the year, accusing them of supporting jihadis, as the country struggles with a surge of violent extremism",
@@ -9952,38 +10637,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "f27a287c51",
-      "title": "MPs Push for Greater Inclusion of Children in Decisions Affecting Their Future",
-      "summary": "[Nile Post] Members of the Uganda Parliamentary Forum for Children have renewed calls for greater inclusion of children in national decision-making, saying their concerns must influence policies and interventions affecting their welfare.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T08:24:42+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170173.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170173.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "af345c325f",
       "title": "Mali : Cheick Oumar Doumbia, l’opposant en exil qui défie Assimi Goïta depuis la Côte d’Ivoire",
       "summary": "Exilé à Abidjan, régulièrement invité sur les plateaux de télévision et désormais dans le viseur de la justice malienne, ce jeune Malien s’est imposé comme l’un des opposants les plus virulents à la transition. Un parcours singulier pour ce fils de militaire, qui revendique son indépendance et assume son goût de la controverse.",
@@ -10075,38 +10728,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1869797/politique/ceux-qui-veulent-partir-cest-impossible-de-les-retenir-le-senegal-depasse-face-aux-departs-de-pirogue-en-serie/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f13a923659",
-      "title": "Uganda arrests another opponent of the president on subversion charges",
-      "summary": "Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T06:44:41+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/"
         }
       ],
       "confirmation_count": 1
@@ -10272,6 +10893,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "376ec35df7",
+      "title": "Sénégal : des travailleurs des JOJ protestent pour dénoncer des salaires impayés",
+      "summary": "Au Sénégal, des centaines de salariés des Jeux olympiques de la jeunesse – qui ont pris fin il y a un peu plus d'un mois – réclament leurs salaires. Ces employés du comité d'organisation de l'événement attendent toujours le paiement de leurs émoluments du mois de novembre, ainsi que le versement de leurs indemnités de fin de contrat et le paiement de leurs congés non pris. Le comité d'organisation son promet, de son côté, une prise en charge des revendications dans les…",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T21:20:08+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "f7293a321e",
       "title": "En Côte d’Ivoire, les coulisses de la vague de départs à la retraite pilotée par Alassane Ouattara",
       "summary": "Préfectures, présidence, entreprises publiques… De nombreuses personnalités devront faire valoir leurs droits à la retraite à partir du 31 décembre prochain. Tour d’horizon des arbitrages réalisés par le chef de l’État ivoirien.",
@@ -10368,230 +11021,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "4435a2bccc",
-      "title": "Young Innovators Turn Environmental Challenges to Solutions",
-      "summary": "[Daily News] Dar es Salaam -- ENVIRONMENTAL challenges such as poor waste management, water shortages and plastic pollution affect many Tanzanian communities.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:15+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160703.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160703.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "3da81d7d68",
-      "title": "A Silent Factory Repays No One",
-      "summary": "[Daily News] Dar es Salaam -- Loans backed by the strongest security can sometimes deliver the lowest recovery returns.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:14+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160702.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160702.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "3e8cbbdd49",
-      "title": "Singida Bosses Break Silence On Kimoto's Match-Fixing Allegations",
-      "summary": "[Daily News] Singida -- Singida Black Stars management has revealed that head coach Papy Kimoto did not inform the club's leadership of any suspected match manipulation before or after their humiliating 7-0 defeat to Young Africans.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:13+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160699.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160699.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "9fc5ea70b4",
-      "title": "Mitawi Urges Media to Tap On AfFCON Opportunities",
-      "summary": "[Daily News] Dar es Salaam -- PERMANENT Secretary in the Ministry of Information, Culture, Arts and Sports, Abdallah Hassan Mitawi, has urged media institutions to strategically capitalise on the opportunities presented by the 2027 Africa Cup of Nations (AFCON), which Tanzania will jointly host with Kenya and Uganda.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:13+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160700.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160700.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "35c2fe3f8a",
-      "title": "VP Orders Stronger Anti - Graft Measures",
-      "summary": "[Daily News] Mwanza -- Vice-president Deogratius Ndejembi has directed the Prevention and Combating of Corruption Bureau (PCCB) to strengthen corruption prevention by ensuring public and private institutions assess corruption risks and put in place measures to address them.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:10+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160698.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160698.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "a4947aad16",
-      "title": "Govt Calls Graduates to Tap Wildlife, Tourism Opportunities",
-      "summary": "[Daily News] KILIMANJARO: THE government has urged graduates in wildlife management and tourism-related fields to establish businesses and provide specialised services, as part of efforts to expand private sector participation in conservation and tourism while creating employment opportunities.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:09+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160696.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160696.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "0210f3bbfa",
-      "title": "Tz Bunge Golfers Claim Individual Honours Amid Team Results Dispute",
-      "summary": "[Daily News] Arusha -- Tanzania Bunge golfers produced notable individual performances at the 16th East African Community (EAC) Inter-Parliamentary Games, despite their teams dropping in the standings amid controversy over competition rules.",
-      "country": "TZA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T18:19:08+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160695.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160695.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "71161df286",
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
       "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
@@ -10651,6 +11080,134 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1869132/economie-entreprises/rawbank-afriland-afg-qui-domine-le-secteur-bancaire-en-afrique-centrale/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d0ec55b4e5",
+      "title": "Malawi : la mine de Kangankunde débute sa production",
+      "summary": "🇲🇼 Le Malawi inaugure sa mine de terres rares de Kangankunde, une étape majeure pour son secteur minier. Les autorités espèrent des retombées économiques qui profiteront davantage à la population.",
+      "country": "MWI",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T17:46:27+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-malawi-la-mine-de-kangankunde-d%C3%A9bute-sa-production"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-malawi-la-mine-de-kangankunde-d%C3%A9bute-sa-production"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "cfe0aabdc5",
+      "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
+      "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T17:26:20+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "42149440c1",
+      "title": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
+      "summary": "🇷🇼 Kigali rejette la demande de Kinshasa d'un soutien officiel à une trêve dans l'est de la RDC. Le ministre rwandais des Affaires étrangères appelle les autorités congolaises à prendre leurs responsabilités, dénonçant leurs accusations répétées contre le Rwanda.",
+      "country": "RWA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T17:23:35+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "977b40e4dd",
+      "title": "Au Nigeria, une \"montée en gamme des armements et des technologies de la violence\"",
+      "summary": "Le Nigeria est devenu cette année le deuxième pays au monde le plus touché par les conflits meurtriers, derrière l'Ukraine, selon l'organisation Acled, spécialisée dans le suivi des conflits. Comment expliquer cette flambée de violence dans le pays le plus peuplé d'Afrique ? Éléments de réponse avec le chercheur Vincent Foucher.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-16T17:19:24+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20261216-au-nigeria-une-mont%C3%A9e-en-gamme-des-armements-et-des-technologies-de-la-violence"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20261216-au-nigeria-une-mont%C3%A9e-en-gamme-des-armements-et-des-technologies-de-la-violence"
         }
       ],
       "confirmation_count": 1
@@ -10784,6 +11341,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "7640ff1ef2",
+      "title": "Tifa - Lack of IDs, Time and Political Apathy Keep Kenyans Off Voter Register",
+      "summary": "[Capital FM] Nairobi -- More than eight in every ten Kenyans say they are registered voters, but a new national survey has identified documentation challenges, limited time and political apathy as some of the barriers keeping citizens away from the electoral register ahead of the 2027 General Election.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T14:48:45+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160549.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160549.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "f9e1a28232",
       "title": "JKIA Introduces E-Gates to Cut Immigration Clearance to 30 Seconds",
       "summary": "[Capital FM] Nairobi -- Travellers using Jomo Kenyatta International Airport (JKIA) can now clear immigration in about 30 seconds after the commissioning of 10 electronic gates at Terminal 1A.",
@@ -10875,6 +11464,38 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160542.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "fb199a2501",
+      "title": "Counterfeit Authority Seizes Suspected Fake Shavers in Kiambu Festive Season Crackdown",
+      "summary": "[Capital FM] Nairobi -- The Anti-Counterfeit Authority (ACA) has seized a consignment of suspected counterfeit shavers in Juja, Kiambu County, as it intensifies enforcement operations targeting fake products during the festive season.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T14:44:10+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160541.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160541.html"
         }
       ],
       "confirmation_count": 1
@@ -11040,6 +11661,70 @@
       "confirmation_count": 1
     },
     {
+      "id": "1642cdadc0",
+      "title": "Kamais, Muigua Set for Kagc 'Golfer of the Year' Showdown",
+      "summary": "[Capital FM] Mombasa -- The race for the 2026 Kenya Amateur Golf Championship (KAGC) overall title will go down to the wire as the NCBA Nyali Open closes the season at Nyali Golf &amp; Country Club from Friday to Sunday.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T10:16:31+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160308.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160308.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4faf3310ff",
+      "title": "Ssadi, Ronoo and Mr Tee Put Nairobi Dating Culture Into Song On 'Penda Bangi'",
+      "summary": "[Capital FM] Ssadi, Ronoo and Mr Tee have joined forces on 'Penda Bangi', a collaboration that draws on Nairobi dating culture, attraction and the humour people use when talking about relationships.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T10:16:11+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160307.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160307.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "bc043229dc",
       "title": "Club Owners Warn Ichung'wah Alcohol Bill Could Cost Jobs",
       "summary": "[Capital FM] Nairobi -- Club owners in Thika Town have opposed a proposed alcohol control Bill sponsored by National Assembly Majority Leader Kimani Ichung'wah, warning that its restrictions could force businesses to close, threaten thousands of jobs and encourage illicit alcohol trade.",
@@ -11168,38 +11853,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "8e89b5f7c5",
-      "title": "Ruto Mourns Daniel Gachukia, Founder of Riara Group of Schools and University",
-      "summary": "[Capital FM] Nairobi -- President William Ruto has mourned Daniel Gachukia, the founder of Riara Group of Schools and Riara University, following his death.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T09:15:24+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160215.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160215.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "a4abcb36b3",
       "title": "President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
       "summary": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
@@ -11227,70 +11880,6 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160213.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "1a25833052",
-      "title": "SGR Fully Booked Ahead of Christmas and New Year Celebrations",
-      "summary": "[Capital FM] Nairobi -- The Standard Gauge Railway (SGR) passenger service from Nairobi to Mombasa is fully booked as Kenyans travel to the Coast for the Christmas and New Year holidays.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T08:59:23+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160208.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160208.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b9279b48a7",
-      "title": "Police Intensify Nationwide Road Safety Campaign Ahead of Christmas Holidays",
-      "summary": "[Capital FM] Nairobi -- The National Police Service (NPS) has intensified nationwide road safety sensitisation campaigns ahead of the Christmas holidays amid efforts to curb traffic accidents and improve safety for all road users.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T08:59:22+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160206.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160206.html"
         }
       ],
       "confirmation_count": 1
@@ -11707,6 +12296,134 @@
           "name": "African Business",
           "tier": 2,
           "url": "https://african.business/2026/12/technology-information/how-pay-as-you-go-solar-freezers-are-helping-women-traders"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "dad1bb9f95",
+      "title": "Kenya's Mwalimu Churchill Cherishes EA Comedy Festival for Advancing Entertainment Industry",
+      "summary": "[Daily News] Arusha -- RENOWNED Kenyan comedian Daniel Ndambuki, popularly known as Mwalimu Churchill, has said preparations for the Arusha International Comedy Festival - East Africa Edition are underway, describing the event as an important platform for bringing together talent and promoting the entertainment industry across East Africa.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T14:31:33+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150534.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150534.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2fcf83dd1a",
+      "title": "Iringa RC Orders Regular Village Meetings",
+      "summary": "[Daily News] Iringa -- FAILURE to hold legally required village and street meetings is denying residents opportunities to air their grievances, participate in decision-making and hold their leaders accountable, leaving some community challenges unresolved.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T14:30:43+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150532.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150532.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8342bafd04",
+      "title": "The Hard Truth About Life After Graduation",
+      "summary": "[Daily News] Kilimanjaro -- THE issue of lack of employment, especially for fresh graduates from higher learning institutions, has been a major topic of discussion in the country in recent years.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T13:58:22+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150526.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150526.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ffd2cde2c3",
+      "title": "Harleys Healthcare Sees Healthy Kili Marathon As It Celebrates Its Silver Jubilee",
+      "summary": "[Daily News] Moshi -- THERE is a moment in every marathon that no one talks about. It's Kilometre 32. The sun is high over Moshi. Your legs are burning. Your breath is short. The mountain that looked so beautiful at the start now feels impossibly far.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-15T13:57:32+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612150525.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612150525.html"
         }
       ],
       "confirmation_count": 1
