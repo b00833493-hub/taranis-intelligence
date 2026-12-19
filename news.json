@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-18T21:57:26.905947+00:00",
+  "generated_at": "2026-12-19T01:16:46.296390+00:00",
   "stats": {
-    "total_signals": 421,
+    "total_signals": 420,
     "verified_signals": 9,
     "countries_covered": 26,
     "sources_active": 40,
     "per_country": {
+      "CIV": 28,
       "TZA": 37,
       "NGA": 69,
-      "MOZ": 40,
+      "MOZ": 41,
       "GHA": 34,
-      "UGA": 34,
+      "UGA": 33,
       "TGO": 1,
-      "CIV": 28,
-      "SEN": 43,
-      "KEN": 57,
+      "SEN": 42,
       "ETH": 36,
+      "KEN": 57,
       "MLI": 6,
       "SLE": 1,
       "GIN": 4,
@@ -23,17 +23,17 @@
       "SOM": 3,
       "BFA": 2,
       "MUS": 2,
-      "GNB": 2,
+      "NER": 3,
       "RWA": 8,
-      "NER": 2,
       "CPV": 2,
+      "GNB": 1,
       "BEN": 2,
       "SSD": 1,
       "GMB": 3,
       "MWI": 1,
       "ERI": 1
     },
-    "west_signals": 199,
+    "west_signals": 198,
     "east_signals": 222
   },
   "sources": [
@@ -279,6 +279,50 @@
     }
   ],
   "signals": [
+    {
+      "id": "c6f3e02ada",
+      "title": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
+      "summary": "En Côte d’Ivoire, nouveau revers judiciaire pour Tidjane Thiam : le tribunal d’Abidjan-Plateau a annulé sa réélection à la tête du PDCI-RDA, plongeant le plus ancien parti politique ivoirien dans l’incertitude.\n \nAu Nigeria, deux effondrements du réseau électrique national en deux jours ont plongé une grande partie du pays dans le noir. Le gestionnaire du réseau n’exclut pas la piste du sabotage, alors que la crise énergétique accentue la pression sur le président Bola…",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 5,
+      "verified": true,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T23:56:02+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda"
+        },
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+        },
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
+        }
+      ],
+      "confirmation_count": 3
+    },
     {
       "id": "76d8d08585",
       "title": "Tanzania flood death toll rises to seven after heavy rains",
@@ -984,50 +1028,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "31f6e01088",
-      "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
-      "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires. Les avocats de Tidjane Thiam ont annoncé leur intention de faire appel.",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 5,
-      "verified": true,
-      "theme": null,
-      "legal_status": "ANNOUNCED",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-17T20:41:06+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
-        },
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
-        },
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/17/cote-divoire-la-justice-annule-lelection-de-thiam-a-la-tete-du-pdci/"
-        }
-      ],
-      "confirmation_count": 3
-    },
-    {
       "id": "271d5e3efd",
       "title": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines",
       "summary": "Chaque année, les inondations coûtent jusqu’à 65 milliards de dollars à l’Afrique. Décryptage en infographies du coût de l’inaction face à ce risque climatique dont les répercussions financières fragilisent les budgets et les économies des États du continent.",
@@ -1119,38 +1119,6 @@
           "name": "RFI Português",
           "tier": 1,
           "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261217-associa%C3%A7%C3%A3o-de-combatentes-de-luta-de-liberta%C3%A7%C3%A3o-pede-afastamento-de-naparamas"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b6de8d14e2",
-      "title": "Kenya : au moins 5 morts après une consommation d'hippopotame",
-      "summary": "Cinq personnes sont mortes et 23 autres ont été hospitalisées après avoir consommé de la viande d’hippopotame contaminée par le charbon bactéridien, également appelé anthrax, dans le comté côtier de Kilifi, au Kenya, selon les autorités sanitaires.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-17T13:40:37+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/17/kenya-cinq-morts-apres-une-intoxication-alimentaire/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/17/kenya-cinq-morts-apres-une-intoxication-alimentaire/"
         }
       ],
       "confirmation_count": 1
@@ -1446,38 +1414,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "48284012b0",
-      "title": "Sénégal : le président Bassirou Diomaye Faye adopte le budget par décret",
-      "summary": "Le président sénégalais, Bassirou Diomaye Faye, a promulgué lundi 14 décembre par décret le projet de budget 2027 du pays, étape cruciale pour l'obtention d'une aide de 2,2 milliards de dollars du Fonds monétaire international. Son cabinet a indiqué par un communiqué que le chef d'État \"a décidé de la mise en vigueur du projet de la loi de finances pour l'année 2027 par décret\". Les précisions de Elimane Ndao, correspondant France 24 au Sénégal.",
-      "country": "SEN",
-      "category": "MACRO",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-16T15:26:08+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-adopte-le-budget-par-d%C3%A9cret"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-adopte-le-budget-par-d%C3%A9cret"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "833f235417",
       "title": "Senegal Enacts 2027 Budget By Decree As Country Seeks $2.2b IMF Loan",
       "summary": "[Daba Finance] Senegalese President Bassirou Diomaye Faye has enacted the country's 2027 budget by decree after parliament rejected the spending plan, removing one obstacle to a proposed $2.2 billion loan programme from the International Monetary Fund (IMF). Faye signed the decree on December 14, 2026, following weeks of disagreements with lawmakers over government finances. The decision comes as Senegal seeks funding to manage debt repayments and restore confidence in…",
@@ -1603,6 +1539,38 @@
           "name": "CIO Africa",
           "tier": 2,
           "url": "https://cioafrica.co/kenya-hosts-internet-talks-while-still-taxing-the-phone/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b33ed640a9",
+      "title": "Kwakye Ofosu Rebuts Boako Over $16bn Debt Claim, Accuses NPP of 'Mathematical Galamsey'",
+      "summary": "[Ghanaian Times] Spokesperson for Government Communications, Felix Kwakye Ofosu, has rebutted claims by Tano North MP, Dr. Gideon Boako, that the NDC government has added US$16 billion to Ghana's public debt in less than two years.",
+      "country": "GHA",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T05:02:25+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160123.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160123.html"
         }
       ],
       "confirmation_count": 1
@@ -3666,38 +3634,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "16579dc96c",
-      "title": "Uganda to Host Third Diaspora Convention to Mobilise Investment, Skills",
-      "summary": "[Nile Post] The Ministry of Foreign Affairs will host the Third Annual Uganda Diaspora Convention from December 18 to 20, 2026, seeking to mobilise Ugandans living abroad to invest in the country's economic transformation.",
-      "country": "UGA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T11:52:07+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170346.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170346.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "0a25a4a379",
       "title": "35 Million Dollars Available for Procurement of 150 Essential Medical Items",
       "summary": "[AIM] Maputo -- The Mozambican Health Minister, Ussene Isse, has announced the availability of 35 million US dollars for the procurement of 150 essential medical items to cover the needs of the National Health Service (SNS) through March 2027.",
@@ -4055,38 +3991,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "170fd085ef",
-      "title": "Barth Returns As Asamoah's Counsel in $2m Skytrain Trial",
-      "summary": "[Ghanaian Times] THE trial of former Executive Director of the Ghana Infrastructure Investment Fund (GIIF), Mr Solomon Asamoah, over an alleged $2 million financial loss to the state in the SkyTrain project took a new turn yesterday when his former lawyer, Mrs Victoria Barth, returned to represent him.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:26:59+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160325.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160325.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "fd9d929a17",
       "title": "Over 12 Cocoa Lbcs Risk Collapse Over Gh&#xA2;8bn Cocobod Debt",
       "summary": "[Ghanaian Times] MORE than 12 cocoa Licensed Buying Companies (LBCs) risk collapse over outstanding debts owed them by the Ghana Cocoa Board (COCOBOD), the Deputy Minority Chief Whip and Member of Parliament (MP) for Nsawam-Adoagyiri, Mr Frank Annoh-Dompreh, has warned.",
@@ -4178,6 +4082,38 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160172.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a99ebd52dc",
+      "title": "Speaker Refers Prof. H. Kwesi Prempeh to Privileges Committee Over Anti-LGBTQ Bill Comments",
+      "summary": "[Ghanaian Times] The Speaker of Parliament, Alban Sumana Kingsford Bagbin, has referred Professor Henry Kwasi Prempeh to the Committee on Privileges and Immunities for examination and investigation over alleged comments attributed to him on the passage of the Human Sexual Rights and Family Values Bill.",
+      "country": "GHA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T05:02:25+00:00",
+      "lead_source": {
+        "id": "aa-gha",
+        "name": "AllAfrica · Ghana",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160122.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-gha",
+          "name": "AllAfrica · Ghana",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160122.html"
         }
       ],
       "confirmation_count": 1
@@ -4436,38 +4372,6 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612150326.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f3b14c4b3e",
-      "title": "A-G to Call First Witness in Assibey Antwi's Gh&#xA2;500m Trial Today",
-      "summary": "[Ghanaian Times] The Attorney-General is expected to call its first witness today in the trial of the immediate past Director-General of the National Service Authority (NSA), Mr Osei Assibey Antwi, who is accused of causing more than GH¢500 million financial loss to the state.",
-      "country": "GHA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-15T10:18:09+00:00",
-      "lead_source": {
-        "id": "aa-gha",
-        "name": "AllAfrica · Ghana",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612150312.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-gha",
-          "name": "AllAfrica · Ghana",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612150312.html"
         }
       ],
       "confirmation_count": 1
@@ -5044,6 +4948,12 @@
           "url": "https://allafrica.com/stories/202612170147.html"
         },
         {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160166.html"
+        },
+        {
           "id": "aa-sen",
           "name": "AllAfrica · Sénégal",
           "tier": 2,
@@ -5056,7 +4966,7 @@
           "url": "https://allafrica.com/stories/202612080122.html"
         }
       ],
-      "confirmation_count": 6
+      "confirmation_count": 7
     },
     {
       "id": "fb7d6de6bd",
@@ -5635,6 +5545,102 @@
       "confirmation_count": 1
     },
     {
+      "id": "0e12620f7d",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-19T00:28:59+00:00",
+      "lead_source": {
+        "id": "bbc-afr",
+        "name": "BBC Africa",
+        "tier": 1,
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "bbc-afr",
+          "name": "BBC Africa",
+          "tier": 1,
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "bc5b0486e1",
+      "title": "Galp vai recorrer de condenação de 150 milhões",
+      "summary": "O Tribunal Fiscal de Maputo condenou a Galp a pagar 150 milhões de euros em impostos sobre mais-valias da venda da sua participação na Área 4 da Bacia do Rovuma. A petrolífera quer recorrer.",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-19T00:19:53+00:00",
+      "lead_source": {
+        "id": "observador",
+        "name": "Observador",
+        "tier": 2,
+        "url": "https://observador.pt/2026/12/19/galp-vai-recorrer-da-condenacao-a-pagar-150-milhoes-em-impostos-sobre-venda-de-ativos-de-gas-em-mocambique/"
+      },
+      "confirming_sources": [
+        {
+          "id": "observador",
+          "name": "Observador",
+          "tier": 2,
+          "url": "https://observador.pt/2026/12/19/galp-vai-recorrer-da-condenacao-a-pagar-150-milhoes-em-impostos-sobre-venda-de-ativos-de-gas-em-mocambique/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "3d1e61b871",
+      "title": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
+      "summary": "Ils sont deux figures incontournables de l’humour africain. Le Nigérien Mamane et l’Ivoirien Michel Gohou se retrouvent le 9 janvier 2027 à Lomé, au Togo, pour la deuxième édition du spectacle « Bonne Année ». Un rendez-vous panafricain qui conjugue humour et solidarité, avec une ambition : améliorer l’accès à l’oxygène médical pour les enfants dans les hôpitaux togolais. Peut-on encore rire de tout en Afrique ? Comment les réseaux sociaux transforment-ils le métier…",
+      "country": "NER",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-18T22:30:20+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "d7dababb60",
       "title": "Fresh talks on future of Chagos Islands set for new year",
       "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
@@ -5694,38 +5700,6 @@
           "name": "Financial Afrik",
           "tier": 2,
           "url": "https://www.financialafrik.com/2026/12/18/trente-ans-de-la-brvm-cap-sur-un-marche-des-capitaux-plus-profond-et-inclusif/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2fe59d8084",
-      "title": "Bissau. Governo interino promete regresso da RTP, RDP e Lusa",
-      "summary": "Primeiro-ministro guineense de transição, Ilídio Vieira Té, garantiu estar a negociar regresso da comunicação social portuguesa, que havia sido expulsa do país pelo anterior governo em agosto de 2025.",
-      "country": "GNB",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-18T19:12:01+00:00",
-      "lead_source": {
-        "id": "observador",
-        "name": "Observador",
-        "tier": 2,
-        "url": "https://observador.pt/2026/12/18/rtp-rdp-e-lusa-vao-regressar-a-guine-bissau-apos-acordo-bilateral-garante-primeiro-ministro-de-transicao/"
-      },
-      "confirming_sources": [
-        {
-          "id": "observador",
-          "name": "Observador",
-          "tier": 2,
-          "url": "https://observador.pt/2026/12/18/rtp-rdp-e-lusa-vao-regressar-a-guine-bissau-apos-acordo-bilateral-garante-primeiro-ministro-de-transicao/"
         }
       ],
       "confirmation_count": 1
@@ -10381,38 +10355,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "9934169f0c",
-      "title": "Uganda Veterinary Association Swears in New Leadership As Minister Pledges Govt Support for the Profession",
-      "summary": "[Independent (Kampala)] Kampala -- The Uganda Veterinary Association (UVA) has sworn in Dr. David Nelson Okello as its new president, with the State Minister for Animal Industry, Lt. Col. (Rtd) Bright Kanyontore Rwamirama presiding over the ceremony and signalling the government's continued engagement with the veterinary profession.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T11:10:44+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170287.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170287.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "f433bdb602",
       "title": "Thousands of Arab nomads expelled by Niger flee to Nigeria",
       "summary": "Niger last month ordered members of its Mahamid Arab minority to leave by the end of the year, accusing them of supporting jihadis, as the country struggles with a surge of violent extremism",
@@ -10632,6 +10574,38 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612170172.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f27a287c51",
+      "title": "MPs Push for Greater Inclusion of Children in Decisions Affecting Their Future",
+      "summary": "[Nile Post] Members of the Uganda Parliamentary Forum for Children have renewed calls for greater inclusion of children in national decision-making, saying their concerns must influence policies and interventions affecting their welfare.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T08:24:42+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170173.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170173.html"
         }
       ],
       "confirmation_count": 1
@@ -11661,70 +11635,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "1642cdadc0",
-      "title": "Kamais, Muigua Set for Kagc 'Golfer of the Year' Showdown",
-      "summary": "[Capital FM] Mombasa -- The race for the 2026 Kenya Amateur Golf Championship (KAGC) overall title will go down to the wire as the NCBA Nyali Open closes the season at Nyali Golf &amp; Country Club from Friday to Sunday.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:16:31+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160308.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160308.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4faf3310ff",
-      "title": "Ssadi, Ronoo and Mr Tee Put Nairobi Dating Culture Into Song On 'Penda Bangi'",
-      "summary": "[Capital FM] Ssadi, Ronoo and Mr Tee have joined forces on 'Penda Bangi', a collaboration that draws on Nairobi dating culture, attraction and the humour people use when talking about relationships.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T10:16:11+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160307.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160307.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "bc043229dc",
       "title": "Club Owners Warn Ichung'wah Alcohol Bill Could Cost Jobs",
       "summary": "[Capital FM] Nairobi -- Club owners in Thika Town have opposed a proposed alcohol control Bill sponsored by National Assembly Majority Leader Kimani Ichung'wah, warning that its restrictions could force businesses to close, threaten thousands of jobs and encourage illicit alcohol trade.",
@@ -11853,6 +11763,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "8e89b5f7c5",
+      "title": "Ruto Mourns Daniel Gachukia, Founder of Riara Group of Schools and University",
+      "summary": "[Capital FM] Nairobi -- President William Ruto has mourned Daniel Gachukia, the founder of Riara Group of Schools and Riara University, following his death.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T09:15:24+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160215.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160215.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "a4abcb36b3",
       "title": "President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
       "summary": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
@@ -11880,6 +11822,38 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160213.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1a25833052",
+      "title": "SGR Fully Booked Ahead of Christmas and New Year Celebrations",
+      "summary": "[Capital FM] Nairobi -- The Standard Gauge Railway (SGR) passenger service from Nairobi to Mombasa is fully booked as Kenyans travel to the Coast for the Christmas and New Year holidays.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T08:59:23+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160208.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160208.html"
         }
       ],
       "confirmation_count": 1
