@@ -1,38 +1,41 @@
 {
-  "generated_at": "2027-01-01T08:13:32.070585+00:00",
+  "generated_at": "2027-01-01T16:42:54.269910+00:00",
   "stats": {
-    "total_signals": 402,
-    "verified_signals": 5,
-    "countries_covered": 24,
+    "total_signals": 411,
+    "verified_signals": 4,
+    "countries_covered": 27,
     "sources_active": 40,
     "per_country": {
+      "GIN": 6,
+      "MOZ": 43,
+      "SEN": 22,
+      "SOM": 9,
+      "GMB": 9,
       "NGA": 74,
-      "GMB": 10,
       "UGA": 32,
-      "ETH": 46,
-      "MOZ": 42,
+      "ETH": 45,
       "CIV": 11,
-      "TZA": 30,
-      "LBR": 3,
+      "TZA": 31,
+      "LBR": 4,
       "GHA": 34,
-      "SEN": 20,
       "KEN": 50,
       "MLI": 5,
       "MWI": 1,
       "RWA": 9,
       "BEN": 7,
-      "TGO": 2,
-      "GIN": 4,
-      "NER": 4,
+      "NER": 3,
+      "SSD": 1,
+      "BFA": 4,
+      "COM": 1,
+      "TGO": 1,
+      "CPV": 3,
       "GNB": 2,
-      "SOM": 8,
-      "SSD": 2,
-      "BFA": 3,
+      "MDG": 1,
       "BDI": 2,
       "ERI": 1
     },
-    "west_signals": 179,
-    "east_signals": 223
+    "west_signals": 185,
+    "east_signals": 226
   },
   "sources": [
     {
@@ -278,6 +281,202 @@
   ],
   "signals": [
     {
+      "id": "efcaa62e0e",
+      "title": "Guinée : Conakry vise un premier eurobond de 5 000 milliards GNF en 2027",
+      "summary": "Le Parlement guinéen a adopté le budget 2027. Une première émission d’euro-obligations de 5 000 milliards GNF (557 millions de dollars) est envisagée.",
+      "country": "GIN",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": true,
+      "sectors": [
+        "DEBT"
+      ],
+      "lang": "fr",
+      "published": "2027-01-01T16:20:15+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2027/01/01/guinee-budget-2027-premier-eurobond-5000-milliards-gnf/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2027/01/01/guinee-budget-2027-premier-eurobond-5000-milliards-gnf/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "617ed7bc95",
+      "title": "Léon XIV dénonce les attaques contre des chrétiens au Mozambique",
+      "summary": "À l’occasion de la Journée mondiale de la paix, célébrée le 1er janvier, le pape Léon XIV a exhorté les autorités mozambicaines à garantir le droit à la vie et à la liberté religieuse, après une attaque contre une communauté chrétienne dans le nord du pays, qui a fait plus de 30 morts.",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T15:35:31+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2027/01/01/leon-xiv-denonce-les-attaques-contre-des-chretiens-au-mozambique/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2027/01/01/leon-xiv-denonce-les-attaques-contre-des-chretiens-au-mozambique/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7089548f8b",
+      "title": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
+      "summary": "Le président du Sénégal veut croire en une année 2027 « moins rude » que la précédente, marquée par des tensions politiques sur la gestion de l'importante dette du pays et sur le déblocage d’un prêt du FMI de 2 milliards de dollars. Avec son obtention « s'éloigne l'incertitude qui pesait depuis 2 ans sur nos finances et à travers elle, sur chacun de vous », a assuré Bassirou Diomaye Faye durant son discours du 31 décembre 2026.",
+      "country": "SEN",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "DEBT"
+      ],
+      "lang": "fr",
+      "published": "2027-01-01T12:07:05+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6f5ffdc656",
+      "title": "Somalie : une finale de football marquée par la mort d’un jeune joueur",
+      "summary": "La finale du championnat national de football somalien s’est déroulée jeudi à Mogadiscio sous haute surveillance. Une rencontre placée sous le signe du deuil, après la mort de Zakariya Ahmed, un jeune joueur dont les circonstances du décès restent contestées par sa famille.",
+      "country": "SOM",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T10:45:06+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2027/01/01/somalie-une-finale-de-football-marquee-par-la-mort-dun-jeune-joueur/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2027/01/01/somalie-une-finale-de-football-marquee-par-la-mort-dun-jeune-joueur/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b5ae135176",
+      "title": "Guinée: pour 2027, un budget en forte hausse",
+      "summary": "Nouvelle année, nouveau budget pour l’État guinéen. Un budget en forte expansion que l’Assemblée nationale a adopté le 30 décembre 2026 : les dépenses prévues augmentent de 28 % par rapport à l’an dernier, pour atteindre 87 000 milliards de francs guinéens en 2027, soit 9 milliards d’euros. Un dynamisme économique porté par la forte croissance des exportations minières, et notamment la mise en production de l’immense mine de fer de Simandou et la hausse de la production…",
+      "country": "GIN",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T10:11:10+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20270101-guin%C3%A9e-pour-2027-un-budget-en-forte-hausse"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20270101-guin%C3%A9e-pour-2027-un-budget-en-forte-hausse"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f79ee8df71",
+      "title": "Gambian conservationists fight illegal trade threatening vultures",
+      "summary": "After years of being a safe haven for the birds, The Gambia is now seeing a growing number of cases of vultures being deliberately poisoned and killed, with their heads often removed. Conservationists are working to stop the practice.",
+      "country": "GMB",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T09:56:30+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/31/gambian-conservationists-fight-illegal-trade-threatening-vultures/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/31/gambian-conservationists-fight-illegal-trade-threatening-vultures/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "4057274280",
       "title": "CBN Extends Data Localisation Deadline for Banks, Fintechs to Sept 2027",
       "summary": "[Daily Trust] The Central Bank of Nigeria (CBN) has extended the deadline for banks and other payment service providers to comply with its payment transaction data localisation policy by nine months, shifting the compliance date from January 1 to September 30, 2027.",
@@ -369,38 +568,6 @@
           "name": "TechCabal",
           "tier": 2,
           "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "5f7cfe1307",
-      "title": "Gambian conservationists are working to protect vultures from rising beheadings",
-      "summary": "After years of being a safe haven for the birds, The Gambia is now seeing a growing number of cases of vultures being deliberately poisoned and killed, with their heads often removed. Conservationists are working to stop the practice.",
-      "country": "GMB",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T14:04:08+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/31/gambian-conservationists-are-working-to-protect-vultures-from-rising-beheadings/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/31/gambian-conservationists-are-working-to-protect-vultures-from-rising-beheadings/"
         }
       ],
       "confirmation_count": 1
@@ -727,6 +894,38 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612310216.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7444804dbb",
+      "title": "Tinubu Hails Final Investment Decision On $2.5bn NNPC-UTM FLNG, Reaffirms Commitment to Gas Development",
+      "summary": "[This Day] Abuja -- President Bola Tinubu has hailed the investment milestone achieved by NNPC Limited and UTM Offshore on the $2.5 billion Floating Liquefied Natural Gas (FLNG) project in Akwa Ibom State.",
+      "country": "NGA",
+      "category": "FINANCING",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T04:51:58+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612310060.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612310060.html"
         }
       ],
       "confirmation_count": 1
@@ -1922,8 +2121,40 @@
       "confirmation_count": 1
     },
     {
-      "id": "7faa62e157",
-      "title": "Fireworks light up sky over Lagas as Nigerians usher in election year",
+      "id": "a3f24fb615",
+      "title": "Somalia holds football final under tight security after death of player",
+      "summary": "Football fans returned to Somalia’s national stadium under tight security on Thursday for the final of a tournament marred by the death of a player. Zakariya Ahmed died during Sunday’s semi-final when violence broke out during stoppage time. Police fired tear gas to disperse the crowd.",
+      "country": "SOM",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T10:42:49+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2027/01/01/somalia-holds-football-final-under-tight-security-after-death-of-player/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2027/01/01/somalia-holds-football-final-under-tight-security-after-death-of-player/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6e59db12c5",
+      "title": "Fireworks light up sky over Lagos as Nigerians usher in election year",
       "summary": "Fireworks lit up the night sky above Lagos on Thursday to see in the New Year. Thousands of people gathered in Tafawa Balewa Square to celebrate the arrival of 2027. The new year is bringing with it a new general election, with the presidential vote taking place on January 16.",
       "country": "NGA",
       "category": "AUTRE",
@@ -1936,7 +2167,7 @@
       "fdi": false,
       "sectors": [],
       "lang": "en",
-      "published": "2027-01-01T07:28:07+00:00",
+      "published": "2027-01-01T09:35:17+00:00",
       "lead_source": {
         "id": "afnews-en",
         "name": "Africanews",
@@ -1949,6 +2180,38 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2027/01/01/fireworks-light-up-sky-over-lagas-as-nigerians-usher-in-election-year/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1ffc34b231",
+      "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
+      "summary": "As celebrations unfolded across Nairobi, the new year offered Kenyans an opportunity to put the difficulties of the past behind them and embrace fresh possibilities, with hopes for personal fulfilment, economic recovery and a more prosperous future.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T09:35:13+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/"
         }
       ],
       "confirmation_count": 1
@@ -2114,70 +2377,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "ab808eff91",
-      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-      "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2027-01-01T07:10:27+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "df8cac7810",
-      "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-      "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2027-01-01T07:08:24+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e05f563ba9",
       "title": "Sénégal: Ousmane Sonko met en cause le frère du président devant les enquêteurs de l'Ofnac",
       "summary": "Au Sénégal, on connaît désormais le nom de celui qui aurait proposé à Ousmane Sonko un versement mensuel de 200 millions de francs CFA, soit environ 300 000 euros, en contrepartie de l'adoption d'une loi, alors qu'il était Premier ministre. Entendu mercredi 30 décembre 2026 par les enquêteurs de l'Office national anticorruption (Ofnac), l'actuel président de l'Assemblée nationale a désigné Mansour Faye, frère du président Bassirou Diomaye Faye, comme son présumé…",
@@ -2205,38 +2404,6 @@
           "name": "RFI Afrique",
           "tier": 1,
           "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-ousmane-sonko-met-en-cause-le-fr%C3%A8re-du-pr%C3%A9sident-devant-les-enqu%C3%AAteurs-de-l-ofnac"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "406fce61c4",
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2027-01-01T01:34:18+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
         }
       ],
       "confirmation_count": 1
@@ -2399,38 +2566,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/31/soudan-lethiopie-conteste-la-position-de-la-ligue-arabe/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "8b81e80ba2",
-      "title": "Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique",
-      "summary": "L'Afrique est particulièrement exposée aux cyberattaques. La dernière notable en date a visé la Banque ouest-africaine de développement (BOAD) basée à Lomé. Or, l’intelligence artificielle est à l’origine de plus de la moitié de ces cyberinfractions qui explosent littéralement sur le continent.",
-      "country": "TGO",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T11:07:11+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261231-afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strat%C3%A9gique"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261231-afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strat%C3%A9gique"
         }
       ],
       "confirmation_count": 1
@@ -2815,6 +2950,38 @@
           "name": "AllAfrica · Tanzanie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612310070.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7bac7bdf82",
+      "title": "Tears As Sole Survivor of Owerri Plane Crash, Benita Ndoms Dies",
+      "summary": "[This Day] The only survivor of the XEJet Embraer ERJ-145 aircraft crash near Sam Mbakwe International Airport, Owerri, Imo State, First Officer Benita Ndoms died yesterday, bringing an end to the hopes of her family and those who had prayed for her recovery.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T04:51:59+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612310062.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612310062.html"
         }
       ],
       "confirmation_count": 1
@@ -3366,38 +3533,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "d83398bfb1",
-      "title": "Guiné-Bissau: O Movimento Revolucionário Pó di Terra saudou investigação sobre Vigário Balanta",
-      "summary": "O Movimento Revolucionário Pó di Terra saudou a “coragem” do Ministério Público na investigação ao assassínio do seu líder, Vigário Balanta.",
-      "country": "GNB",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-30T11:05:14+00:00",
-      "lead_source": {
-        "id": "rfi-pt",
-        "name": "RFI Português",
-        "tier": 1,
-        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261230-guin%C3%A9-bissau-o-movimento-revolucion%C3%A1rio-p%C3%B3-di-terra-saudou-investiga%C3%A7%C3%A3o-sobre-vig%C3%A1rio-balanta"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-pt",
-          "name": "RFI Português",
-          "tier": 1,
-          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261230-guin%C3%A9-bissau-o-movimento-revolucion%C3%A1rio-p%C3%B3-di-terra-saudou-investiga%C3%A7%C3%A3o-sobre-vig%C3%A1rio-balanta"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "01dbe9f406",
       "title": "Tanzania Urged to Unlock Rare Earth Potential",
       "summary": "[Daily News] Tanzania -- TANZANIA has been urged to increase investment in rare earth research and equip local scientists with modern laboratory facilities. This would enable the country to identify and tap into growing global demand for the strategic minerals used in advanced technologies.",
@@ -3489,38 +3624,6 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/mozambique-awards-concession-for-hazardous-cargo-terminal-for-nearly-one-million-tons-year/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "26e84d7793",
-      "title": "XEJet Crash - Sole Survivor Benita Ndoms Dies",
-      "summary": "[Vanguard] ...Keyamo says government made efforts to evacuate her to Abuja",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-30T08:52:38+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612300130.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612300130.html"
         }
       ],
       "confirmation_count": 1
@@ -3715,38 +3818,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/29/an-2027-motsepe-veut-sassurer-que-les-trois-pays-hotes-seront-prets/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "98b35c86e7",
-      "title": "Soudan du Sud : Salva Kiir lance sa campagne présidentielle",
-      "summary": "Au Soudan du Sud, le président Salva Kiir a lancé lundi sa campagne électorale en vue du scrutin du 11 février 2027. Il s’agira des premières élections nationales depuis l’indépendance du pays en 2011.",
-      "country": "SSD",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-29T12:07:33+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/29/soudan-du-sud-salva-kiir-lance-sa-campagne-presidentielle/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/29/soudan-du-sud-salva-kiir-lance-sa-campagne-presidentielle/"
         }
       ],
       "confirmation_count": 1
@@ -4428,6 +4499,70 @@
       "confirmation_count": 1
     },
     {
+      "id": "377ac5beb0",
+      "title": "Comores: les étudiants qui dénoncent la hausse des droits d’inscription votent la reprise des cours",
+      "summary": "Aux Comores, la crise universitaire connaît un nouveau rebondissement. Après deux semaines de grève contre la hausse des droits d’inscription, passés de 40 000 à 75 000 francs comoriens, et des interpellations, les délégués étudiants se sont prononcés le 31 décembre 2026 en faveur d’une reprise des cours le 4 janvier. Décision prise à l’issue de plusieurs heures de négociations avec les autorités, dans les locaux de la gendarmerie nationale. Le mouvement porte également…",
+      "country": "COM",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T10:55:44+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20270101-comores-les-%C3%A9tudiants-qui-d%C3%A9noncent-la-hausse-des-droits-d-inscription-votent-la-reprise-des-cours"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20270101-comores-les-%C3%A9tudiants-qui-d%C3%A9noncent-la-hausse-des-droits-d-inscription-votent-la-reprise-des-cours"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d19a1fdf03",
+      "title": "Trump signs order blocking US money transfers to Somalia",
+      "summary": "Trump announced the proposed restriction on Sunday, alleging that money sent to Somalia was linked to welfare fraud and could end up in the hands of criminals and extremist groups.",
+      "country": "SOM",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ANNOUNCED",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T09:57:58+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/31/trump-signs-order-blocking-us-money-transfers-to-somalia/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/31/trump-signs-order-blocking-us-money-transfers-to-somalia/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "667e544b3d",
       "title": "Togo : feu vert des députés à la réforme de la Commission bancaire de l’UMOA",
       "summary": "Le 22 décembre, les députés togolais ont approuvé en première lecture la ratification de la convention révisée du superviseur bancaire régional.",
@@ -4594,38 +4729,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "deccdef336",
-      "title": "Trump signs order banning money transfers to Somalia from or through the US",
-      "summary": "Trump announced the proposed restriction on Sunday, alleging that money sent to Somalia was linked to welfare fraud and could end up in the hands of criminals and extremist groups.",
-      "country": "SOM",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "ANNOUNCED",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T11:59:09+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "a625e3f24d",
       "title": "Nigeria: Can Tinubu's reforms survive the ballot box? [Business Africa]",
       "summary": "In 2023, President Bola Tinubu scrapped a years-long fuel subsidy and let the Naira float—all in a single directive. On January 16, Nigerians vote in a presidential election that will decide whether those reforms continue, get reversed, or get renegotiated",
@@ -4752,44 +4855,6 @@
         }
       ],
       "confirmation_count": 1
-    },
-    {
-      "id": "53e0532311",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "country": "LBR",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T06:48:52+00:00",
-      "lead_source": {
-        "id": "bbc-afr",
-        "name": "BBC Africa",
-        "tier": 1,
-        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "bbc-afr",
-          "name": "BBC Africa",
-          "tier": 1,
-          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/31/former-liberia-vp-back-in-prison-after-house-arrest-over-drug-charges/"
-        }
-      ],
-      "confirmation_count": 2
     },
     {
       "id": "a6e2592c6b",
@@ -5084,38 +5149,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "24d21493fd",
-      "title": "Kenya : les dromadaires peinent à résister au réchauffement climatique",
-      "summary": "Longtemps considérés comme les derniers remparts face aux sécheresses, les dromadaires subissent à leur tour les effets conjugués de la hausse des températures et de la raréfaction des pâturages.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-28T20:34:29+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/28/kenya-les-dromadaires-peinent-a-resister-au-rechauffement-climatique/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/28/kenya-les-dromadaires-peinent-a-resister-au-rechauffement-climatique/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "1d749abf38",
       "title": "Two Deals, One Day: Maroc Telecom Moves Beyond the Phone Call",
       "summary": "Maroc Telecom is expanding beyond traditional telecommunications through two acquisitions announced on 22 December 2026. One will reshape Benin’s mobile...\nSource",
@@ -5239,6 +5272,38 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612220223.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2d5e255f9e",
+      "title": "IMF Warns Kenya Over Rising Debt and Calls for Tougher Fiscal Reforms",
+      "summary": "[Capital FM] Nairobi -- The International Monetary Fund (IMF) has urged Kenya to reduce its fiscal deficits and strengthen governance, warning that rising public debt and debt service costs are limiting resources available for development and social spending.",
+      "country": "KEN",
+      "category": "MACRO",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-21T04:51:33+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612210081.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612210081.html"
         }
       ],
       "confirmation_count": 1
@@ -5410,6 +5475,518 @@
       "confirmation_count": 1
     },
     {
+      "id": "7248ec8e56",
+      "title": "África entre a despedida de 2026 e os desafios de 2027",
+      "summary": "Semana em que o mundo disse adeus a 2026 e abriu as portas ao novo ano de 2027. Esta semana, que marca o fim do ano, termina com o ataque militar norte-americano contra Cuba. Angola condenou e considerou que a operação constitui uma “flagrante violação” da soberania e da integridade territorial de Cuba. Cabo Verde denuncia uma violação do Direito Internacional. Neste arranque de ano, presidentes e primeiros-ministros multiplicaram os votos e os desejos para um novo ciclo…",
+      "country": "CPV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2027-01-01T15:39:48+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/programas/semana-em-%C3%A1frica/20270101-%C3%A1frica-entre-a-despedida-de-2026-e-os-desafios-de-2027"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/programas/semana-em-%C3%A1frica/20270101-%C3%A1frica-entre-a-despedida-de-2026-e-os-desafios-de-2027"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "3dc848e954",
+      "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
+      "summary": "Après des mois d’incertitude, le Tribunal arbitral du sport a décidé en novembre d’annuler la décision de la Confédération africaine de football et de rendre le titre aux Lions de la Teranga, victorieux sur le terrain en janvier dernier. Au même moment se tenaient les Jeux olympiques de la jeunesse au Sénégal, les tous premiers organisés en Afrique, pour clôturer une année exceptionnelle pour le sport sénégalais.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T15:00:15+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/sports/20270101-r%C3%A9trospective-2026-can-2025-joj-une-ann%C3%A9e-exceptionnelle-pour-le-sport-s%C3%A9n%C3%A9galais"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/sports/20270101-r%C3%A9trospective-2026-can-2025-joj-une-ann%C3%A9e-exceptionnelle-pour-le-sport-s%C3%A9n%C3%A9galais"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "48385fab8d",
+      "title": "1.500 pessoas no primeiro banho do ano em Ílhavo",
+      "summary": "Organizada pela Associação dos Amigos da Praia da Barra (AAPB), a iniciativa decorreu este ano na praia velha, também conhecida como meia-laranja, em alternativa à praia nova, devido ao estado do mar.",
+      "country": "CPV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2027-01-01T13:55:18+00:00",
+      "lead_source": {
+        "id": "observador",
+        "name": "Observador",
+        "tier": 2,
+        "url": "https://observador.pt/2027/01/01/cerca-de-1-500-pessoas-desafiam-frio-no-primeiro-banho-do-ano-na-praia-da-barra-em-ilhavo/"
+      },
+      "confirming_sources": [
+        {
+          "id": "observador",
+          "name": "Observador",
+          "tier": 2,
+          "url": "https://observador.pt/2027/01/01/cerca-de-1-500-pessoas-desafiam-frio-no-primeiro-banho-do-ano-na-praia-da-barra-em-ilhavo/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d8dd8ddc70",
+      "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+      "summary": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T13:54:47+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "36ad111e6a",
+      "title": "PR quer Cabo Verde em “novos patamares” na educação, saúde, transportes e segurança",
+      "summary": "Na tradicional mensagem de ano novo, difundida esta quinta-feira à noite, o Presidente de Cabo Verde apontou que “2026 foi um ano de grandes alegrias e de legítimo orgulho nacional”, apontando a participação dos Tubarões Azuis no Mundial de Futebol e a ascensão de Cabo Verde a país de Desenvolvimento Humano Alto no índice das Nações Unidas. Para 2027, o chefe de Estado defendeu a elevação de Cabo Verde a “novos patamares” na educação, na saúde, nos transportes e na…",
+      "country": "CPV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2027-01-01T13:34:06+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20270101-pr-quer-cabo-verde-em-novos-patamares-na-educa%C3%A7%C3%A3o-sa%C3%BAde-transportes-e-seguran%C3%A7a"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20270101-pr-quer-cabo-verde-em-novos-patamares-na-educa%C3%A7%C3%A3o-sa%C3%BAde-transportes-e-seguran%C3%A7a"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "938d9fb12c",
+      "title": "Nigeria : GCR abaisse de quatre crans la note de Housing Solution Fund",
+      "summary": "GCR Ratings a abaissé la note nationale du fonds immobilier nigérian Housing Solution Fund de BBB(NG)(f) à BB−(NG)(f), avec une perspective stable.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T13:26:39+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2027/01/01/nigeria-gcr-abaisse-note-housing-solution-fund-bb-moins/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2027/01/01/nigeria-gcr-abaisse-note-housing-solution-fund-bb-moins/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5ed5c215a9",
+      "title": "Au Niger, les Arabes mahamids obtiennent un sursis avant leur expulsion",
+      "summary": "Face à l’exode massif de dizaines de milliers d’Arabes mahamids vers le Nigeria et le Tchad, les autorités nigériennes ont accepté de repousser",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T13:03:25+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2027/01/01/au-niger-les-arabes-mahamids-obtiennent-un-sursis-avant-leur-expulsion/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2027/01/01/au-niger-les-arabes-mahamids-obtiennent-un-sursis-avant-leur-expulsion/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "ab01e02a28",
+      "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
+      "summary": "À Zanzibar, en Tanzanie, un nouveau pont de 2,2 km construit par des entreprises chinoises est inauguré lundi 4 janvier. Il permet aux habitants de l’île d’Uzi de rejoindre l’île principale, quelle que soit la marée. Du Mozambique au Sénégal, la Chine a multiplié les constructions, faisant des ponts une vitrine de sa présence sur le continent africain. Il s’agit d’une vraie diplomatie des ponts pour Pékin.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T12:48:32+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a534311d70",
+      "title": "Guiné-Bissau: Presidente de transição deu posse ao novo Governo e prometeu \"muito rigor\"",
+      "summary": "O Presidente de transição da Guiné-Bissau, o general Horta Inta-a, deu posse, na quinta-feira, ao novo Governo. O general avisou que 2027 será um ano de \"muito rigor\" e que este é um Governo de militares.",
+      "country": "GNB",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2027-01-01T12:04:09+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20270101-guin%C3%A9-bissau-presidente-de-transi%C3%A7%C3%A3o-deu-posse-ao-novo-governo-e-prometeu-muito-rigor"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20270101-guin%C3%A9-bissau-presidente-de-transi%C3%A7%C3%A3o-deu-posse-ao-novo-governo-e-prometeu-muito-rigor"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5ccbd5a880",
+      "title": "Ethiopia’s elusive quest for regional hegemony",
+      "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T11:59:41+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f81b23557a",
+      "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+      "summary": "",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T11:18:55+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7b0867d54d",
+      "title": "Nairobi célèbre 2027 avec une programmation festive et lumineuse",
+      "summary": "Feux d’artifice, ballets de drones, concerts et veillées gospel ont rythmé le réveillon dans la capitale kényane. Les habitants ont accueilli la nouvelle année dans une atmosphère festive, malgré les difficultés économiques et les épreuves personnelles traversées en 2026.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T10:17:58+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2027/01/01/nairobi-accueille-2027-avec-une-programmation-festive-et-lumineuse/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2027/01/01/nairobi-accueille-2027-avec-une-programmation-festive-et-lumineuse/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "3903108772",
+      "title": "Liberia's former vice-president Jewel Howard-Taylor returned to prison",
+      "summary": "Liberia's former vice president Jewel Howard-Taylor returned to prison on Wednesday, following several months of house arrest. In August, she was charged with alleged involvement in an international drug trafficking network.",
+      "country": "LBR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T09:54:52+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/31/liberias-former-vice-president-jewel-howard-taylor-returned-to-prison/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/31/liberias-former-vice-president-jewel-howard-taylor-returned-to-prison/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d79d8c6fde",
+      "title": "Burkina Faso activists express solidarity with Cuba following US military strikes",
+      "summary": "Members of the Thomas Sankara Centre called for respect of the island nation's sovereignty following US airstrikes in Havana on Monday.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2027-01-01T09:53:27+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/31/burkina-faso-activists-express-solidarity-with-cuba-following-us-military-strikes/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/31/burkina-faso-activists-express-solidarity-with-cuba-following-us-military-strikes/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "983d5ca94c",
+      "title": "Madagascar: le chef de l’État promet de ne «pas flancher» contre la corruption et évoque la suite de la transition",
+      "summary": "Durant son adresse à la Nation du 31 décembre 2026, le colonel Michaël Randrianirina, qui a pris le pouvoir à Madagascar suite au renversement d’Andry Rajoelina, a évoqué le calendrier de sortie de la transition en 2027. Le président de la Refondation a également affiché sa détermination à lutter contre la corruption, un des thèmes qui avait largement mobilisé la société civile et la jeunesse durant le mouvement de contestation d’octobre 2025.",
+      "country": "MDG",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T09:39:18+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20270101-madagascar-le-chef-de-l-%C3%A9tat-promet-de-ne-pas-flancher-contre-la-corruption-et-%C3%A9voque-la-suite-de-la-transition"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20270101-madagascar-le-chef-de-l-%C3%A9tat-promet-de-ne-pas-flancher-contre-la-corruption-et-%C3%A9voque-la-suite-de-la-transition"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "0b35e48863",
+      "title": "Paulo Oliveira, único representante moçambicano no Rali Dakar",
+      "summary": "A colaboração entre Portugal e Marrocos não será apenas para o Mundial de futebol de 2030, em que vão co-organizar a prova com a Espanha. Em 2027, temos já uma parceria desportiva com o Rali Dakar.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2027-01-01T09:13:55+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/programas/desporto/20270101-paulo-oliveira-%C3%BAnico-representante-mo%C3%A7ambicano-no-rali-dakar"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/programas/desporto/20270101-paulo-oliveira-%C3%BAnico-representante-mo%C3%A7ambicano-no-rali-dakar"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "dacb73f7cf",
       "title": "Paiement numérique : quand l’Inde exporte son modèle en Afrique",
       "summary": "Du Ghana à la Namibie en passant par Maurice, l’Inde déploie son modèle de paiement instantané, en collaboration avec les banques centrales. Mais la gratuité des transactions a un coût et le recours à un fournisseur étranger contraint à s’engager à long terme.",
@@ -5437,6 +6014,70 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1870943/economie-entreprises/paiement-numerique-quand-linde-exporte-son-modele-en-afrique/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "43977354e5",
+      "title": "Burkina Faso : Boukari Savadogo prend les commandes de SUNU Assurances Vie",
+      "summary": "Boukari Savadogo succède le 1er janvier 2027 à Jean-François Kambou à la direction générale de SUNU Assurances Vie Burkina Faso, dont le bénéfice net 2025 a reculé de 37,6 %.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T08:25:42+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2027/01/01/burkina-faso-boukari-savadogo-directeur-general-sunu-assurances-vie/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2027/01/01/burkina-faso-boukari-savadogo-directeur-general-sunu-assurances-vie/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "89ec4ca3ae",
+      "title": "Nigeria : Lagos célèbre 2027, avec la présidentielle en ligne de mire",
+      "summary": "Des feux d’artifice ont illuminé le ciel de Lagos dans la nuit du 31 décembre au 1er janvier, marquant l’entrée du Nigeria dans l’année 2027. Une foule nombreuse s’est rassemblée sur la place Tafawa Balewa pour assister aux festivités et célébrer le passage à la nouvelle année.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2027-01-01T07:30:36+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2027/01/01/nigeria-lagos-celebre-2027-avec-la-presidentielle-en-ligne-de-mire/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2027/01/01/nigeria-lagos-celebre-2027-avec-la-presidentielle-en-ligne-de-mire/"
         }
       ],
       "confirmation_count": 1
@@ -5860,74 +6501,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "0c538cc0e9",
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-      "country": "KEN",
-      "category": "FINANCING",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "GRANT"
-      ],
-      "lang": "en",
-      "published": "2027-01-01T00:32:37+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c5f28ca066",
-      "title": "Afrique : les présidents au défi du pouvoir d’achat en 2027",
-      "summary": "De Dakar à Pretoria, en passant par Abidjan, Conakry, Libreville et N’Djamena, les discours de Nouvel An assignent à 2027 des priorités économiques très concrètes.",
-      "country": "SEN",
-      "category": "FINANCING",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "DEBT"
-      ],
-      "lang": "fr",
-      "published": "2026-12-31T22:18:00+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/31/afrique-discours-nouvel-an-2027-presidents-pouvoir-achat-dette-investissements/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/31/afrique-discours-nouvel-an-2027-presidents-pouvoir-achat-dette-investissements/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "7cf8b8910f",
       "title": "L’ex-vice-présidente du Liberia de retour en prison",
       "summary": "Jewel Howard-Taylor avait été inculpée en août pour son implication présumée dans un réseau international de trafic de drogue.",
@@ -6088,38 +6661,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "e05e8e75d0",
-      "title": "People in Burkina Faso express solidarity with citizens of Cuba",
-      "summary": "Members of the Thomas Sankara Centre called for respect of the island nation's sovereignty following US airstrikes in Havana on Monday.",
-      "country": "BFA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T16:12:46+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/31/people-in-burkina-faso-express-solidarity-with-citizens-of-cuba/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/31/people-in-burkina-faso-express-solidarity-with-citizens-of-cuba/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "04574557af",
       "title": "Burkina Faso : mobilisation pour défendre la souveraineté de Cuba",
       "summary": "Réunis devant le Mémorial Thomas Sankara le 30 décembre 2026, des membres du Centre Thomas Sankara et d’anciens étudiants burkinabè formés à Cuba ont condamné les frappes militaires américaines du 28 décembre. Ils réclament la levée du blocus et le respect de la souveraineté cubaine.",
@@ -6211,38 +6752,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/31/gambie-les-vautours-a-capuchon-en-danger-critique-dextinction/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c74b9c2b9f",
-      "title": "Botswana : Continental Reinsurance fait son entrée en Bourse avec un flottant de 5,99 %",
-      "summary": "Continental Reinsurance cote ses actions le 31 décembre sur la BSE. Flottant de 5,99 %, dérogation et projet de cotation au Nigeria.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T13:52:08+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/31/botswana-continental-reinsurance-entree-bourse-flottant-599/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/31/botswana-continental-reinsurance-entree-bourse-flottant-599/"
         }
       ],
       "confirmation_count": 1
@@ -6668,38 +7177,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "55d82ae0e9",
-      "title": "Gambie: des avocats contestant l'éligibilité du président de la Cour suprême menacent de boycotter les tribunaux",
-      "summary": "En Gambie, l’ordre des avocats menace de suspendre ses activités dans l'ensemble des tribunaux du pays à partir du 11 janvier. À l'origine de cette menace : le blocage, selon lui, d'un recours constitutionnel contestant l'éligibilité du président de la Cour suprême, nommé en juillet par le chef de l’État. Le Barreau gambien dénonce notamment l'absence d'audience, près de cinq mois après le dépôt de sa plainte devant la Cour suprême.",
-      "country": "GMB",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T11:02:42+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261231-gambie-des-avocats-contestant-l-%C3%A9ligibilit%C3%A9-du-pr%C3%A9sident-de-la-cour-supr%C3%AAme-menacent-de-boycotter-les-tribunaux"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261231-gambie-des-avocats-contestant-l-%C3%A9ligibilit%C3%A9-du-pr%C3%A9sident-de-la-cour-supr%C3%AAme-menacent-de-boycotter-les-tribunaux"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "13ddc7ad62",
       "title": "Ghana: 5 political battles that will define the race for power in 2028",
       "summary": "With Mahama halfway through his final term, battles over his succession, electoral tickets and constitutional powers could reshape one of West Africa’s leading democracies.",
@@ -6793,38 +7270,6 @@
           "name": "RFI Português",
           "tier": 1,
           "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261231-guin%C3%A9-bissau-remodela-governo-de-transi%C3%A7%C3%A3o-e-alarga-representa%C3%A7%C3%A3o-pol%C3%ADtica"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c6cb554ff9",
-      "title": "NPFL 2026/27 - Five Major Talking Points From Dramatic First Half of the Season",
-      "summary": "[Premium Times] After 19 matchdays, Kano Pillars have taken control of the summit, while Rivers United and defending champions Enugu Rangers remain within touching distance. At the other end, nine-time champions Enyimba are in deep trouble, with Inter Lagos occupying the bottom position",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T09:24:53+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612310254.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612310254.html"
         }
       ],
       "confirmation_count": 1
@@ -7054,38 +7499,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "84f2839365",
-      "title": "Quatre mois de détention de Moussa Kaka au Niger: «Que le début de 2027 soit le moment de sa libération»",
-      "summary": "Le 31 août 2026, Moussa Kaka quittait les locaux de son média à Niamey pour regagner son domicile. Mais il n'y est jamais arrivé. Début octobre, après plusieurs semaines de silence, le ministre nigérien de la Justice avait affirmé à Reporters sans frontières (RSF) que le journaliste, que vous avez entendu raconter l'actualité nigérienne pendant des années sur notre antenne, était détenu et en vie. Quatre mois plus tard, notre confrère est toujours en détention et la…",
-      "country": "NER",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T08:04:02+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261231-quatre-mois-de-d%C3%A9tention-de-moussa-kaka-au-niger-que-le-d%C3%A9but-de-2027-soit-le-moment-de-sa-lib%C3%A9ration"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261231-quatre-mois-de-d%C3%A9tention-de-moussa-kaka-au-niger-que-le-d%C3%A9but-de-2027-soit-le-moment-de-sa-lib%C3%A9ration"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "6ea1c8d9fe",
       "title": "Education Is Not a Scam, Minister Enikanolaiye Tells Okun Youths",
       "summary": "[Daily Trust] The Minister of State for Foreign Affairs, Ambassador Sola Enikanolaiye, has urged younger generations to embrace education and academic excellence for a better future.",
@@ -7305,6 +7718,38 @@
           "name": "The Africa Report",
           "tier": 2,
           "url": "https://www.theafricareport.com/440801/when-it-comes-to-flooding-let-africas-streets-be-the-solution/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "53e0532311",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "country": "LBR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T06:48:52+00:00",
+      "lead_source": {
+        "id": "bbc-afr",
+        "name": "BBC Africa",
+        "tier": 1,
+        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "bbc-afr",
+          "name": "BBC Africa",
+          "tier": 1,
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "confirmation_count": 1
@@ -7950,6 +8395,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "6d84ca62fb",
+      "title": "Greed for Power, Selfishness Fuelling Electoral Violence, No Alternative to Peaceful Polls - Tinubu",
+      "summary": "[This Day] President Bola Tinubu yesterday blamed greed for power, selfishness and lack of understanding among political actors for electoral violence, insisting that peaceful elections were fundamental to democracy, national stability and economic prosperity.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T04:51:58+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612310059.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612310059.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "6b93bed429",
       "title": "Uganda Caps Cash Withdrawals From January 2027",
       "summary": "Uganda’s banking customers will face new limits on how much physical cash they can withdraw over the counter from January...\nSource",
@@ -8585,38 +9062,6 @@
           "name": "Financial Times · Africa",
           "tier": 1,
           "url": "https://www.ft.com/content/38139f5c-8520-4792-972b-06fc17c04632"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "e47eb79451",
-      "title": "Peter Obi Speaks On Controversial Fidelity Bank Letter, but Questions Remain",
-      "summary": "[Premium Times] Peter Obi addresses questions about a Fidelity Bank account linked to his asset declaration, but the bank's earlier response to the EFCC and PREMIUM TIMES findings leave key questions unanswered.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-30T11:01:19+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612300195.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612300195.html"
         }
       ],
       "confirmation_count": 1
@@ -9582,38 +10027,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "bbfddc75d3",
-      "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-      "summary": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-29T10:17:56+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e8c1a5d938",
       "title": "En Guinée, le procès pour corruption de Cellou Dalein Diallo renvoyé",
       "summary": "Le procès pour corruption de l’ancien Premier ministre dans l’affaire Air Guinée a été renvoyé au 3 mars 2027. La justice guinéenne entend juger l’opposant malgré son absence.",
@@ -9705,70 +10118,6 @@
           "name": "CIO Africa",
           "tier": 2,
           "url": "https://cioafrica.co/mtns-540m-spectrum-acquisition-changes-nigerias-5g-equation/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "e062219c30",
-      "title": "Éthiopie, Soudan, RDC : une année de guerre, de résilience et d’espoir",
-      "summary": "À travers des reportages, des témoignages et les éclairages de ses correspondants sur le terrain, Africanews revient sur une année de conflits et de défis humanitaires. Retrouvez la deuxième partie de notre édition spéciale de fin d’année",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-29T07:04:36+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/29/ethiopie-soudan-rdc-une-annee-de-guerre-de-resilience-et-despoir/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/29/ethiopie-soudan-rdc-une-annee-de-guerre-de-resilience-et-despoir/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "1a40b4c0cb",
-      "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
-      "summary": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
-      "country": "ETH",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-29T07:03:34+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/"
         }
       ],
       "confirmation_count": 1
@@ -10185,38 +10534,6 @@
           "name": "AllAfrica · Éthiopie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612290049.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "8be4d33d32",
-      "title": "Somalie : colère face au projet de gel des transferts depuis les USA",
-      "summary": "La volonté de Donald Trump d’interdire les transferts de fonds depuis les États-Unis vers la Somalie provoque de vives réactions dans le pays. À Mogadiscio, habitants et responsables humanitaires redoutent de lourdes conséquences pour les familles dépendantes de la diaspora.",
-      "country": "SOM",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-28T21:37:51+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/28/somalie-colere-face-au-projet-de-gel-des-transferts-depuis-les-usa/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/28/somalie-colere-face-au-projet-de-gel-des-transferts-depuis-les-usa/"
         }
       ],
       "confirmation_count": 1
@@ -12687,38 +13004,6 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612170384.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "28307cd62c",
-      "title": "No, Image Does Not Show Kenyan MP Ndindi Nyoro's 1992 Class One Report Card",
-      "summary": "[Africa Check] IN SHORT: An image circulating on Facebook claims to show Kenyan MP Ndindi Nyoro's 1992 primary school report card. But the marks do not add up, and it is most likely AI-generated.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T10:02:04+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170245.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170245.html"
         }
       ],
       "confirmation_count": 1
