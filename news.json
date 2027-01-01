@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-31T18:42:46.277530+00:00",
+  "generated_at": "2027-01-01T00:30:27.989912+00:00",
   "stats": {
-    "total_signals": 400,
+    "total_signals": 401,
     "verified_signals": 5,
     "countries_covered": 24,
     "sources_active": 40,
     "per_country": {
+      "NGA": 70,
       "GMB": 10,
       "UGA": 33,
-      "NGA": 72,
-      "ETH": 44,
-      "GHA": 34,
-      "MOZ": 44,
-      "CIV": 10,
+      "ETH": 46,
+      "MOZ": 43,
+      "CIV": 11,
       "TZA": 30,
-      "LBR": 2,
-      "SEN": 20,
+      "LBR": 3,
+      "GHA": 33,
+      "SEN": 21,
       "KEN": 51,
       "MLI": 5,
       "MWI": 1,
       "RWA": 7,
       "BEN": 8,
-      "TGO": 1,
-      "GIN": 5,
+      "TGO": 2,
+      "GIN": 4,
       "NER": 4,
       "GNB": 2,
       "SOM": 8,
@@ -32,7 +32,7 @@
       "ERI": 1
     },
     "west_signals": 176,
-    "east_signals": 224
+    "east_signals": 225
   },
   "sources": [
     {
@@ -278,6 +278,38 @@
   ],
   "signals": [
     {
+      "id": "60a02fce00",
+      "title": "CBN gives banks till September 2027 to move transaction data home",
+      "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to host the data, the extension gives financial institutions more time to finalise contracts, test systems, and complete migrations without disrupting live payments.",
+      "country": "NGA",
+      "category": "MACRO",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T22:43:32+00:00",
+      "lead_source": {
+        "id": "techcabal",
+        "name": "TechCabal",
+        "tier": 2,
+        "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/"
+      },
+      "confirming_sources": [
+        {
+          "id": "techcabal",
+          "name": "TechCabal",
+          "tier": 2,
+          "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "5f7cfe1307",
       "title": "Gambian conservationists are working to protect vultures from rising beheadings",
       "summary": "After years of being a safe haven for the birds, The Gambia is now seeing a growing number of cases of vultures being deliberately poisoned and killed, with their heads often removed. Conservationists are working to stop the practice.",
@@ -410,38 +442,6 @@
         }
       ],
       "confirmation_count": 2
-    },
-    {
-      "id": "c9bc953775",
-      "title": "Ghana : les actifs bancaires franchissent 512 milliards de cedis",
-      "summary": "Le troisième bulletin des investisseurs de la Banque du Ghana fait état d’actifs de 512,9 milliards de cedis et d’un ratio de créances douteuses de 13,1 %.",
-      "country": "GHA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T10:45:22+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/31/ghana-actifs-bancaires-512-milliards-cedis-creances-douteuses-octobre-2026/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/31/ghana-actifs-bancaires-512-milliards-cedis-creances-douteuses-octobre-2026/"
-        }
-      ],
-      "confirmation_count": 1
     },
     {
       "id": "a606d8cdab",
@@ -828,38 +828,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "0c6bc0e7a9",
-      "title": "Nigeria's President Tinubu Proposes $50b Budget for 2027",
-      "summary": "[Daba Finance] Nigeria has proposed a ₦69.38 trillion ($50.1 billion) federal budget for 2027, with spending focused on infrastructure, security and economic development. President Bola Tinubu presented the proposal to the National Assembly on December 29, 2026.",
-      "country": "NGA",
-      "category": "MACRO",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-30T23:13:27+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612300411.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612300411.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "ecca218512",
       "title": "The Impact of Malaria On Early Human Populations",
       "summary": "[Daily News] Africa -- Malaria continues to be a major global health threat. It has been responsible for around 2.3 billion cases and four million deaths since the year 2000.",
@@ -1239,38 +1207,6 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612290075.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f04f5d6ae7",
-      "title": "Nord du Mozambique : au moins 42 morts dans de nouvelles attaques",
-      "summary": "Au moins huit personnes, dont quatre membres des forces de sécurité, ont été tuées le jour de Noël lors d’une attaque armée contre un marché de Cabo Delgado. Cette nouvelle flambée de violences intervient quelques jours après un assaut meurtrier dans la province voisine de Niassa, faisant 34 morts.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-28T17:39:39+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/28/nord-du-mozambique-au-moins-42-morts-dans-de-nouvelles-attaques/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/28/nord-du-mozambique-au-moins-42-morts-dans-de-nouvelles-attaques/"
         }
       ],
       "confirmation_count": 1
@@ -1792,6 +1728,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "d9eafc9f74",
+      "title": "Anthrax-Infected Hippo Meat Kills 5, Infects Dozens",
+      "summary": "[DW] At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T06:06:12+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170138.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170138.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "004ee64074",
       "title": "Senegal Youth Olympics Workers Issue Deadline Over Unpaid Salaries",
       "summary": "[RFI] Hundreds of Senegal Youth Olympic Games workers were on Wednesday still waiting for their November salaries, after giving the organisers of Africa's first Olympic event 48 hours to pay them.",
@@ -1981,6 +1949,38 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040609.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5f06419dda",
+      "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+      "summary": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-31T21:46:37+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e"
         }
       ],
       "confirmation_count": 1
@@ -2207,38 +2207,6 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612310239.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "3f49e8ef29",
-      "title": "UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules",
-      "summary": "A Nigerian court has ruled that United Bank for Africa (UBA) acted unlawfully and discriminatorily by requiring blind and visually impaired customers to sign an indemnity before receiving an ATM card. Awarding ₦5 million ($3,581.66) in damages to claimant Theophilus Michael Odaudu, the FCT High Court held that the policy violates Nigeria’s Disability Act 2018 and issued a perpetual injunction barring the bank from imposing extra conditions solely because of a customer’s…",
-      "country": "NGA",
-      "category": "FINANCING",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T09:00:28+00:00",
-      "lead_source": {
-        "id": "techcabal",
-        "name": "TechCabal",
-        "tier": 2,
-        "url": "https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/"
-      },
-      "confirming_sources": [
-        {
-          "id": "techcabal",
-          "name": "TechCabal",
-          "tier": 2,
-          "url": "https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/"
         }
       ],
       "confirmation_count": 1
@@ -4076,38 +4044,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "bb052821f0",
-      "title": "Anthrax Outbreak - Five Die, Over 150 Develop Symptoms After Eating Hippo Meat in Kenya",
-      "summary": "[Premium Times] Local authorities said more than 150 people had developed symptoms, while another 1,456 people were considered at risk of infection",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T07:21:52+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170158.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170158.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "283ceb2408",
       "title": "Dr Maxime Houinato - 'Transforming Social Norms to Better Protect Women and Girls'",
       "summary": "[allAfrica] On the occasion of the launch of the SAFE programme, Dr Maxime Houinato, UN Women Regional Director for West and Central Africa, discusses the challenges of ending violence against women and girls in an interview with AllAfrica. From changing social norms and engaging young people to holding institutions and economic actors accountable, he outlines the programme's ambitions and what it will take to achieve lasting change.",
@@ -4327,6 +4263,38 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612030025.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "667e544b3d",
+      "title": "Togo : feu vert des députés à la réforme de la Commission bancaire de l’UMOA",
+      "summary": "Le 22 décembre, les députés togolais ont approuvé en première lecture la ratification de la convention révisée du superviseur bancaire régional.",
+      "country": "TGO",
+      "category": "MACRO",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-31T19:32:03+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/31/togo-ratification-convention-commission-bancaire-umoa/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/31/togo-ratification-convention-commission-bancaire-umoa/"
         }
       ],
       "confirmation_count": 1
@@ -4711,6 +4679,12 @@
           "url": "https://allafrica.com/stories/202612310170.html"
         },
         {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612300102.html"
+        },
+        {
           "id": "aa-sen",
           "name": "AllAfrica · Sénégal",
           "tier": 2,
@@ -4723,7 +4697,7 @@
           "url": "https://allafrica.com/stories/202612210176.html"
         }
       ],
-      "confirmation_count": 6
+      "confirmation_count": 7
     },
     {
       "id": "968ae0e2b7",
@@ -5270,6 +5244,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "2d5e255f9e",
+      "title": "IMF Warns Kenya Over Rising Debt and Calls for Tougher Fiscal Reforms",
+      "summary": "[Capital FM] Nairobi -- The International Monetary Fund (IMF) has urged Kenya to reduce its fiscal deficits and strengthen governance, warning that rising public debt and debt service costs are limiting resources available for development and social spending.",
+      "country": "KEN",
+      "category": "MACRO",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-21T04:51:33+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612210081.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612210081.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "24abde9449",
       "title": "Internet Shutdowns Threaten Africa's Digital Economy, Pin Warns",
       "summary": "[Capital FM] Nairobi -- Paradigm Initiative (PIN) has warned that internet shutdowns, weak enforcement of data protection laws and restrictions on online expression could slow the growth of Africa's digital economy.",
@@ -5463,6 +5469,168 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611300246.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c5f28ca066",
+      "title": "Afrique : les présidents au défi du pouvoir d’achat en 2027",
+      "summary": "De Dakar à Pretoria, en passant par Abidjan, Conakry, Libreville et N’Djamena, les discours de Nouvel An assignent à 2027 des priorités économiques très concrètes.",
+      "country": "SEN",
+      "category": "FINANCING",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "DEBT"
+      ],
+      "lang": "fr",
+      "published": "2026-12-31T22:18:00+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/31/afrique-discours-nouvel-an-2027-presidents-pouvoir-achat-dette-investissements/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/31/afrique-discours-nouvel-an-2027-presidents-pouvoir-achat-dette-investissements/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "129d4e5549",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T19:24:50+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7cf8b8910f",
+      "title": "L’ex-vice-présidente du Liberia de retour en prison",
+      "summary": "Jewel Howard-Taylor avait été inculpée en août pour son implication présumée dans un réseau international de trafic de drogue.",
+      "country": "LBR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-31T19:05:31+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/31/lex-vice-presidente-du-liberia-de-retour-en-prison/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/31/lex-vice-presidente-du-liberia-de-retour-en-prison/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "152f08a13b",
+      "title": "NSIA : Juste Amour Moumbangou à Libreville, Assane Diaw à Abidjan",
+      "summary": "Les deux cadres du groupe NSIA prendront leurs nouvelles fonctions respectivement le 1er et le 4 janvier 2027, dans le cadre d’une réorganisation des filiales d’assurance.",
+      "country": "CIV",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-31T18:57:12+00:00",
+      "lead_source": {
+        "id": "financ-afr",
+        "name": "Financial Afrik",
+        "tier": 2,
+        "url": "https://www.financialafrik.com/2026/12/31/nsia-juste-amour-moumbangou-assane-diaw-gabon-cote-divoire-2027/"
+      },
+      "confirming_sources": [
+        {
+          "id": "financ-afr",
+          "name": "Financial Afrik",
+          "tier": 2,
+          "url": "https://www.financialafrik.com/2026/12/31/nsia-juste-amour-moumbangou-assane-diaw-gabon-cote-divoire-2027/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a051109cea",
+      "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "summary": "🇸🇩 Les tensions montent entre le Soudan et l’Éthiopie. Khartoum accuse Addis-Abeba de faciliter les incursions des paramilitaires des Forces de soutien rapide sur son territoire. Une escalade qui fait craindre une extension régionale du conflit.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-31T18:47:59+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
         }
       ],
       "confirmation_count": 1
@@ -5687,38 +5855,6 @@
           "name": "Financial Afrik",
           "tier": 2,
           "url": "https://www.financialafrik.com/2026/12/31/botswana-continental-reinsurance-entree-bourse-flottant-599/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ec8d61208b",
-      "title": "Guinée-Bissau : Horta N’Tam remanie son gouvernement, Ilídio Vieira Té maintenu",
-      "summary": "Le décret du 30 décembre renouvelle quatorze ministres de la transition bissau-guinéenne. Les portefeuilles économiques sont réorganisés.",
-      "country": "GIN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T13:50:15+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/31/guinee-bissau-horta-ntam-remaniement-14-ministres-ilidio-vieira-te/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/31/guinee-bissau-horta-ntam-remaniement-14-ministres-ilidio-vieira-te/"
         }
       ],
       "confirmation_count": 1
@@ -6203,38 +6339,6 @@
           "name": "The Africa Report",
           "tier": 2,
           "url": "https://www.theafricareport.com/440890/ghana-5-political-battles-that-will-define-the-race-for-power-in-2028/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f19e419b46",
-      "title": "Sénégal : la croissance révisée à 7,4 % en 2025, dopée par le pétrole et le gaz",
-      "summary": "L’ANSD révise la croissance du Sénégal à 7,4 % en 2025, dont environ 4 points apportés par les hydrocarbures, contre 3,7 % hors hydrocarbures.",
-      "country": "SEN",
-      "category": "MACRO",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": true,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-31T10:43:08+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/31/senegal-croissance-pib-2025-74-hydrocarbures-ansd/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/31/senegal-croissance-pib-2025-74-hydrocarbures-ansd/"
         }
       ],
       "confirmation_count": 1
@@ -6754,70 +6858,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "fa8cc1121d",
-      "title": "2027 Hajj - NAHCON Rejects Favouritism Claims, Explains Bank Guarantee Reduction",
-      "summary": "[Premium Times] On Saudi Arabian service providers, NAHCON denied imposing or favouring any particular company, explaining that private tour operators were expressly permitted to select their preferred service providers independently.",
-      "country": "NGA",
-      "category": "FINANCING",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T07:55:27+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612310229.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612310229.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "22028a52d0",
-      "title": "The Mahmid Arab - Nigeria's Test of Border Security and State Responsibility",
-      "summary": "[Premium Times] The arrival of members of the Mahmid Arab community in Yobe State presents precisely this challenge.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-31T07:55:25+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612310228.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612310228.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "53e411520c",
       "title": "Three Arrested Over Murder of 14-Year-Old After Christmas Disco in Zombo",
       "summary": "[Nile Post] Police in Zombo District have arrested three suspects in connection with the rape and murder of a 14-year-old girl whose body was found in a bush in Zale Centre Village, Zeu Sub-county, on Boxing Day.",
@@ -7005,6 +7045,38 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612310166.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "4eefa2ba82",
+      "title": "We'll Resolve Uzodimma, Okorocha Rift - Shittima",
+      "summary": "[Vanguard] The Vice President of Nigeria, Kashim Shettima, has said that the political rivalry between Governor Hope Uzodimma and his predecessor, Rochas Okorocha, will soon be resolved.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-31T05:36:11+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612310157.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612310157.html"
         }
       ],
       "confirmation_count": 1
@@ -7810,38 +7882,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "4b0fe4448b",
-      "title": "Dangote Refinery to Pay &#x20A6;16 Per Share Interim Dividend January 29",
-      "summary": "[Daba Finance] Dangote Petroleum Refinery &amp; Petrochemicals has proposed an interim dividend of ₦16 per ordinary share for the period ended September 30, 2026, following its listing on the Nigerian Exchange (NGX).",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-30T23:13:26+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612300409.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612300409.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "d94a59eb93",
       "title": "Retail Gold Plan Links Household Savings, Mineral Value",
       "summary": "[Daily News] Geita -- For decades, Tanzania's gold has largely followed a single commercial path: Extracted from the ground, refined or exported in bulk, and traded far beyond the reach of ordinary citizens.",
@@ -8445,6 +8485,38 @@
           "name": "Financial Times · Africa",
           "tier": 1,
           "url": "https://www.ft.com/content/38139f5c-8520-4792-972b-06fc17c04632"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e47eb79451",
+      "title": "Peter Obi Speaks On Controversial Fidelity Bank Letter, but Questions Remain",
+      "summary": "[Premium Times] Peter Obi addresses questions about a Fidelity Bank account linked to his asset declaration, but the bank's earlier response to the EFCC and PREMIUM TIMES findings leave key questions unanswered.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-30T11:01:19+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612300195.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612300195.html"
         }
       ],
       "confirmation_count": 1
@@ -12584,38 +12656,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "28307cd62c",
-      "title": "No, Image Does Not Show Kenyan MP Ndindi Nyoro's 1992 Class One Report Card",
-      "summary": "[Africa Check] IN SHORT: An image circulating on Facebook claims to show Kenyan MP Ndindi Nyoro's 1992 primary school report card. But the marks do not add up, and it is most likely AI-generated.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-17T10:02:04+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170245.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170245.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "71161df286",
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
       "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
@@ -12648,9 +12688,9 @@
       "confirmation_count": 1
     },
     {
-      "id": "a4abcb36b3",
-      "title": "President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
-      "summary": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
+      "id": "a8e27adda7",
+      "title": "U.S. Woman Appeals to Kenya Over Hundreds of Thousands of Dollars Lost in Alleged Online Scam",
+      "summary": "[Capital FM] Kisii -- A 55-year-old American woman has appealed to the Kenyan government to help recover hundreds of thousands of dollars she claims to have lost in an online fraud scheme allegedly involving several Kenyan nationals.",
       "country": "KEN",
       "category": "AUTRE",
       "severity": 1,
@@ -12662,19 +12702,19 @@
       "fdi": false,
       "sectors": [],
       "lang": "en",
-      "published": "2026-12-16T09:15:17+00:00",
+      "published": "2026-12-16T14:54:17+00:00",
       "lead_source": {
         "id": "aa-ken",
         "name": "AllAfrica · Kenya",
         "tier": 2,
-        "url": "https://allafrica.com/stories/202612160213.html"
+        "url": "https://allafrica.com/stories/202612160559.html"
       },
       "confirming_sources": [
         {
           "id": "aa-ken",
           "name": "AllAfrica · Kenya",
           "tier": 2,
-          "url": "https://allafrica.com/stories/202612160213.html"
+          "url": "https://allafrica.com/stories/202612160559.html"
         }
       ],
       "confirmation_count": 1
